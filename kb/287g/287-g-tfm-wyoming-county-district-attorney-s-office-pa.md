@@ -1,0 +1,34 @@
+---
+id: 287-g-tfm-wyoming-county-district-attorney-s-office-pa
+title: '287(g) TFM: Wyoming County District Attorney’s Office (PA)'
+type: 287g-agreement
+county: 'Wyoming County'
+state: 'PA'
+fips: '42131'
+agency: 'Wyoming County District Attorney’s Office'
+agency_type: 'County'
+model: 'TFM'
+signed_date: 'April 13, 2026'
+source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-10-28'
+source_kind: 'ice-live'
+source_as_of: '2026-10-28'
+ppi_as_of: '2026-09-30'
+source_url: 'https://www.ice.gov/identify-and-arrest/287g'
+signal_strength: 'moderate'
+notes: 'TFM model agreement signed April 13, 2026'
+tags:
+- 287g
+- tfm
+- pa
+importance: 5
+---
+
+287(g) agreement between ICE and Wyoming County District Attorney’s Office.
+
+Model: TFM
+Signed: April 13, 2026
+County: Wyoming County
+State: PA
+FIPS: 42131
+
+Source: ICE 287(g) participating agencies roster, as of October 28, 2026 2:04 pm. Previously carried from the Prison Policy Initiative appendix table (as of September 30, 2026).

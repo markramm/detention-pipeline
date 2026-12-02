@@ -1,0 +1,34 @@
+---
+id: 287-g-tfm-interlachen-police-department-fl
+title: '287(g) TFM: Interlachen Police Department (FL)'
+type: 287g-agreement
+county: 'Putnam County'
+state: 'FL'
+fips: '12107'
+agency: 'Interlachen Police Department'
+agency_type: 'Municipality'
+model: 'TFM'
+signed_date: 'August 17, 2026'
+source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-10-28'
+source_kind: 'ice-live'
+source_as_of: '2026-10-28'
+ppi_as_of: '2026-09-30'
+source_url: 'https://www.ice.gov/identify-and-arrest/287g'
+signal_strength: 'moderate'
+notes: 'TFM model agreement signed August 17, 2026'
+tags:
+- 287g
+- tfm
+- fl
+importance: 5
+---
+
+287(g) agreement between ICE and Interlachen Police Department.
+
+Model: TFM
+Signed: August 17, 2026
+County: Putnam County
+State: FL
+FIPS: 12107
+
+Source: ICE 287(g) participating agencies roster, as of October 28, 2026 2:04 pm. Previously carried from the Prison Policy Initiative appendix table (as of September 30, 2026).

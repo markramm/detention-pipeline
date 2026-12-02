@@ -1,0 +1,34 @@
+---
+id: 287-g-tfm-oldham-county-sheriff-s-office-ky
+title: '287(g) TFM: Oldham County Sheriff’s Office (KY)'
+type: 287g-agreement
+county: 'Oldham County'
+state: 'KY'
+fips: '21185'
+agency: 'Oldham County Sheriff’s Office'
+agency_type: 'County'
+model: 'TFM'
+signed_date: 'May 5, 2026'
+source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-10-28'
+source_kind: 'ice-live'
+source_as_of: '2026-10-28'
+ppi_as_of: '2026-09-30'
+source_url: 'https://www.ice.gov/identify-and-arrest/287g'
+signal_strength: 'strong'
+notes: 'TFM model agreement signed May 5, 2026'
+tags:
+- 287g
+- tfm
+- ky
+importance: 5
+---
+
+287(g) agreement between ICE and Oldham County Sheriff’s Office.
+
+Model: TFM
+Signed: May 5, 2026
+County: Oldham County
+State: KY
+FIPS: 21185
+
+Source: ICE 287(g) participating agencies roster, as of October 28, 2026 2:04 pm. Previously carried from the Prison Policy Initiative appendix table (as of September 30, 2026).

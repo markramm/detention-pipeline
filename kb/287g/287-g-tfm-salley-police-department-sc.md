@@ -1,0 +1,34 @@
+---
+id: 287-g-tfm-salley-police-department-sc
+title: '287(g) TFM: Salley Police Department (SC)'
+type: 287g-agreement
+county: 'Aiken County'
+state: 'SC'
+fips: '45003'
+agency: 'Salley Police Department'
+agency_type: 'Municipality'
+model: 'TFM'
+signed_date: 'March 25, 2026'
+source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-10-28'
+source_kind: 'ice-live'
+source_as_of: '2026-10-28'
+ppi_as_of: '2026-09-30'
+source_url: 'https://www.ice.gov/identify-and-arrest/287g'
+signal_strength: 'moderate'
+notes: 'TFM model agreement signed March 25, 2026'
+tags:
+- 287g
+- tfm
+- sc
+importance: 5
+---
+
+287(g) agreement between ICE and Salley Police Department.
+
+Model: TFM
+Signed: March 25, 2026
+County: Aiken County
+State: SC
+FIPS: 45003
+
+Source: ICE 287(g) participating agencies roster, as of October 28, 2026 2:04 pm. Previously carried from the Prison Policy Initiative appendix table (as of September 30, 2026).

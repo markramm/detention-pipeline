@@ -1,0 +1,34 @@
+---
+id: 287-g-tfm-ballinger-police-department-tx
+title: '287(g) TFM: Ballinger Police Department (TX)'
+type: 287g-agreement
+county: 'Runnels County'
+state: 'TX'
+fips: '48399'
+agency: 'Ballinger Police Department'
+agency_type: 'Municipality'
+model: 'TFM'
+signed_date: 'March 21, 2026'
+source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-10-28'
+source_kind: 'ice-live'
+source_as_of: '2026-10-28'
+ppi_as_of: '2026-09-30'
+source_url: 'https://www.ice.gov/identify-and-arrest/287g'
+signal_strength: 'moderate'
+notes: 'TFM model agreement signed March 21, 2026'
+tags:
+- 287g
+- tfm
+- tx
+importance: 5
+---
+
+287(g) agreement between ICE and Ballinger Police Department.
+
+Model: TFM
+Signed: March 21, 2026
+County: Runnels County
+State: TX
+FIPS: 48399
+
+Source: ICE 287(g) participating agencies roster, as of October 28, 2026 2:04 pm. Previously carried from the Prison Policy Initiative appendix table (as of September 30, 2026).
