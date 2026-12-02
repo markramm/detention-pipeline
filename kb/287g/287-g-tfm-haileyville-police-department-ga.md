@@ -8,9 +8,9 @@ agency: 'Haileyville Police Department'
 agency_type: 'Municipality'
 model: 'TFM'
 signed_date: 'November 5, 2026'
-source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-11-17'
+source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-12-01'
 source_kind: 'ice-live'
-source_as_of: '2026-11-17'
+source_as_of: '2026-12-01'
 source_url: 'https://www.ice.gov/identify-and-arrest/287g'
 signal_strength: 'moderate'
 notes: 'TFM model agreement signed November 5, 2026'
@@ -29,4 +29,4 @@ County: Pittsburg County
 State: GA
 FIPS: unresolved
 
-Source: ICE 287(g) participating agencies roster, as of November 17, 2026 3:45 pm.
+Source: ICE 287(g) participating agencies roster, as of December 1, 2026 10:48 pm.

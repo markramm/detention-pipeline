@@ -29,5 +29,5 @@ Amount: $9,648.00
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: LEASE AND MAINTENANCE OF SIX (6) MULTI-FUNCTIONAL DEVICES IN SUPPORT OF OFFICE OF THE PRINCIPAL LEGAL ADVISOR.
-Period: 2026-09-30 to 2027-09-29
+Period: 2026-09-30 to 2027-11-17
 Location: None, VA
