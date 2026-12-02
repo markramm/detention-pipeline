@@ -1,12 +1,12 @@
 ---
 id: mavagi-enterprises-inc-70cmsw18c00000006
-title: 'MAVAGI ENTERPRISES, INC. — 70CMSW18C00000006 (TX) $17,746,813'
+title: 'MAVAGI ENTERPRISES, INC. — 70CMSW18C00000006 (TX) $17,768,909'
 type: ice-contract
 state: 'TX'
 contractor: 'MAVAGI ENTERPRISES, INC.'
 contractor_type: 'other'
 contract_class: 'other-ice'
-contract_value: '$17,746,812.57'
+contract_value: '$17,768,908.67'
 contract_type: 'federal-contract'
 award_date: '2018-09-25'
 usaspending_id: '70CMSW18C00000006'
@@ -25,7 +25,7 @@ ICE contract award.
 
 Recipient: MAVAGI ENTERPRISES, INC.
 Award ID: 70CMSW18C00000006
-Amount: $17,746,812.57
+Amount: $17,768,908.67
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: GROUNDS AND CUSTODIAL SERVICES - PORT ISABEL SPC.
