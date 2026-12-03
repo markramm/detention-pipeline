@@ -1,6 +1,6 @@
 ---
 id: orange-county-jail-orange-ny
-title: "Orange County Jail — Orange, NY"
+title: "Orange County Jail — Goshen, NY"
 type: igsa
 county: "Orange"
 state: "NY"

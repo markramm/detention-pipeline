@@ -1,6 +1,6 @@
 ---
 id: newburgh-holding-orange-ny
-title: "Newburgh Holding — Orange, NY"
+title: "Newburgh Holding — Newburgh, NY"
 type: igsa
 county: "Orange"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: washington-co-detention-washington-md
-title: "Washington Co. Detention — Washington, MD"
+title: "Washington Co. Detention — Hagerstown, MD"
 type: igsa
 county: "Washington"
 state: "MD"

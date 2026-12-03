@@ -1,6 +1,6 @@
 ---
 id: jackson-county-sheriff-jackson-tn
-title: "Jackson County Sheriff — Jackson, TN"
+title: "Jackson County Sheriff — Gainesboro, TN"
 type: igsa
 county: "Jackson"
 state: "TN"

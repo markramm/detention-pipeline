@@ -1,6 +1,6 @@
 ---
 id: elbert-county-jail-elbert-co
-title: "Elbert County Jail — Elbert, CO"
+title: "Elbert County Jail — Kiowa, CO"
 type: igsa
 county: "Elbert"
 state: "CO"

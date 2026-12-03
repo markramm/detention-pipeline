@@ -1,6 +1,6 @@
 ---
 id: miami-border-patrol-miami-dade-fl
-title: "Miami Border Patrol — Miami-Dade, FL"
+title: "Miami Border Patrol — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

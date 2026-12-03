@@ -1,6 +1,6 @@
 ---
 id: grayson-county-det-center-female-grayson-ky
-title: "Grayson County Det Center (Female) — Grayson, KY"
+title: "Grayson County Det Center (Female) — Leitchfield, KY"
 type: igsa
 county: "Grayson"
 state: "KY"

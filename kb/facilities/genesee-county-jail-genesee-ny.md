@@ -1,6 +1,6 @@
 ---
 id: genesee-county-jail-genesee-ny
-title: "Genesee County Jail — Genesee, NY"
+title: "Genesee County Jail — Batavia, NY"
 type: igsa
 county: "Genesee"
 state: "NY"

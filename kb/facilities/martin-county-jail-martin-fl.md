@@ -1,6 +1,6 @@
 ---
 id: martin-county-jail-martin-fl
-title: "Martin County Jail — Martin, FL"
+title: "Martin County Jail — Stuart, FL"
 type: igsa
 county: "Martin"
 state: "FL"

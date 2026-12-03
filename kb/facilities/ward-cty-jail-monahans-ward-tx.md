@@ -1,6 +1,6 @@
 ---
 id: ward-cty-jail-monahans-ward-tx
-title: "Ward Cty Jail, Monahans — Ward, TX"
+title: "Ward Cty Jail, Monahans — Monahans, TX"
 type: igsa
 county: "Ward"
 state: "TX"

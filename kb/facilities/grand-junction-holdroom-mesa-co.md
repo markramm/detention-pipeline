@@ -1,6 +1,6 @@
 ---
 id: grand-junction-holdroom-mesa-co
-title: "Grand Junction Holdroom — Mesa, CO"
+title: "Grand Junction Holdroom — Grand Junction, CO"
 type: igsa
 county: "Mesa"
 state: "CO"

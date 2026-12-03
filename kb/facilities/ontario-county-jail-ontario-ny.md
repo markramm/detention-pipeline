@@ -1,6 +1,6 @@
 ---
 id: ontario-county-jail-ontario-ny
-title: "Ontario County Jail — Ontario, NY"
+title: "Ontario County Jail — Canandaigua, NY"
 type: igsa
 county: "Ontario"
 state: "NY"

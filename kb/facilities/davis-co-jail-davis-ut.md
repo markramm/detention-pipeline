@@ -1,6 +1,6 @@
 ---
 id: davis-co-jail-davis-ut
-title: "Davis Co. Jail — Davis, UT"
+title: "Davis Co. Jail — Farmington, UT"
 type: igsa
 county: "Davis"
 state: "UT"

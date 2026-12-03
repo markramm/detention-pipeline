@@ -1,6 +1,6 @@
 ---
 id: springfield-city-jail-lane-or
-title: "Springfield City Jail — Lane, OR"
+title: "Springfield City Jail — Springfield, OR"
 type: igsa
 county: "Lane"
 state: "OR"

@@ -1,6 +1,6 @@
 ---
 id: brown-county-jail-brown-sd
-title: "Brown County Jail — Brown, SD"
+title: "Brown County Jail — Aberdeen, SD"
 type: igsa
 county: "Brown"
 state: "SD"

@@ -1,6 +1,6 @@
 ---
 id: westmoreland-county-jail-westmoreland-pa
-title: "Westmoreland County Jail — Westmoreland, PA"
+title: "Westmoreland County Jail — Greensburg, PA"
 type: igsa
 county: "Westmoreland"
 state: "PA"

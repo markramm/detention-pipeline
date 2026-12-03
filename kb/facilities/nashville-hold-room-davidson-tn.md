@@ -1,6 +1,6 @@
 ---
 id: nashville-hold-room-davidson-tn
-title: "Nashville Hold Room — Davidson, TN"
+title: "Nashville Hold Room — Nashville, TN"
 type: igsa
 county: "Davidson"
 state: "TN"

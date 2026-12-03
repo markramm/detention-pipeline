@@ -1,6 +1,6 @@
 ---
 id: pittsburgh-holdroom-allegheny-pa
-title: "Pittsburgh Holdroom — Allegheny, PA"
+title: "Pittsburgh Holdroom — Pittsburgh, PA"
 type: igsa
 county: "Allegheny"
 state: "PA"

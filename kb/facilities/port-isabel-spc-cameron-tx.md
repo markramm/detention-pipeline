@@ -1,6 +1,6 @@
 ---
 id: port-isabel-spc-cameron-tx
-title: "Port Isabel SPC — Cameron, TX"
+title: "Port Isabel SPC — Los Fresnos, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: wichita-holdroom-sedgwick-ks
-title: "Wichita Holdroom — Sedgwick, KS"
+title: "Wichita Holdroom — Wichita, KS"
 type: igsa
 county: "Sedgwick"
 state: "KS"

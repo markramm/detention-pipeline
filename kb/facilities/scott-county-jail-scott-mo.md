@@ -1,6 +1,6 @@
 ---
 id: scott-county-jail-scott-mo
-title: "Scott County Jail — Scott, MO"
+title: "Scott County Jail — Benton, MO"
 type: igsa
 county: "Scott"
 state: "MO"

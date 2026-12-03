@@ -1,6 +1,6 @@
 ---
 id: miami-fci-former-mcc-miami-dade-fl
-title: "Miami FCI (Former MCC) — Miami-Dade, FL"
+title: "Miami FCI (Former MCC) — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

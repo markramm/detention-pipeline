@@ -1,6 +1,6 @@
 ---
 id: mountrail-co-jail-nd-mountrail-nd
-title: "Mountrail Co. Jail, ND — Mountrail, ND"
+title: "Mountrail Co. Jail, ND — Stanley, ND"
 type: igsa
 county: "Mountrail"
 state: "ND"

@@ -1,6 +1,6 @@
 ---
 id: flagler-county-jail-flagler-fl
-title: "Flagler County Jail — Flagler, FL"
+title: "Flagler County Jail — Bunnell, FL"
 type: igsa
 county: "Flagler"
 state: "FL"

@@ -1,6 +1,6 @@
 ---
 id: madison-county-jail-madison-ny
-title: "Madison County Jail — Madison, NY"
+title: "Madison County Jail — Wampsville, NY"
 type: igsa
 county: "Madison"
 state: "NY"

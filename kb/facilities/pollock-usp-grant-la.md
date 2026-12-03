@@ -1,6 +1,6 @@
 ---
 id: pollock-usp-grant-la
-title: "Pollock USP — Grant, LA"
+title: "Pollock USP — Pollock, LA"
 type: igsa
 county: "Grant"
 state: "LA"

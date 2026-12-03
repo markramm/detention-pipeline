@@ -1,6 +1,6 @@
 ---
 id: medford-sub-office-jackson-or
-title: "Medford Sub-Office — Jackson, OR"
+title: "Medford Sub-Office — Medford, OR"
 type: igsa
 county: "Jackson"
 state: "OR"

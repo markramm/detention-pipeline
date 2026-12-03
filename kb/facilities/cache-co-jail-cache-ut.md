@@ -1,6 +1,6 @@
 ---
 id: cache-co-jail-cache-ut
-title: "Cache Co. Jail — Cache, UT"
+title: "Cache Co. Jail — Logan, UT"
 type: igsa
 county: "Cache"
 state: "UT"

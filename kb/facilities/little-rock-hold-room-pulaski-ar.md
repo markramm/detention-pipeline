@@ -1,6 +1,6 @@
 ---
 id: little-rock-hold-room-pulaski-ar
-title: "Little Rock Hold Room — Pulaski, AR"
+title: "Little Rock Hold Room — Little Rock, AR"
 type: igsa
 county: "Pulaski"
 state: "AR"

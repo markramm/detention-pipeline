@@ -1,6 +1,6 @@
 ---
 id: virginia-beach-virginia-beach-city-va
-title: "Virginia Beach — Virginia Beach City, VA"
+title: "Virginia Beach — Virginia Beach, VA"
 type: igsa
 county: "Virginia Beach City"
 state: "VA"

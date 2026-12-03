@@ -1,6 +1,6 @@
 ---
 id: brooklyn-mdc-kings-ny
-title: "Brooklyn MDC — Kings, NY"
+title: "Brooklyn MDC — Brooklyn, NY"
 type: igsa
 county: "Kings"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: goose-creek-correctional-center-matanuska-susitna-ak
-title: "Goose Creek Correctional Center — Matanuska-Susitna, AK"
+title: "Goose Creek Correctional Center — Wasilla, AK"
 type: igsa
 county: "Matanuska-Susitna"
 state: "AK"

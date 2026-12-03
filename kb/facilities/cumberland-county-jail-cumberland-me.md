@@ -1,6 +1,6 @@
 ---
 id: cumberland-county-jail-cumberland-me
-title: "Cumberland County Jail — Cumberland, ME"
+title: "Cumberland County Jail — Portland, ME"
 type: igsa
 county: "Cumberland"
 state: "ME"

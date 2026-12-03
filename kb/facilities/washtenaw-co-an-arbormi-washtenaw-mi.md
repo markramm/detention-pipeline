@@ -1,6 +1,6 @@
 ---
 id: washtenaw-co-an-arbormi-washtenaw-mi
-title: "Washtenaw Co, An Arbor,MI — Washtenaw, MI"
+title: "Washtenaw Co, An Arbor,MI — Ann Arbor, MI"
 type: igsa
 county: "Washtenaw"
 state: "MI"

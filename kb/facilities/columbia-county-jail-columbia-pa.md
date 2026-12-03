@@ -1,6 +1,6 @@
 ---
 id: columbia-county-jail-columbia-pa
-title: "Columbia County Jail — Columbia, PA"
+title: "Columbia County Jail — Bloomsburg, PA"
 type: igsa
 county: "Columbia"
 state: "PA"

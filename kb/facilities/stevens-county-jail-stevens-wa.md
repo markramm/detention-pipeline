@@ -1,6 +1,6 @@
 ---
 id: stevens-county-jail-stevens-wa
-title: "Stevens County Jail — Stevens, WA"
+title: "Stevens County Jail — Colville, WA"
 type: igsa
 county: "Stevens"
 state: "WA"

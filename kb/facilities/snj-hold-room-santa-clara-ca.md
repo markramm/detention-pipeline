@@ -1,6 +1,6 @@
 ---
 id: snj-hold-room-santa-clara-ca
-title: "SNJ Hold Room — Santa Clara, CA"
+title: "SNJ Hold Room — San Jose, CA"
 type: igsa
 county: "Santa Clara"
 state: "CA"

@@ -1,6 +1,6 @@
 ---
 id: lasalle-ice-processing-center-lasalle-la
-title: "Lasalle ICE Processing Center — Lasalle, LA"
+title: "Lasalle ICE Processing Center — Jena, LA"
 type: igsa
 county: "Lasalle"
 state: "LA"

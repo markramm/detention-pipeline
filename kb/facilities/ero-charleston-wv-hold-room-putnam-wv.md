@@ -1,6 +1,6 @@
 ---
 id: ero-charleston-wv-hold-room-putnam-wv
-title: "ERO Charleston WV Hold Room — Putnam, WV"
+title: "ERO Charleston WV Hold Room — Poca, WV"
 type: igsa
 county: "Putnam"
 state: "WV"

@@ -1,6 +1,6 @@
 ---
 id: ironwood-state-prison-riverside-ca
-title: "Ironwood State Prison — Riverside, CA"
+title: "Ironwood State Prison — Blythe, CA"
 type: igsa
 county: "Riverside"
 state: "CA"

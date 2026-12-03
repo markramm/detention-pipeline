@@ -1,6 +1,6 @@
 ---
 id: loudoun-county-loudoun-va
-title: "Loudoun County — Loudoun, VA"
+title: "Loudoun County — Leesburg, VA"
 type: igsa
 county: "Loudoun"
 state: "VA"

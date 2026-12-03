@@ -1,6 +1,6 @@
 ---
 id: dorchester-co-det-ctr-dorchester-sc
-title: "Dorchester Co Det Ctr — Dorchester, SC"
+title: "Dorchester Co Det Ctr — Summerville, SC"
 type: igsa
 county: "Dorchester"
 state: "SC"

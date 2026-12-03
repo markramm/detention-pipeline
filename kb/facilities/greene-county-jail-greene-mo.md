@@ -1,6 +1,6 @@
 ---
 id: greene-county-jail-greene-mo
-title: "Greene County Jail — Greene, MO"
+title: "Greene County Jail — Springfield, MO"
 type: igsa
 county: "Greene"
 state: "MO"

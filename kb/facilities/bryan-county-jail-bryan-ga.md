@@ -1,6 +1,6 @@
 ---
 id: bryan-county-jail-bryan-ga
-title: "Bryan County Jail — Bryan, GA"
+title: "Bryan County Jail — Pembroke, GA"
 type: igsa
 county: "Bryan"
 state: "GA"

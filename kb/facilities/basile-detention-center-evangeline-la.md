@@ -1,6 +1,6 @@
 ---
 id: basile-detention-center-evangeline-la
-title: "Basile Detention Center — Evangeline, LA"
+title: "Basile Detention Center — Basile, LA"
 type: igsa
 county: "Evangeline"
 state: "LA"

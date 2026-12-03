@@ -1,6 +1,6 @@
 ---
 id: alleghany-county-jail-alleghany-va
-title: "Alleghany County Jail — Alleghany, VA"
+title: "Alleghany County Jail — Covington, VA"
 type: igsa
 county: "Alleghany"
 state: "VA"

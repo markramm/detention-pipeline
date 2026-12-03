@@ -1,6 +1,6 @@
 ---
 id: sangamon-county-jail-sangamon-il
-title: "Sangamon County Jail — Sangamon, IL"
+title: "Sangamon County Jail — Springfield, IL"
 type: igsa
 county: "Sangamon"
 state: "IL"

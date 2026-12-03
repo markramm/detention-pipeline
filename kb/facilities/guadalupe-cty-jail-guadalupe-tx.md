@@ -1,6 +1,6 @@
 ---
 id: guadalupe-cty-jail-guadalupe-tx
-title: "Guadalupe Cty Jail — Guadalupe, TX"
+title: "Guadalupe Cty Jail — Seguin, TX"
 type: igsa
 county: "Guadalupe"
 state: "TX"

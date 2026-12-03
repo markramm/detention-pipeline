@@ -1,6 +1,6 @@
 ---
 id: walton-county-jail-walton-fl
-title: "Walton County Jail — Walton, FL"
+title: "Walton County Jail — Defuniak Springs, FL"
 type: igsa
 county: "Walton"
 state: "FL"

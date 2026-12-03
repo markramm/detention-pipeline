@@ -1,6 +1,6 @@
 ---
 id: rice-county-det-center-rice-ks
-title: "Rice County Det Center — Rice, KS"
+title: "Rice County Det Center — Lyons, KS"
 type: igsa
 county: "Rice"
 state: "KS"

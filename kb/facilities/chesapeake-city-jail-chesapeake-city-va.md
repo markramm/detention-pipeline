@@ -1,6 +1,6 @@
 ---
 id: chesapeake-city-jail-chesapeake-city-va
-title: "Chesapeake City Jail — Chesapeake City, VA"
+title: "Chesapeake City Jail — Chesapeake, VA"
 type: igsa
 county: "Chesapeake City"
 state: "VA"

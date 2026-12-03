@@ -1,6 +1,6 @@
 ---
 id: morrow-co-correctional-facility-morrow-oh
-title: "Morrow Co. Correctional Facility — Morrow, OH"
+title: "Morrow Co. Correctional Facility — Mount Gilead, OH"
 type: igsa
 county: "Morrow"
 state: "OH"

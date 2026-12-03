@@ -1,6 +1,6 @@
 ---
 id: linn-co-jail-linn-or
-title: "Linn Co Jail — Linn, OR"
+title: "Linn Co Jail — Albany, OR"
 type: igsa
 county: "Linn"
 state: "OR"

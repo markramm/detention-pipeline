@@ -1,6 +1,6 @@
 ---
 id: cbp-ohare-airport-trm-5-bc-ext-cook-il
-title: "CBP O'Hare Airport Trm 5 B.C. Ext — Cook, IL"
+title: "CBP O'Hare Airport Trm 5 B.C. Ext — Rosemont, IL"
 type: igsa
 county: "Cook"
 state: "IL"

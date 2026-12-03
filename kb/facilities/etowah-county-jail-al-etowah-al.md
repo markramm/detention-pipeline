@@ -1,6 +1,6 @@
 ---
 id: etowah-county-jail-al-etowah-al
-title: "Etowah County Jail (AL) — Etowah, AL"
+title: "Etowah County Jail (AL) — Gadsden, AL"
 type: igsa
 county: "Etowah"
 state: "AL"

@@ -1,6 +1,6 @@
 ---
 id: bellingham-bps-ero-holdroom-whatcom-wa
-title: "Bellingham BPS ERO Holdroom — Whatcom, WA"
+title: "Bellingham BPS ERO Holdroom — Ferndale, WA"
 type: igsa
 county: "Whatcom"
 state: "WA"

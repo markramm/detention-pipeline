@@ -1,6 +1,6 @@
 ---
 id: york-corr-inst-new-london-ct
-title: "York Corr Inst — New London, CT"
+title: "York Corr Inst — Niantic, CT"
 type: igsa
 county: "New London"
 state: "CT"

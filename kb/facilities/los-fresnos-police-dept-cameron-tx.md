@@ -1,6 +1,6 @@
 ---
 id: los-fresnos-police-dept-cameron-tx
-title: "Los Fresnos Police Dept. — Cameron, TX"
+title: "Los Fresnos Police Dept. — Los Fresnos, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

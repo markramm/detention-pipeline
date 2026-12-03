@@ -1,6 +1,6 @@
 ---
 id: anoka-co-juvenile-center-anoka-mn
-title: "Anoka Co. Juvenile Center — Anoka, MN"
+title: "Anoka Co. Juvenile Center — Lino Lakes, MN"
 type: igsa
 county: "Anoka"
 state: "MN"

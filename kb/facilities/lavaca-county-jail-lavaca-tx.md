@@ -1,6 +1,6 @@
 ---
 id: lavaca-county-jail-lavaca-tx
-title: "Lavaca County Jail — Lavaca, TX"
+title: "Lavaca County Jail — Hallettsville, TX"
 type: igsa
 county: "Lavaca"
 state: "TX"

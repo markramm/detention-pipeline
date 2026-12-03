@@ -1,6 +1,6 @@
 ---
 id: travis-county-jail-travis-tx
-title: "Travis County Jail — Travis, TX"
+title: "Travis County Jail — Austin, TX"
 type: igsa
 county: "Travis"
 state: "TX"

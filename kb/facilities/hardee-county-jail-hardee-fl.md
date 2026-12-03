@@ -1,6 +1,6 @@
 ---
 id: hardee-county-jail-hardee-fl
-title: "Hardee County Jail — Hardee, FL"
+title: "Hardee County Jail — Wauchula , FL"
 type: igsa
 county: "Hardee"
 state: "FL"

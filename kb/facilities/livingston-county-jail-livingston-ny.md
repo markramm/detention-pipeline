@@ -1,6 +1,6 @@
 ---
 id: livingston-county-jail-livingston-ny
-title: "Livingston County Jail — Livingston, NY"
+title: "Livingston County Jail — Geneseo, NY"
 type: igsa
 county: "Livingston"
 state: "NY"

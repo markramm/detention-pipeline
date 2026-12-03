@@ -1,6 +1,6 @@
 ---
 id: clarion-county-corrections-clarion-pa
-title: "Clarion  County Corrections — Clarion, PA"
+title: "Clarion  County Corrections — Shippenville, PA"
 type: igsa
 county: "Clarion"
 state: "PA"

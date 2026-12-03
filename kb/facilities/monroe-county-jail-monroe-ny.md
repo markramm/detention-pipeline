@@ -1,6 +1,6 @@
 ---
 id: monroe-county-jail-monroe-ny
-title: "Monroe County Jail — Monroe, NY"
+title: "Monroe County Jail — Rochester, NY"
 type: igsa
 county: "Monroe"
 state: "NY"

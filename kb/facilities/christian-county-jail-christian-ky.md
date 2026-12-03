@@ -1,6 +1,6 @@
 ---
 id: christian-county-jail-christian-ky
-title: "Christian County Jail — Christian, KY"
+title: "Christian County Jail — Hopkinsville, KY"
 type: igsa
 county: "Christian"
 state: "KY"

@@ -1,6 +1,6 @@
 ---
 id: roswell-hold-room-chaves-nm
-title: "Roswell Hold Room — Chaves, NM"
+title: "Roswell Hold Room — Roswell, NM"
 type: igsa
 county: "Chaves"
 state: "NM"

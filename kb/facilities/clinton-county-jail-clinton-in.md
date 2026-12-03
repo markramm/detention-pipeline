@@ -1,6 +1,6 @@
 ---
 id: clinton-county-jail-clinton-in
-title: "Clinton County Jail — Clinton, IN"
+title: "Clinton County Jail — Frankfort, IN"
 type: igsa
 county: "Clinton"
 state: "IN"

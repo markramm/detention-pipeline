@@ -1,6 +1,6 @@
 ---
 id: st-george-ut-holdroom-washington-ut
-title: "St. George, UT Holdroom — Washington, UT"
+title: "St. George, UT Holdroom — Saint George, UT"
 type: igsa
 county: "Washington"
 state: "UT"

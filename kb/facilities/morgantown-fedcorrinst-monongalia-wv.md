@@ -1,6 +1,6 @@
 ---
 id: morgantown-fedcorrinst-monongalia-wv
-title: "Morgantown Fed.Corr.Inst. — Monongalia, WV"
+title: "Morgantown Fed.Corr.Inst. — Morgantown, WV"
 type: igsa
 county: "Monongalia"
 state: "WV"

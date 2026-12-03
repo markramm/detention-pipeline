@@ -1,6 +1,6 @@
 ---
 id: north-platte-hold-room-lincoln-ne
-title: "North Platte Hold Room — Lincoln, NE"
+title: "North Platte Hold Room — North Platte, NE"
 type: igsa
 county: "Lincoln"
 state: "NE"

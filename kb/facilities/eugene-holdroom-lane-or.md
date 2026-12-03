@@ -1,6 +1,6 @@
 ---
 id: eugene-holdroom-lane-or
-title: "Eugene Holdroom — Lane, OR"
+title: "Eugene Holdroom — Eugene, OR"
 type: igsa
 county: "Lane"
 state: "OR"

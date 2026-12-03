@@ -1,6 +1,6 @@
 ---
 id: louisiana-ice-processing-center-west-feliciana-la
-title: "Louisiana Ice Processing Center — West Feliciana, LA"
+title: "Louisiana Ice Processing Center — Angola, LA"
 type: igsa
 county: "West Feliciana"
 state: "LA"

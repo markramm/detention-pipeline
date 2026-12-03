@@ -1,6 +1,6 @@
 ---
 id: somerset-county-jail-somerset-me
-title: "Somerset County Jail — Somerset, ME"
+title: "Somerset County Jail — Madison, ME"
 type: igsa
 county: "Somerset"
 state: "ME"

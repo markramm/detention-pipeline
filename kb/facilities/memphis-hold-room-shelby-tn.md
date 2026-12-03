@@ -1,6 +1,6 @@
 ---
 id: memphis-hold-room-shelby-tn
-title: "Memphis Hold Room — Shelby, TN"
+title: "Memphis Hold Room — Memphis, TN"
 type: igsa
 county: "Shelby"
 state: "TN"

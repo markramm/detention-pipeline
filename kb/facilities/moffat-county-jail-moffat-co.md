@@ -1,6 +1,6 @@
 ---
 id: moffat-county-jail-moffat-co
-title: "Moffat County Jail — Moffat, CO"
+title: "Moffat County Jail — Craig, CO"
 type: igsa
 county: "Moffat"
 state: "CO"

@@ -1,6 +1,6 @@
 ---
 id: dc-dept-of-corrections-district-of-columbia-dc
-title: "DC Dept Of Corrections — District Of Columbia, DC"
+title: "DC Dept Of Corrections — Washington, DC"
 type: igsa
 county: "District Of Columbia"
 state: "DC"

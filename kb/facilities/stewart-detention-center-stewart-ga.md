@@ -1,6 +1,6 @@
 ---
 id: stewart-detention-center-stewart-ga
-title: "Stewart Detention Center — Stewart, GA"
+title: "Stewart Detention Center — Lumpkin, GA"
 type: igsa
 county: "Stewart"
 state: "GA"

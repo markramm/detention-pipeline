@@ -1,6 +1,6 @@
 ---
 id: middle-river-regional-jail-augusta-va
-title: "Middle River Regional Jail — Augusta, VA"
+title: "Middle River Regional Jail — Staunton, VA"
 type: igsa
 county: "Augusta"
 state: "VA"

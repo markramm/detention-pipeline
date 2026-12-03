@@ -1,6 +1,6 @@
 ---
 id: virginia-peninsula-reg-jail-james-city-va
-title: "Virginia Peninsula Reg. Jail — James City, VA"
+title: "Virginia Peninsula Reg. Jail — Williamsburg, VA"
 type: igsa
 county: "James City"
 state: "VA"

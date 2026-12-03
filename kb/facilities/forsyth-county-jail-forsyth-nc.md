@@ -1,6 +1,6 @@
 ---
 id: forsyth-county-jail-forsyth-nc
-title: "Forsyth County Jail — Forsyth, NC"
+title: "Forsyth County Jail — Winston-Salem, NC"
 type: igsa
 county: "Forsyth"
 state: "NC"

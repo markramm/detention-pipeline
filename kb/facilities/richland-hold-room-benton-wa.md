@@ -1,6 +1,6 @@
 ---
 id: richland-hold-room-benton-wa
-title: "Richland Hold Room — Benton, WA"
+title: "Richland Hold Room — Richland, WA"
 type: igsa
 county: "Benton"
 state: "WA"

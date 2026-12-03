@@ -1,6 +1,6 @@
 ---
 id: mississippi-county-detention-cente-mississippi-mo
-title: "Mississippi County Detention Cente — Mississippi, MO"
+title: "Mississippi County Detention Cente — Charleston, MO"
 type: igsa
 county: "Mississippi"
 state: "MO"

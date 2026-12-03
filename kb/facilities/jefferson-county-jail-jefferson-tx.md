@@ -1,6 +1,6 @@
 ---
 id: jefferson-county-jail-jefferson-tx
-title: "Jefferson County Jail — Jefferson, TX"
+title: "Jefferson County Jail — Beaumont, TX"
 type: igsa
 county: "Jefferson"
 state: "TX"

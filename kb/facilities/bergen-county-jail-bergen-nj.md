@@ -1,6 +1,6 @@
 ---
 id: bergen-county-jail-bergen-nj
-title: "Bergen County Jail — Bergen, NJ"
+title: "Bergen County Jail — Hackensack, NJ"
 type: igsa
 county: "Bergen"
 state: "NJ"

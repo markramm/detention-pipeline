@@ -1,6 +1,6 @@
 ---
 id: folkston-main-ipc-charlton-ga
-title: "Folkston Main IPC — Charlton, GA"
+title: "Folkston Main IPC — Folkston, GA"
 type: igsa
 county: "Charlton"
 state: "GA"

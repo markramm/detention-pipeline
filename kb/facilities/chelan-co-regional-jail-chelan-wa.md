@@ -1,6 +1,6 @@
 ---
 id: chelan-co-regional-jail-chelan-wa
-title: "Chelan Co. Regional Jail — Chelan, WA"
+title: "Chelan Co. Regional Jail — Wenatchee, WA"
 type: igsa
 county: "Chelan"
 state: "WA"

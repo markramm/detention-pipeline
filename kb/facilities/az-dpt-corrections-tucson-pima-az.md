@@ -1,6 +1,6 @@
 ---
 id: az-dpt-corrections-tucson-pima-az
-title: "AZ Dpt Corrections Tucson — Pima, AZ"
+title: "AZ Dpt Corrections Tucson — Tucson, AZ"
 type: igsa
 county: "Pima"
 state: "AZ"

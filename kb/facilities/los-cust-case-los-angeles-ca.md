@@ -1,6 +1,6 @@
 ---
 id: los-cust-case-los-angeles-ca
-title: "Los Cust Case — Los Angeles, CA"
+title: "Los Cust Case — San Pedro, CA"
 type: igsa
 county: "Los Angeles"
 state: "CA"

@@ -1,6 +1,6 @@
 ---
 id: western-regional-jail-cabell-wv
-title: "Western Regional Jail — Cabell, WV"
+title: "Western Regional Jail — Barboursville, WV"
 type: igsa
 county: "Cabell"
 state: "WV"

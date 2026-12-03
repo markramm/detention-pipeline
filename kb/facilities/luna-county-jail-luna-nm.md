@@ -1,6 +1,6 @@
 ---
 id: luna-county-jail-luna-nm
-title: "Luna County Jail — Luna, NM"
+title: "Luna County Jail — Deming, NM"
 type: igsa
 county: "Luna"
 state: "NM"

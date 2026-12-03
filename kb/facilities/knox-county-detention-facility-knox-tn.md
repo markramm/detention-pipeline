@@ -1,6 +1,6 @@
 ---
 id: knox-county-detention-facility-knox-tn
-title: "Knox County Detention Facility — Knox, TN"
+title: "Knox County Detention Facility — Knoxville, TN"
 type: igsa
 county: "Knox"
 state: "TN"

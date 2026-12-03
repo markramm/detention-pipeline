@@ -1,6 +1,6 @@
 ---
 id: vt-dept-of-corrections-washington-vt
-title: "VT. Dept. Of Corrections — Washington, VT"
+title: "VT. Dept. Of Corrections — Waterbury, VT"
 type: igsa
 county: "Washington"
 state: "VT"

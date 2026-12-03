@@ -1,6 +1,6 @@
 ---
 id: mecklenburg-nc-co-jail-mecklenburg-nc
-title: "Mecklenburg (NC) Co Jail — Mecklenburg, NC"
+title: "Mecklenburg (NC) Co Jail — Charlotte, NC"
 type: igsa
 county: "Mecklenburg"
 state: "NC"

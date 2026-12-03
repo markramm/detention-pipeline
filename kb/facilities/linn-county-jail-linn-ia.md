@@ -1,6 +1,6 @@
 ---
 id: linn-county-jail-linn-ia
-title: "Linn County Jail — Linn, IA"
+title: "Linn County Jail — Cedar Rapids, IA"
 type: igsa
 county: "Linn"
 state: "IA"

@@ -1,6 +1,6 @@
 ---
 id: clay-county-justice-center-clay-in
-title: "Clay County Justice Center — Clay, IN"
+title: "Clay County Justice Center — Brazil, IN"
 type: igsa
 county: "Clay"
 state: "IN"

@@ -1,6 +1,6 @@
 ---
 id: champlain-hold-room-clinton-ny
-title: "Champlain Hold Room — Clinton, NY"
+title: "Champlain Hold Room — Champlain, NY"
 type: igsa
 county: "Clinton"
 state: "NY"

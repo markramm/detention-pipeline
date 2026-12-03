@@ -1,6 +1,6 @@
 ---
 id: abraxas-academy-detention-center-berks-pa
-title: "Abraxas Academy Detention Center — Berks, PA"
+title: "Abraxas Academy Detention Center — Morgantown, PA"
 type: igsa
 county: "Berks"
 state: "PA"

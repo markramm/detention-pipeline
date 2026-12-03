@@ -1,6 +1,6 @@
 ---
 id: shenandoah-co-jail-shenandoah-va
-title: "Shenandoah Co Jail — Shenandoah, VA"
+title: "Shenandoah Co Jail — Woodstock, VA"
 type: igsa
 county: "Shenandoah"
 state: "VA"

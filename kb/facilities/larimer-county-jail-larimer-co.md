@@ -1,6 +1,6 @@
 ---
 id: larimer-county-jail-larimer-co
-title: "Larimer County Jail — Larimer, CO"
+title: "Larimer County Jail — Fort Collins, CO"
 type: igsa
 county: "Larimer"
 state: "CO"

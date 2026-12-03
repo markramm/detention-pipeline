@@ -1,6 +1,6 @@
 ---
 id: us-immigration-detroit-wayne-mi
-title: "U.S. Immigration, Detroit — Wayne, MI"
+title: "U.S. Immigration, Detroit — Detroit, MI"
 type: igsa
 county: "Wayne"
 state: "MI"

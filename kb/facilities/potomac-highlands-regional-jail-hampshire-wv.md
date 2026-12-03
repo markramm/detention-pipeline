@@ -1,6 +1,6 @@
 ---
 id: potomac-highlands-regional-jail-hampshire-wv
-title: "Potomac Highlands Regional Jail — Hampshire, WV"
+title: "Potomac Highlands Regional Jail — Augusta, WV"
 type: igsa
 county: "Hampshire"
 state: "WV"

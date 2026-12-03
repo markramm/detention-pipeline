@@ -1,6 +1,6 @@
 ---
 id: cca-centazdetctr-pinal-az
-title: "CCA Cent.AZ.Det.Ctr. — Pinal, AZ"
+title: "CCA Cent.AZ.Det.Ctr. — Florence, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

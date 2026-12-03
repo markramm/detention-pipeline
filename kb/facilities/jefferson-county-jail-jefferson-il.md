@@ -1,6 +1,6 @@
 ---
 id: jefferson-county-jail-jefferson-il
-title: "Jefferson County Jail — Jefferson, IL"
+title: "Jefferson County Jail — Mount Vernon, IL"
 type: igsa
 county: "Jefferson"
 state: "IL"

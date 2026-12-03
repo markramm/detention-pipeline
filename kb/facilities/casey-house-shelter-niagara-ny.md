@@ -1,6 +1,6 @@
 ---
 id: casey-house-shelter-niagara-ny
-title: "Casey House Shelter — Niagara, NY"
+title: "Casey House Shelter — Buffalo, NY"
 type: igsa
 county: "Niagara"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: la-tuna-federal-sattelite-low-el-paso-tx
-title: "La Tuna Federal Sattelite, Low — El Paso, TX"
+title: "La Tuna Federal Sattelite, Low — Anthony, TX"
 type: igsa
 county: "El Paso"
 state: "TX"

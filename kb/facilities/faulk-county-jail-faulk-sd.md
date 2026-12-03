@@ -1,6 +1,6 @@
 ---
 id: faulk-county-jail-faulk-sd
-title: "Faulk County Jail — Faulk, SD"
+title: "Faulk County Jail — Faulkton, SD"
 type: igsa
 county: "Faulk"
 state: "SD"

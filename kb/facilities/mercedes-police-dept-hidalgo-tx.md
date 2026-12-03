@@ -1,6 +1,6 @@
 ---
 id: mercedes-police-dept-hidalgo-tx
-title: "Mercedes Police Dept. — Hidalgo, TX"
+title: "Mercedes Police Dept. — Mercedes, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

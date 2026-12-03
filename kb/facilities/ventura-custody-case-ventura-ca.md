@@ -1,6 +1,6 @@
 ---
 id: ventura-custody-case-ventura-ca
-title: "Ventura Custody Case — Ventura, CA"
+title: "Ventura Custody Case — Camarrillo, CA"
 type: igsa
 county: "Ventura"
 state: "CA"

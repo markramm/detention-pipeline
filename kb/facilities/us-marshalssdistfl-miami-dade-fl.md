@@ -1,6 +1,6 @@
 ---
 id: us-marshalssdistfl-miami-dade-fl
-title: "US Marshals,S.Dist.FL — Miami-Dade, FL"
+title: "US Marshals,S.Dist.FL — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

@@ -1,6 +1,6 @@
 ---
 id: st-johns-county-jail-st-johns-fl
-title: "St. John's County Jail — St. Johns, FL"
+title: "St. John's County Jail — St. Augustine, FL"
 type: igsa
 county: "St. Johns"
 state: "FL"

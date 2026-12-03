@@ -1,6 +1,6 @@
 ---
 id: arapahoe-county-jail-arapahoe-co
-title: "Arapahoe County Jail — Arapahoe, CO"
+title: "Arapahoe County Jail — Littleton, CO"
 type: igsa
 county: "Arapahoe"
 state: "CO"

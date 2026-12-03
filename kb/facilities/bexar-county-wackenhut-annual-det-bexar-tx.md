@@ -1,6 +1,6 @@
 ---
 id: bexar-county-wackenhut-annual-det-bexar-tx
-title: "Bexar County Wackenhut Annual Det. — Bexar, TX"
+title: "Bexar County Wackenhut Annual Det. — San Antonio, TX"
 type: igsa
 county: "Bexar"
 state: "TX"

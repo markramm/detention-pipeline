@@ -1,6 +1,6 @@
 ---
 id: houston-contract-detfac-harris-tx
-title: "Houston Contract Det.Fac. — Harris, TX"
+title: "Houston Contract Det.Fac. — Houston, TX"
 type: igsa
 county: "Harris"
 state: "TX"

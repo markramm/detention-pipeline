@@ -1,6 +1,6 @@
 ---
 id: limestone-det-center-limestone-tx
-title: "Limestone Det Center — Limestone, TX"
+title: "Limestone Det Center — Groesbeck, TX"
 type: igsa
 county: "Limestone"
 state: "TX"

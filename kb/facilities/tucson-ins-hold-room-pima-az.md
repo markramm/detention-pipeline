@@ -1,6 +1,6 @@
 ---
 id: tucson-ins-hold-room-pima-az
-title: "Tucson INS Hold Room — Pima, AZ"
+title: "Tucson INS Hold Room — Tucson, AZ"
 type: igsa
 county: "Pima"
 state: "AZ"

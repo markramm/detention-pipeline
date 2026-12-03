@@ -1,6 +1,6 @@
 ---
 id: northern-oregon-juvdet-wasco-or
-title: "Northern Oregon Juv.Det. — Wasco, OR"
+title: "Northern Oregon Juv.Det. — The Dalles, OR"
 type: igsa
 county: "Wasco"
 state: "OR"

@@ -1,6 +1,6 @@
 ---
 id: carver-county-jail-carver-mn
-title: "Carver County Jail — Carver, MN"
+title: "Carver County Jail — Chaska, MN"
 type: igsa
 county: "Carver"
 state: "MN"

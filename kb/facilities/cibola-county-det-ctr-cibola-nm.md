@@ -1,6 +1,6 @@
 ---
 id: cibola-county-det-ctr-cibola-nm
-title: "Cibola County Det Ctr — Cibola, NM"
+title: "Cibola County Det Ctr — Milan, NM"
 type: igsa
 county: "Cibola"
 state: "NM"

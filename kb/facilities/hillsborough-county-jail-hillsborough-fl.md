@@ -1,6 +1,6 @@
 ---
 id: hillsborough-county-jail-hillsborough-fl
-title: "Hillsborough County Jail — Hillsborough, FL"
+title: "Hillsborough County Jail — Tampa, FL"
 type: igsa
 county: "Hillsborough"
 state: "FL"

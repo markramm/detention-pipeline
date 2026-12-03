@@ -1,6 +1,6 @@
 ---
 id: bscc-cedar-hill-unit-howard-tx
-title: "BSCC Cedar Hill Unit — Howard, TX"
+title: "BSCC Cedar Hill Unit — Big Spring, TX"
 type: igsa
 county: "Howard"
 state: "TX"

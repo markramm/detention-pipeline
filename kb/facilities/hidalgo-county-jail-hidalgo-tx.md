@@ -1,6 +1,6 @@
 ---
 id: hidalgo-county-jail-hidalgo-tx
-title: "Hidalgo County Jail — Hidalgo, TX"
+title: "Hidalgo County Jail — Edinburg, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

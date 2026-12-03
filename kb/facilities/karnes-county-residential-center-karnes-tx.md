@@ -1,6 +1,6 @@
 ---
 id: karnes-county-residential-center-karnes-tx
-title: "Karnes County Residential Center — Karnes, TX"
+title: "Karnes County Residential Center — Karnes City, TX"
 type: igsa
 county: "Karnes"
 state: "TX"

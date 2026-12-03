@@ -1,6 +1,6 @@
 ---
 id: athens-tx-hold-room-henderson-tx
-title: "Athens, TX Hold Room — Henderson, TX"
+title: "Athens, TX Hold Room — Athens, TX"
 type: igsa
 county: "Henderson"
 state: "TX"

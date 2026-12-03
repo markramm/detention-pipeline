@@ -1,6 +1,6 @@
 ---
 id: logan-county-jail-logan-ok
-title: "Logan County Jail — Logan, OK"
+title: "Logan County Jail — Guthrie, OK"
 type: igsa
 county: "Logan"
 state: "OK"

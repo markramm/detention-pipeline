@@ -1,6 +1,6 @@
 ---
 id: waco-dro-hold-room-mclennan-tx
-title: "Waco DRO Hold Room — Mclennan, TX"
+title: "Waco DRO Hold Room — Waco, TX"
 type: igsa
 county: "Mclennan"
 state: "TX"

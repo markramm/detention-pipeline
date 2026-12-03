@@ -1,6 +1,6 @@
 ---
 id: minnehaha-county-jail-minnehaha-sd
-title: "Minnehaha County Jail — Minnehaha, SD"
+title: "Minnehaha County Jail — Sioux Falls, SD"
 type: igsa
 county: "Minnehaha"
 state: "SD"

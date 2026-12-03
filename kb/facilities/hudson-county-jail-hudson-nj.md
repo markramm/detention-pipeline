@@ -1,6 +1,6 @@
 ---
 id: hudson-county-jail-hudson-nj
-title: "Hudson County Jail — Hudson, NJ"
+title: "Hudson County Jail — Kearny, NJ"
 type: igsa
 county: "Hudson"
 state: "NJ"

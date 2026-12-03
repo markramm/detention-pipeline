@@ -1,6 +1,6 @@
 ---
 id: st-louis-holdroom-st-louis-city-mo
-title: "St. Louis Holdroom — St. Louis City, MO"
+title: "St. Louis Holdroom — St. Louis, MO"
 type: igsa
 county: "St. Louis City"
 state: "MO"

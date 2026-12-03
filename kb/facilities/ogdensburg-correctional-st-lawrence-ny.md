@@ -1,6 +1,6 @@
 ---
 id: ogdensburg-correctional-st-lawrence-ny
-title: "Ogdensburg Correctional — St. Lawrence, NY"
+title: "Ogdensburg Correctional — Ogdensburg, NY"
 type: igsa
 county: "St. Lawrence"
 state: "NY"

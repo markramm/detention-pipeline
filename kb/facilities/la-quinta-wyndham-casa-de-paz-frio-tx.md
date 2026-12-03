@@ -1,6 +1,6 @@
 ---
 id: la-quinta-wyndham-casa-de-paz-frio-tx
-title: "La Quinta Wyndham Casa De Paz — Frio, TX"
+title: "La Quinta Wyndham Casa De Paz — Pearsall, TX"
 type: igsa
 county: "Frio"
 state: "TX"

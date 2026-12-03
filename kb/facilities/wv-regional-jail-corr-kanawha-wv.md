@@ -1,6 +1,6 @@
 ---
 id: wv-regional-jail-corr-kanawha-wv
-title: "WV Regional Jail & Corr. — Kanawha, WV"
+title: "WV Regional Jail & Corr. — Charleston, WV"
 type: igsa
 county: "Kanawha"
 state: "WV"

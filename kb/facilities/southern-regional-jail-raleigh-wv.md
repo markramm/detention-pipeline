@@ -1,6 +1,6 @@
 ---
 id: southern-regional-jail-raleigh-wv
-title: "Southern Regional Jail — Raleigh, WV"
+title: "Southern Regional Jail — Beaver, WV"
 type: igsa
 county: "Raleigh"
 state: "WV"

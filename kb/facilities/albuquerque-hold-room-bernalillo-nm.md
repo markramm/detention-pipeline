@@ -1,6 +1,6 @@
 ---
 id: albuquerque-hold-room-bernalillo-nm
-title: "Albuquerque Hold Room — Bernalillo, NM"
+title: "Albuquerque Hold Room — Albuquerque, NM"
 type: igsa
 county: "Bernalillo"
 state: "NM"

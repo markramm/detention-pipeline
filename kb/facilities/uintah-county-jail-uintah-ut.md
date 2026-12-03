@@ -1,6 +1,6 @@
 ---
 id: uintah-county-jail-uintah-ut
-title: "Uintah County Jail — Uintah, UT"
+title: "Uintah County Jail — Vernal, UT"
 type: igsa
 county: "Uintah"
 state: "UT"

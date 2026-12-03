@@ -1,6 +1,6 @@
 ---
 id: pulaski-county-jail-pulaski-il
-title: "Pulaski County Jail — Pulaski, IL"
+title: "Pulaski County Jail — Ullin, IL"
 type: igsa
 county: "Pulaski"
 state: "IL"

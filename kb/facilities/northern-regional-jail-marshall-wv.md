@@ -1,6 +1,6 @@
 ---
 id: northern-regional-jail-marshall-wv
-title: "Northern Regional Jail — Marshall, WV"
+title: "Northern Regional Jail — Moundsville, WV"
 type: igsa
 county: "Marshall"
 state: "WV"

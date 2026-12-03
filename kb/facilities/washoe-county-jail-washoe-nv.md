@@ -1,6 +1,6 @@
 ---
 id: washoe-county-jail-washoe-nv
-title: "Washoe County Jail — Washoe, NV"
+title: "Washoe County Jail — Reno, NV"
 type: igsa
 county: "Washoe"
 state: "NV"

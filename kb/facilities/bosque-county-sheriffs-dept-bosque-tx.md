@@ -1,6 +1,6 @@
 ---
 id: bosque-county-sheriffs-dept-bosque-tx
-title: "Bosque County Sheriff's Dept. — Bosque, TX"
+title: "Bosque County Sheriff's Dept. — Meridian, TX"
 type: igsa
 county: "Bosque"
 state: "TX"

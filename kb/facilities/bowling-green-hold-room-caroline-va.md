@@ -1,6 +1,6 @@
 ---
 id: bowling-green-hold-room-caroline-va
-title: "Bowling Green Hold Room — Caroline, VA"
+title: "Bowling Green Hold Room — Bowling Green, VA"
 type: igsa
 county: "Caroline"
 state: "VA"

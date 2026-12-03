@@ -1,6 +1,6 @@
 ---
 id: prowers-county-jail-prowers-co
-title: "Prowers County Jail — Prowers, CO"
+title: "Prowers County Jail — Lamar, CO"
 type: igsa
 county: "Prowers"
 state: "CO"

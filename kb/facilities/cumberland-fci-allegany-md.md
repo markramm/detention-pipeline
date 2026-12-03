@@ -1,6 +1,6 @@
 ---
 id: cumberland-fci-allegany-md
-title: "Cumberland FCI — Allegany, MD"
+title: "Cumberland FCI — Cumberland, MD"
 type: igsa
 county: "Allegany"
 state: "MD"

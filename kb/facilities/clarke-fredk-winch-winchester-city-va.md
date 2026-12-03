@@ -1,6 +1,6 @@
 ---
 id: clarke-fredk-winch-winchester-city-va
-title: "Clarke Fred'k Winch. — Winchester City, VA"
+title: "Clarke Fred'k Winch. — Winchester, VA"
 type: igsa
 county: "Winchester City"
 state: "VA"

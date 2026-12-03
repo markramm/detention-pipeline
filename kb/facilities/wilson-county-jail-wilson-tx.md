@@ -1,6 +1,6 @@
 ---
 id: wilson-county-jail-wilson-tx
-title: "Wilson County Jail — Wilson, TX"
+title: "Wilson County Jail — Floresville, TX"
 type: igsa
 county: "Wilson"
 state: "TX"

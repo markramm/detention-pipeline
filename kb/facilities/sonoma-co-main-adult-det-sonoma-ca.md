@@ -1,6 +1,6 @@
 ---
 id: sonoma-co-main-adult-det-sonoma-ca
-title: "Sonoma Co Main Adult Det — Sonoma, CA"
+title: "Sonoma Co Main Adult Det — Santa Rosa, CA"
 type: igsa
 county: "Sonoma"
 state: "CA"

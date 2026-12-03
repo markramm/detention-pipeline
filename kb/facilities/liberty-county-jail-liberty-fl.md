@@ -1,6 +1,6 @@
 ---
 id: liberty-county-jail-liberty-fl
-title: "Liberty County Jail — Liberty, FL"
+title: "Liberty County Jail — Bristol, FL"
 type: igsa
 county: "Liberty"
 state: "FL"

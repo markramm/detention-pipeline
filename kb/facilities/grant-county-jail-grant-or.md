@@ -1,6 +1,6 @@
 ---
 id: grant-county-jail-grant-or
-title: "Grant County Jail — Grant, OR"
+title: "Grant County Jail — Canyon City, OR"
 type: igsa
 county: "Grant"
 state: "OR"

@@ -1,6 +1,6 @@
 ---
 id: ferry-county-jail-ferry-wa
-title: "Ferry County Jail — Ferry, WA"
+title: "Ferry County Jail — Republic, WA"
 type: igsa
 county: "Ferry"
 state: "WA"

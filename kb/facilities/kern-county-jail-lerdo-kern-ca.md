@@ -1,6 +1,6 @@
 ---
 id: kern-county-jail-lerdo-kern-ca
-title: "Kern County Jail (Lerdo) — Kern, CA"
+title: "Kern County Jail (Lerdo) — Bakersfield, CA"
 type: igsa
 county: "Kern"
 state: "CA"

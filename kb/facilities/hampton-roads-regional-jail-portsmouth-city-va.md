@@ -1,6 +1,6 @@
 ---
 id: hampton-roads-regional-jail-portsmouth-city-va
-title: "Hampton Roads Regional Jail — Portsmouth City, VA"
+title: "Hampton Roads Regional Jail — Portsmouth, VA"
 type: igsa
 county: "Portsmouth City"
 state: "VA"

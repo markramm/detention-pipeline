@@ -1,6 +1,6 @@
 ---
 id: chittenden-reg-cor-facility-chittenden-vt
-title: "Chittenden Reg. Cor. Facility — Chittenden, VT"
+title: "Chittenden Reg. Cor. Facility — South Burlington, VT"
 type: igsa
 county: "Chittenden"
 state: "VT"

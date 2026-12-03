@@ -1,6 +1,6 @@
 ---
 id: lackawana-cnty-jail-pa-lackawanna-pa
-title: "Lackawana Cnty Jail, PA — Lackawanna, PA"
+title: "Lackawana Cnty Jail, PA — Scranton, PA"
 type: igsa
 county: "Lackawanna"
 state: "PA"

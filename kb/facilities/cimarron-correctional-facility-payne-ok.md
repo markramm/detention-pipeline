@@ -1,6 +1,6 @@
 ---
 id: cimarron-correctional-facility-payne-ok
-title: "Cimarron Correctional Facility — Payne, OK"
+title: "Cimarron Correctional Facility — Cushing, OK"
 type: igsa
 county: "Payne"
 state: "OK"

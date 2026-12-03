@@ -1,6 +1,6 @@
 ---
 id: gloucester-county-jail-gloucester-nj
-title: "Gloucester County Jail — Gloucester, NJ"
+title: "Gloucester County Jail — Woodbury, NJ"
 type: igsa
 county: "Gloucester"
 state: "NJ"

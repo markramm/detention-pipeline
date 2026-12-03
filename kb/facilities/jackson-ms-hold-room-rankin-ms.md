@@ -1,6 +1,6 @@
 ---
 id: jackson-ms-hold-room-rankin-ms
-title: "Jackson MS Hold Room — Rankin, MS"
+title: "Jackson MS Hold Room — Pearl, MS"
 type: igsa
 county: "Rankin"
 state: "MS"

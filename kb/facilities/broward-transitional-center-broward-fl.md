@@ -1,6 +1,6 @@
 ---
 id: broward-transitional-center-broward-fl
-title: "Broward Transitional Center — Broward, FL"
+title: "Broward Transitional Center — Pompano Beach, FL"
 type: igsa
 county: "Broward"
 state: "FL"

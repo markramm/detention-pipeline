@@ -1,6 +1,6 @@
 ---
 id: mcfarland-ccf-kern-ca
-title: "Mcfarland CCF — Kern, CA"
+title: "Mcfarland CCF — Mcfarland, CA"
 type: igsa
 county: "Kern"
 state: "CA"

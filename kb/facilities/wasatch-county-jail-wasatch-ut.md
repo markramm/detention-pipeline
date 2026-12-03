@@ -1,6 +1,6 @@
 ---
 id: wasatch-county-jail-wasatch-ut
-title: "Wasatch County Jail — Wasatch, UT"
+title: "Wasatch County Jail — Heber, UT"
 type: igsa
 county: "Wasatch"
 state: "UT"

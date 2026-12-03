@@ -1,6 +1,6 @@
 ---
 id: santa-rosa-county-jail-santa-rosa-fl
-title: "Santa Rosa County Jail — Santa Rosa, FL"
+title: "Santa Rosa County Jail — Milton, FL"
 type: igsa
 county: "Santa Rosa"
 state: "FL"

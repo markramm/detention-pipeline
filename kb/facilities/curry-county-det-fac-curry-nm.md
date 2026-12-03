@@ -1,6 +1,6 @@
 ---
 id: curry-county-det-fac-curry-nm
-title: "Curry County Det Fac — Curry, NM"
+title: "Curry County Det Fac — Clovis, NM"
 type: igsa
 county: "Curry"
 state: "NM"

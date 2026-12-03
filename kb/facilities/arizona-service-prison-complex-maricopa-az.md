@@ -1,6 +1,6 @@
 ---
 id: arizona-service-prison-complex-maricopa-az
-title: "Arizona Service Prison Complex — Maricopa, AZ"
+title: "Arizona Service Prison Complex — Phoenix, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

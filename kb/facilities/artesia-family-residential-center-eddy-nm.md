@@ -1,6 +1,6 @@
 ---
 id: artesia-family-residential-center-eddy-nm
-title: "Artesia Family Residential Center — Eddy, NM"
+title: "Artesia Family Residential Center — Artesia, NM"
 type: igsa
 county: "Eddy"
 state: "NM"

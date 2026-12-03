@@ -1,6 +1,6 @@
 ---
 id: bscc-interstate-unit-howard-tx
-title: "BSCC Interstate Unit — Howard, TX"
+title: "BSCC Interstate Unit — Big Spring, TX"
 type: igsa
 county: "Howard"
 state: "TX"

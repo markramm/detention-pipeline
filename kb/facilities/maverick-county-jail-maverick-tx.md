@@ -1,6 +1,6 @@
 ---
 id: maverick-county-jail-maverick-tx
-title: "Maverick County Jail — Maverick, TX"
+title: "Maverick County Jail — Eagle Pass, TX"
 type: igsa
 county: "Maverick"
 state: "TX"

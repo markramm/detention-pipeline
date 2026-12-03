@@ -1,6 +1,6 @@
 ---
 id: dearborn-police-dept-wayne-mi
-title: "Dearborn Police Dept. — Wayne, MI"
+title: "Dearborn Police Dept. — Dearborn, MI"
 type: igsa
 county: "Wayne"
 state: "MI"

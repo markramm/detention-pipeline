@@ -1,6 +1,6 @@
 ---
 id: yavapai-county-detention-center-yavapai-az
-title: "Yavapai County Detention Center — Yavapai, AZ"
+title: "Yavapai County Detention Center — Camp Verde, AZ"
 type: igsa
 county: "Yavapai"
 state: "AZ"

@@ -1,6 +1,6 @@
 ---
 id: jefferson-county-jail-jefferson-co
-title: "Jefferson County Jail — Jefferson, CO"
+title: "Jefferson County Jail — Golden, CO"
 type: igsa
 county: "Jefferson"
 state: "CO"

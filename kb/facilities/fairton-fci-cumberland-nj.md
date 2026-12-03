@@ -1,6 +1,6 @@
 ---
 id: fairton-fci-cumberland-nj
-title: "Fairton FCI — Cumberland, NJ"
+title: "Fairton FCI — Fairton, NJ"
 type: igsa
 county: "Cumberland"
 state: "NJ"

@@ -1,6 +1,6 @@
 ---
 id: ccfleo-chesney-sutter-ca
-title: "CCF/Leo Chesney — Sutter, CA"
+title: "CCF/Leo Chesney — Live Oak, CA"
 type: igsa
 county: "Sutter"
 state: "CA"

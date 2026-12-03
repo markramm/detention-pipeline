@@ -1,6 +1,6 @@
 ---
 id: fremont-county-jail-co-fremont-co
-title: "Fremont County Jail, CO — Fremont, CO"
+title: "Fremont County Jail, CO — Canon City, CO"
 type: igsa
 county: "Fremont"
 state: "CO"

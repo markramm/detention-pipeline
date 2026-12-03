@@ -1,6 +1,6 @@
 ---
 id: carver-co-juvy-detention-carver-mn
-title: "Carver Co. Juvy Detention — Carver, MN"
+title: "Carver Co. Juvy Detention — Chaska, MN"
 type: igsa
 county: "Carver"
 state: "MN"

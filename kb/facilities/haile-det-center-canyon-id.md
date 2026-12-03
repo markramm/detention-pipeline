@@ -1,6 +1,6 @@
 ---
 id: haile-det-center-canyon-id
-title: "Haile Det. Center — Canyon, ID"
+title: "Haile Det. Center — Caldwell, ID"
 type: igsa
 county: "Canyon"
 state: "ID"

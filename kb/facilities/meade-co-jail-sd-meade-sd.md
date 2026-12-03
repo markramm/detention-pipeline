@@ -1,6 +1,6 @@
 ---
 id: meade-co-jail-sd-meade-sd
-title: "Meade Co. Jail, SD — Meade, SD"
+title: "Meade Co. Jail, SD — Sturgis, SD"
 type: igsa
 county: "Meade"
 state: "SD"

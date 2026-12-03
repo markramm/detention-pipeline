@@ -1,6 +1,6 @@
 ---
 id: port-isabel-police-dept-cameron-tx
-title: "Port Isabel Police Dept. — Cameron, TX"
+title: "Port Isabel Police Dept. — Port Isabel, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

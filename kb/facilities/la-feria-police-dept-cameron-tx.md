@@ -1,6 +1,6 @@
 ---
 id: la-feria-police-dept-cameron-tx
-title: "La Feria Police Dept. — Cameron, TX"
+title: "La Feria Police Dept. — La Feria, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: hardin-co-jail-hardin-ia
-title: "Hardin Co Jail — Hardin, IA"
+title: "Hardin Co Jail — Eldora, IA"
 type: igsa
 county: "Hardin"
 state: "IA"

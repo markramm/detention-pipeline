@@ -1,6 +1,6 @@
 ---
 id: nashua-st-jail-suffolk-ma
-title: "Nashua St. Jail — Suffolk, MA"
+title: "Nashua St. Jail — Boston, MA"
 type: igsa
 county: "Suffolk"
 state: "MA"

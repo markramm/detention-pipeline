@@ -1,6 +1,6 @@
 ---
 id: charlotte-hold-room-mecklenburg-nc
-title: "Charlotte Hold Room — Mecklenburg, NC"
+title: "Charlotte Hold Room — Charlotte, NC"
 type: igsa
 county: "Mecklenburg"
 state: "NC"

@@ -1,6 +1,6 @@
 ---
 id: manchester-holdroom-hillsborough-nh
-title: "Manchester Holdroom — Hillsborough, NH"
+title: "Manchester Holdroom — Manchester, NH"
 type: igsa
 county: "Hillsborough"
 state: "NH"

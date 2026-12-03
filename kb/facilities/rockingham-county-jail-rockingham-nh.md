@@ -1,6 +1,6 @@
 ---
 id: rockingham-county-jail-rockingham-nh
-title: "Rockingham County Jail — Rockingham, NH"
+title: "Rockingham County Jail — Brentwood, NH"
 type: igsa
 county: "Rockingham"
 state: "NH"

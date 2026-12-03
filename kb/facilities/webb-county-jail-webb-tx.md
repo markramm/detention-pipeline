@@ -1,6 +1,6 @@
 ---
 id: webb-county-jail-webb-tx
-title: "Webb County Jail — Webb, TX"
+title: "Webb County Jail — Laredo, TX"
 type: igsa
 county: "Webb"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: perry-county-jail-perry-al
-title: "Perry County Jail — Perry, AL"
+title: "Perry County Jail — Marion, AL"
 type: igsa
 county: "Perry"
 state: "AL"

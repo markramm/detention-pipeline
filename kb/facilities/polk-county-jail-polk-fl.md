@@ -1,6 +1,6 @@
 ---
 id: polk-county-jail-polk-fl
-title: "Polk County Jail — Polk, FL"
+title: "Polk County Jail — Bartow, FL"
 type: igsa
 county: "Polk"
 state: "FL"

@@ -1,6 +1,6 @@
 ---
 id: cayuga-county-jail-cayuga-ny
-title: "Cayuga County Jail — Cayuga, NY"
+title: "Cayuga County Jail — Auburn, NY"
 type: igsa
 county: "Cayuga"
 state: "NY"

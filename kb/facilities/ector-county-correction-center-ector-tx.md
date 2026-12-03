@@ -1,6 +1,6 @@
 ---
 id: ector-county-correction-center-ector-tx
-title: "Ector County Correction Center — Ector, TX"
+title: "Ector County Correction Center — Odessa, TX"
 type: igsa
 county: "Ector"
 state: "TX"

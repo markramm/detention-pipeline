@@ -1,6 +1,6 @@
 ---
 id: daviess-county-detention-center-daviess-ky
-title: "Daviess County Detention Center — Daviess, KY"
+title: "Daviess County Detention Center — Owensboro, KY"
 type: igsa
 county: "Daviess"
 state: "KY"

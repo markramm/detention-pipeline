@@ -1,6 +1,6 @@
 ---
 id: sccjamestown-tuolumne-ca
-title: "SCC/Jamestown — Tuolumne, CA"
+title: "SCC/Jamestown — Jamestown, CA"
 type: igsa
 county: "Tuolumne"
 state: "CA"

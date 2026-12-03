@@ -1,6 +1,6 @@
 ---
 id: eden-detention-ctr-concho-tx
-title: "Eden Detention Ctr — Concho, TX"
+title: "Eden Detention Ctr — Eden, TX"
 type: igsa
 county: "Concho"
 state: "TX"

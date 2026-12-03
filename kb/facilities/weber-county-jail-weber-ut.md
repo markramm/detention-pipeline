@@ -1,6 +1,6 @@
 ---
 id: weber-county-jail-weber-ut
-title: "Weber County Jail — Weber, UT"
+title: "Weber County Jail — Ogden, UT"
 type: igsa
 county: "Weber"
 state: "UT"

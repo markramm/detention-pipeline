@@ -1,6 +1,6 @@
 ---
 id: hendry-county-jail-hendry-fl
-title: "Hendry County Jail — Hendry, FL"
+title: "Hendry County Jail — Labelle, FL"
 type: igsa
 county: "Hendry"
 state: "FL"

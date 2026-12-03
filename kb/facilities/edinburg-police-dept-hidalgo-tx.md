@@ -1,6 +1,6 @@
 ---
 id: edinburg-police-dept-hidalgo-tx
-title: "Edinburg Police Dept. — Hidalgo, TX"
+title: "Edinburg Police Dept. — Edinburg, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

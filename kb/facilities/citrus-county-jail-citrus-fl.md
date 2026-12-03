@@ -1,6 +1,6 @@
 ---
 id: citrus-county-jail-citrus-fl
-title: "Citrus County Jail — Citrus, FL"
+title: "Citrus County Jail — Lecanto, FL"
 type: igsa
 county: "Citrus"
 state: "FL"

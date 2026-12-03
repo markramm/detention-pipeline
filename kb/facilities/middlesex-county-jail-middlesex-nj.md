@@ -1,6 +1,6 @@
 ---
 id: middlesex-county-jail-middlesex-nj
-title: "Middlesex County Jail — Middlesex, NJ"
+title: "Middlesex County Jail — North Brunswick, NJ"
 type: igsa
 county: "Middlesex"
 state: "NJ"

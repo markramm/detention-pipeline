@@ -1,6 +1,6 @@
 ---
 id: boston-holdroom-middlesex-ma
-title: "Boston Holdroom — Middlesex, MA"
+title: "Boston Holdroom — Burlington, MA"
 type: igsa
 county: "Middlesex"
 state: "MA"

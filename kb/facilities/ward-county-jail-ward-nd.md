@@ -1,6 +1,6 @@
 ---
 id: ward-county-jail-ward-nd
-title: "Ward County Jail — Ward, ND"
+title: "Ward County Jail — Minot, ND"
 type: igsa
 county: "Ward"
 state: "ND"

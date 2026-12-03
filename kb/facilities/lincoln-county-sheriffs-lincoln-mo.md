@@ -1,6 +1,6 @@
 ---
 id: lincoln-county-sheriffs-lincoln-mo
-title: "Lincoln County Sheriff's — Lincoln, MO"
+title: "Lincoln County Sheriff's — Troy, MO"
 type: igsa
 county: "Lincoln"
 state: "MO"

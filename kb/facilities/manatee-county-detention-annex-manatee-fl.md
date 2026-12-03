@@ -1,6 +1,6 @@
 ---
 id: manatee-county-detention-annex-manatee-fl
-title: "Manatee County Detention-Annex — Manatee, FL"
+title: "Manatee County Detention-Annex — Palmetto, FL"
 type: igsa
 county: "Manatee"
 state: "FL"

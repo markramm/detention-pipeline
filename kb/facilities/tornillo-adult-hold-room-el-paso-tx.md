@@ -1,6 +1,6 @@
 ---
 id: tornillo-adult-hold-room-el-paso-tx
-title: "Tornillo Adult Hold Room — El Paso, TX"
+title: "Tornillo Adult Hold Room — Tornillo, TX"
 type: igsa
 county: "El Paso"
 state: "TX"

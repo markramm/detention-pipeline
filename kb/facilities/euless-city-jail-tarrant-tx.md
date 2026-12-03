@@ -1,6 +1,6 @@
 ---
 id: euless-city-jail-tarrant-tx
-title: "Euless City Jail — Tarrant, TX"
+title: "Euless City Jail — Euless, TX"
 type: igsa
 county: "Tarrant"
 state: "TX"

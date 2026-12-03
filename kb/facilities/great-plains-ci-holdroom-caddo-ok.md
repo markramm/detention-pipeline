@@ -1,6 +1,6 @@
 ---
 id: great-plains-ci-holdroom-caddo-ok
-title: "Great Plains CI Holdroom — Caddo, OK"
+title: "Great Plains CI Holdroom — Hinton, OK"
 type: igsa
 county: "Caddo"
 state: "OK"

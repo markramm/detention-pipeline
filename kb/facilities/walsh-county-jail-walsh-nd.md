@@ -1,6 +1,6 @@
 ---
 id: walsh-county-jail-walsh-nd
-title: "Walsh County Jail — Walsh, ND"
+title: "Walsh County Jail — Grafton, ND"
 type: igsa
 county: "Walsh"
 state: "ND"

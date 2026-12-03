@@ -1,6 +1,6 @@
 ---
 id: leon-county-jail-leon-fl
-title: "Leon County Jail — Leon, FL"
+title: "Leon County Jail — Tallahassee, FL"
 type: igsa
 county: "Leon"
 state: "FL"

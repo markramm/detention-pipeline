@@ -1,6 +1,6 @@
 ---
 id: ursula-centralized-processing-cntr-hidalgo-tx
-title: "Ursula Centralized Processing Cntr — Hidalgo, TX"
+title: "Ursula Centralized Processing Cntr — Mcallen, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

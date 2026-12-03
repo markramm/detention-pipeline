@@ -1,6 +1,6 @@
 ---
 id: st-t-criminal-just-complx-st-thomas-vi
-title: "St T Criminal Just Complx — St. Thomas, VI"
+title: "St T Criminal Just Complx — Charlotte Amalie, VI"
 type: igsa
 county: "St. Thomas"
 state: "VI"

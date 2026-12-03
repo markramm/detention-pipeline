@@ -1,6 +1,6 @@
 ---
 id: sweetwater-county-jail-sweetwater-wy
-title: "Sweetwater County Jail — Sweetwater, WY"
+title: "Sweetwater County Jail — Rock Springs, WY"
 type: igsa
 county: "Sweetwater"
 state: "WY"

@@ -1,6 +1,6 @@
 ---
 id: santa-maria-sub-office-ero-santa-barbara-ca
-title: "Santa Maria Sub Office ERO — Santa Barbara, CA"
+title: "Santa Maria Sub Office ERO — Santa Maria, CA"
 type: igsa
 county: "Santa Barbara"
 state: "CA"

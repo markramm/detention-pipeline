@@ -1,6 +1,6 @@
 ---
 id: otero-county-detention-otero-nm
-title: "Otero County Detention — Otero, NM"
+title: "Otero County Detention — Alamogordo, NM"
 type: igsa
 county: "Otero"
 state: "NM"

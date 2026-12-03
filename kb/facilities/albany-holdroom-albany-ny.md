@@ -1,6 +1,6 @@
 ---
 id: albany-holdroom-albany-ny
-title: "Albany Holdroom — Albany, NY"
+title: "Albany Holdroom — Latham, NY"
 type: igsa
 county: "Albany"
 state: "NY"

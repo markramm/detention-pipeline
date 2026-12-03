@@ -1,6 +1,6 @@
 ---
 id: mclennan-county-jail-mclennan-tx
-title: "Mclennan County Jail — Mclennan, TX"
+title: "Mclennan County Jail — Waco, TX"
 type: igsa
 county: "Mclennan"
 state: "TX"

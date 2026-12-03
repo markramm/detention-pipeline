@@ -1,6 +1,6 @@
 ---
 id: boone-county-jail-boone-ky
-title: "Boone County Jail — Boone, KY"
+title: "Boone County Jail — Burlington, KY"
 type: igsa
 county: "Boone"
 state: "KY"

@@ -1,6 +1,6 @@
 ---
 id: josephine-co-jail-josephine-or
-title: "Josephine Co. Jail — Josephine, OR"
+title: "Josephine Co. Jail — Grants Pass, OR"
 type: igsa
 county: "Josephine"
 state: "OR"

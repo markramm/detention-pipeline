@@ -1,6 +1,6 @@
 ---
 id: st-croix-county-jail-st-croix-wi
-title: "St. Croix County Jail — St. Croix, WI"
+title: "St. Croix County Jail — Hudson, WI"
 type: igsa
 county: "St. Croix"
 state: "WI"

@@ -1,6 +1,6 @@
 ---
 id: hel-district-custody-lewis-and-clark-mt
-title: "Hel District Custody — Lewis And Clark, MT"
+title: "Hel District Custody — Helena, MT"
 type: igsa
 county: "Lewis And Clark"
 state: "MT"

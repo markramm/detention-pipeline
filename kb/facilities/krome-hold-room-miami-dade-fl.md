@@ -1,6 +1,6 @@
 ---
 id: krome-hold-room-miami-dade-fl
-title: "Krome Hold Room — Miami-Dade, FL"
+title: "Krome Hold Room — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

@@ -1,6 +1,6 @@
 ---
 id: bannock-county-jail-bannock-id
-title: "Bannock County Jail — Bannock, ID"
+title: "Bannock County Jail — Pocatello, ID"
 type: igsa
 county: "Bannock"
 state: "ID"

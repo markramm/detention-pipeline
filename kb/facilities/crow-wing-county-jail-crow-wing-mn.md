@@ -1,6 +1,6 @@
 ---
 id: crow-wing-county-jail-crow-wing-mn
-title: "Crow Wing County Jail — Crow Wing, MN"
+title: "Crow Wing County Jail — Brainerd, MN"
 type: igsa
 county: "Crow Wing"
 state: "MN"

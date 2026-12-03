@@ -1,6 +1,6 @@
 ---
 id: idaho-falls-hold-room-bonneville-id
-title: "Idaho Falls Hold Room — Bonneville, ID"
+title: "Idaho Falls Hold Room — Idaho Falls, ID"
 type: igsa
 county: "Bonneville"
 state: "ID"

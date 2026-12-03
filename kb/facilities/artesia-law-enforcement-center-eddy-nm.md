@@ -1,6 +1,6 @@
 ---
 id: artesia-law-enforcement-center-eddy-nm
-title: "Artesia Law Enforcement Center — Eddy, NM"
+title: "Artesia Law Enforcement Center — Artesia , NM"
 type: igsa
 county: "Eddy"
 state: "NM"

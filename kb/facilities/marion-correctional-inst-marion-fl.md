@@ -1,6 +1,6 @@
 ---
 id: marion-correctional-inst-marion-fl
-title: "Marion Correctional Inst. — Marion, FL"
+title: "Marion Correctional Inst. — Ocala, FL"
 type: igsa
 county: "Marion"
 state: "FL"

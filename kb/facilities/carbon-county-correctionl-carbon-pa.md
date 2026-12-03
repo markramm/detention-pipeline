@@ -1,6 +1,6 @@
 ---
 id: carbon-county-correctionl-carbon-pa
-title: "Carbon County Correctionl — Carbon, PA"
+title: "Carbon County Correctionl — Nesquehoning, PA"
 type: igsa
 county: "Carbon"
 state: "PA"

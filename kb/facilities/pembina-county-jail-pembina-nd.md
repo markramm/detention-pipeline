@@ -1,6 +1,6 @@
 ---
 id: pembina-county-jail-pembina-nd
-title: "Pembina County Jail — Pembina, ND"
+title: "Pembina County Jail — Cavalier, ND"
 type: igsa
 county: "Pembina"
 state: "ND"

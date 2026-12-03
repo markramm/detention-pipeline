@@ -1,6 +1,6 @@
 ---
 id: klamath-co-jail-klamath-or
-title: "Klamath Co Jail — Klamath, OR"
+title: "Klamath Co Jail — Klamath Falls, OR"
 type: igsa
 county: "Klamath"
 state: "OR"

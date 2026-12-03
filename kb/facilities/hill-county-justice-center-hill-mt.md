@@ -1,6 +1,6 @@
 ---
 id: hill-county-justice-center-hill-mt
-title: "Hill County Justice Center — Hill, MT"
+title: "Hill County Justice Center — Havre, MT"
 type: igsa
 county: "Hill"
 state: "MT"

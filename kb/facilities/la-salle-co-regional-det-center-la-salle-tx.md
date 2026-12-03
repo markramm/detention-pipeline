@@ -1,6 +1,6 @@
 ---
 id: la-salle-co-regional-det-center-la-salle-tx
-title: "La Salle Co Regional Det. Center — La Salle, TX"
+title: "La Salle Co Regional Det. Center — Encinal, TX"
 type: igsa
 county: "La Salle"
 state: "TX"

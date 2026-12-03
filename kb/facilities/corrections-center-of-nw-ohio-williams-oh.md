@@ -1,6 +1,6 @@
 ---
 id: corrections-center-of-nw-ohio-williams-oh
-title: "Corrections Center of NW Ohio — Williams, OH"
+title: "Corrections Center of NW Ohio — Stryker, OH"
 type: igsa
 county: "Williams"
 state: "OH"

@@ -1,6 +1,6 @@
 ---
 id: denver-cdf-ii-adams-co
-title: "Denver CDF II — Adams, CO"
+title: "Denver CDF II — Aurora, CO"
 type: igsa
 county: "Adams"
 state: "CO"

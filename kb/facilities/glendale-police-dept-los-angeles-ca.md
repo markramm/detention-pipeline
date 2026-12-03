@@ -1,6 +1,6 @@
 ---
 id: glendale-police-dept-los-angeles-ca
-title: "Glendale Police Dept — Los Angeles, CA"
+title: "Glendale Police Dept — Glendale, CA"
 type: igsa
 county: "Los Angeles"
 state: "CA"

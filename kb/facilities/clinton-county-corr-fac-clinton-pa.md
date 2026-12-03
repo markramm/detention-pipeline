@@ -1,6 +1,6 @@
 ---
 id: clinton-county-corr-fac-clinton-pa
-title: "Clinton County Corr. Fac. — Clinton, PA"
+title: "Clinton County Corr. Fac. — Mcelhattan, PA"
 type: igsa
 county: "Clinton"
 state: "PA"

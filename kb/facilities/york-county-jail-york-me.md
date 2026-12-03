@@ -1,6 +1,6 @@
 ---
 id: york-county-jail-york-me
-title: "York County Jail — York, ME"
+title: "York County Jail — Alfred, ME"
 type: igsa
 county: "York"
 state: "ME"

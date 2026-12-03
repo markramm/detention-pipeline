@@ -1,6 +1,6 @@
 ---
 id: reeves-co-juv-det-ctr-reeves-tx
-title: "Reeves Co. Juv. Det. Ctr. — Reeves, TX"
+title: "Reeves Co. Juv. Det. Ctr. — Pecos, TX"
 type: igsa
 county: "Reeves"
 state: "TX"

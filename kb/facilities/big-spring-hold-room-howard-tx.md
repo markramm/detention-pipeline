@@ -1,6 +1,6 @@
 ---
 id: big-spring-hold-room-howard-tx
-title: "Big Spring Hold Room — Howard, TX"
+title: "Big Spring Hold Room — Big Spring, TX"
 type: igsa
 county: "Howard"
 state: "TX"

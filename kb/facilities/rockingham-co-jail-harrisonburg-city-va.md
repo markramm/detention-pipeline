@@ -1,6 +1,6 @@
 ---
 id: rockingham-co-jail-harrisonburg-city-va
-title: "Rockingham Co. Jail — Harrisonburg City, VA"
+title: "Rockingham Co. Jail — Harrisonburg, VA"
 type: igsa
 county: "Harrisonburg City"
 state: "VA"

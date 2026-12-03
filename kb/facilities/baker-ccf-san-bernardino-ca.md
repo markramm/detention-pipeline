@@ -1,6 +1,6 @@
 ---
 id: baker-ccf-san-bernardino-ca
-title: "Baker CCF — San Bernardino, CA"
+title: "Baker CCF — Baker, CA"
 type: igsa
 county: "San Bernardino"
 state: "CA"

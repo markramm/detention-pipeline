@@ -1,6 +1,6 @@
 ---
 id: pottawattamie-county-jail-pottawattamie-ia
-title: "Pottawattamie County Jail — Pottawattamie, IA"
+title: "Pottawattamie County Jail — Council Bluffs, IA"
 type: igsa
 county: "Pottawattamie"
 state: "IA"

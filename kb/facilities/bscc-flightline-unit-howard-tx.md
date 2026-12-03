@@ -1,6 +1,6 @@
 ---
 id: bscc-flightline-unit-howard-tx
-title: "BSCC Flightline Unit — Howard, TX"
+title: "BSCC Flightline Unit — Big Spring, TX"
 type: igsa
 county: "Howard"
 state: "TX"

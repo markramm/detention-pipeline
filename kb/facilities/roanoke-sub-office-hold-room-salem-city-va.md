@@ -1,6 +1,6 @@
 ---
 id: roanoke-sub-office-hold-room-salem-city-va
-title: "Roanoke Sub-Office Hold Room — Salem City, VA"
+title: "Roanoke Sub-Office Hold Room — Salem, VA"
 type: igsa
 county: "Salem City"
 state: "VA"

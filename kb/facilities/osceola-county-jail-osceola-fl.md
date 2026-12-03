@@ -1,6 +1,6 @@
 ---
 id: osceola-county-jail-osceola-fl
-title: "Osceola County Jail — Osceola, FL"
+title: "Osceola County Jail — Kissimmee, FL"
 type: igsa
 county: "Osceola"
 state: "FL"

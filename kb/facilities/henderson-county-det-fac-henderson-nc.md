@@ -1,6 +1,6 @@
 ---
 id: henderson-county-det-fac-henderson-nc
-title: "Henderson County Det. Fac. — Henderson, NC"
+title: "Henderson County Det. Fac. — Hendersonville, NC"
 type: igsa
 county: "Henderson"
 state: "NC"

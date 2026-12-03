@@ -1,6 +1,6 @@
 ---
 id: alhambra-city-jail-los-angeles-ca
-title: "Alhambra City Jail — Los Angeles, CA"
+title: "Alhambra City Jail — Alhambra, CA"
 type: igsa
 county: "Los Angeles"
 state: "CA"

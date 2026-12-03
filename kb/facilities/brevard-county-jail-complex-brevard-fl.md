@@ -1,6 +1,6 @@
 ---
 id: brevard-county-jail-complex-brevard-fl
-title: "Brevard County Jail Complex — Brevard, FL"
+title: "Brevard County Jail Complex — Cocoa, FL"
 type: igsa
 county: "Brevard"
 state: "FL"

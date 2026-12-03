@@ -1,6 +1,6 @@
 ---
 id: henrico-county-jail-new-kent-va
-title: "Henrico County Jail — New Kent, VA"
+title: "Henrico County Jail — Barhamsville, VA"
 type: igsa
 county: "New Kent"
 state: "VA"

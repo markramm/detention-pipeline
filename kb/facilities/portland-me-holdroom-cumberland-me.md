@@ -1,6 +1,6 @@
 ---
 id: portland-me-holdroom-cumberland-me
-title: "Portland, ME Holdroom — Cumberland, ME"
+title: "Portland, ME Holdroom — Portland, ME"
 type: igsa
 county: "Cumberland"
 state: "ME"

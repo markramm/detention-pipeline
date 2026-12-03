@@ -1,6 +1,6 @@
 ---
 id: brush-holdroom-morgan-co
-title: "Brush Holdroom — Morgan, CO"
+title: "Brush Holdroom — Brush, CO"
 type: igsa
 county: "Morgan"
 state: "CO"

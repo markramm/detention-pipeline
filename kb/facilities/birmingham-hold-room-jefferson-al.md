@@ -1,6 +1,6 @@
 ---
 id: birmingham-hold-room-jefferson-al
-title: "Birmingham Hold Room — Jefferson, AL"
+title: "Birmingham Hold Room — Homewood, AL"
 type: igsa
 county: "Jefferson"
 state: "AL"

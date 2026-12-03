@@ -1,6 +1,6 @@
 ---
 id: adams-county-det-center-adams-ms
-title: "Adams County Det Center — Adams, MS"
+title: "Adams County Det Center — Natchez, MS"
 type: igsa
 county: "Adams"
 state: "MS"

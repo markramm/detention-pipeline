@@ -1,6 +1,6 @@
 ---
 id: hidalgo-county-detention-center-hidalgo-nm
-title: "Hidalgo County Detention Center — Hidalgo, NM"
+title: "Hidalgo County Detention Center — Lordsburg, NM"
 type: igsa
 county: "Hidalgo"
 state: "NM"

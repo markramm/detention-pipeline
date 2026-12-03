@@ -1,6 +1,6 @@
 ---
 id: chemung-county-jail-chemung-ny
-title: "Chemung County Jail — Chemung, NY"
+title: "Chemung County Jail — Elmira, NY"
 type: igsa
 county: "Chemung"
 state: "NY"

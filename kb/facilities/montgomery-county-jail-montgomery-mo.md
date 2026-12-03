@@ -1,6 +1,6 @@
 ---
 id: montgomery-county-jail-montgomery-mo
-title: "Montgomery County Jail — Montgomery, MO"
+title: "Montgomery County Jail — Montgomery City, MO"
 type: igsa
 county: "Montgomery"
 state: "MO"

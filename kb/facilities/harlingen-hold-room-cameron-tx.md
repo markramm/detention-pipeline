@@ -1,6 +1,6 @@
 ---
 id: harlingen-hold-room-cameron-tx
-title: "Harlingen Hold Room — Cameron, TX"
+title: "Harlingen Hold Room — Harlingen, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

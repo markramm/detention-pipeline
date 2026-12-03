@@ -1,6 +1,6 @@
 ---
 id: robert-a-deyton-detention-fac-clayton-ga
-title: "Robert A Deyton Detention Fac — Clayton, GA"
+title: "Robert A Deyton Detention Fac — Lovejoy, GA"
 type: igsa
 county: "Clayton"
 state: "GA"

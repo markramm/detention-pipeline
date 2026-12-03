@@ -1,6 +1,6 @@
 ---
 id: berks-hold-room-berks-pa
-title: "Berks Hold Room — Berks, PA"
+title: "Berks Hold Room — Leesport, PA"
 type: igsa
 county: "Berks"
 state: "PA"

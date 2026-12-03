@@ -1,6 +1,6 @@
 ---
 id: martin-county-jail-martin-tx
-title: "Martin County Jail — Martin, TX"
+title: "Martin County Jail — Stanton, TX"
 type: igsa
 county: "Martin"
 state: "TX"

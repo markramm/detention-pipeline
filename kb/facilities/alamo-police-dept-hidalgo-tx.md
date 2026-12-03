@@ -1,6 +1,6 @@
 ---
 id: alamo-police-dept-hidalgo-tx
-title: "Alamo Police Dept. — Hidalgo, TX"
+title: "Alamo Police Dept. — Alamo , TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

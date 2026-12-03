@@ -1,6 +1,6 @@
 ---
 id: charlotte-county-jail-charlotte-fl
-title: "Charlotte County Jail — Charlotte, FL"
+title: "Charlotte County Jail — Punta Gorda, FL"
 type: igsa
 county: "Charlotte"
 state: "FL"

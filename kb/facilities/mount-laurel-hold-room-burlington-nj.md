@@ -1,6 +1,6 @@
 ---
 id: mount-laurel-hold-room-burlington-nj
-title: "Mount Laurel Hold Room — Burlington, NJ"
+title: "Mount Laurel Hold Room — Mount Laurel, NJ"
 type: igsa
 county: "Burlington"
 state: "NJ"

@@ -1,6 +1,6 @@
 ---
 id: hall-county-sheriff-hall-ne
-title: "Hall County Sheriff — Hall, NE"
+title: "Hall County Sheriff — Grand Island, NE"
 type: igsa
 county: "Hall"
 state: "NE"

@@ -1,6 +1,6 @@
 ---
 id: new-hanover-co-det-center-new-hanover-nc
-title: "New Hanover Co Det Center — New Hanover, NC"
+title: "New Hanover Co Det Center — Castle Hayne, NC"
 type: igsa
 county: "New Hanover"
 state: "NC"

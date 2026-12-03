@@ -1,6 +1,6 @@
 ---
 id: arizona-state-prison-comp-pinal-az
-title: "Arizona State Prison Comp — Pinal, AZ"
+title: "Arizona State Prison Comp — Florence, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

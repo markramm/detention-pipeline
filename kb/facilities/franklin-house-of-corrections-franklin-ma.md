@@ -1,6 +1,6 @@
 ---
 id: franklin-house-of-corrections-franklin-ma
-title: "Franklin House of Corrections — Franklin, MA"
+title: "Franklin House of Corrections — Greenfield, MA"
 type: igsa
 county: "Franklin"
 state: "MA"

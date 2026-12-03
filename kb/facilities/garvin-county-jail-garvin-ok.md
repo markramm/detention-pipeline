@@ -1,6 +1,6 @@
 ---
 id: garvin-county-jail-garvin-ok
-title: "Garvin County Jail — Garvin, OK"
+title: "Garvin County Jail — Pauls Valley, OK"
 type: igsa
 county: "Garvin"
 state: "OK"

@@ -1,6 +1,6 @@
 ---
 id: cherokee-county-jail-cherokee-ok
-title: "Cherokee County Jail — Cherokee, OK"
+title: "Cherokee County Jail — Tahlequah, OK"
 type: igsa
 county: "Cherokee"
 state: "OK"

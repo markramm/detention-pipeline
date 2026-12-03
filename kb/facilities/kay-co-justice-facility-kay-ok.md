@@ -1,6 +1,6 @@
 ---
 id: kay-co-justice-facility-kay-ok
-title: "Kay Co Justice Facility — Kay, OK"
+title: "Kay Co Justice Facility — Newkirk, OK"
 type: igsa
 county: "Kay"
 state: "OK"

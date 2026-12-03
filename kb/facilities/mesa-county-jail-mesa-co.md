@@ -1,6 +1,6 @@
 ---
 id: mesa-county-jail-mesa-co
-title: "Mesa County Jail — Mesa, CO"
+title: "Mesa County Jail — Grand Junction, CO"
 type: igsa
 county: "Mesa"
 state: "CO"

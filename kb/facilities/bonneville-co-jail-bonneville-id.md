@@ -1,6 +1,6 @@
 ---
 id: bonneville-co-jail-bonneville-id
-title: "Bonneville Co. Jail — Bonneville, ID"
+title: "Bonneville Co. Jail — Idaho Falls, ID"
 type: igsa
 county: "Bonneville"
 state: "ID"

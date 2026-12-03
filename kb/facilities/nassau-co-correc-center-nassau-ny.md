@@ -1,6 +1,6 @@
 ---
 id: nassau-co-correc-center-nassau-ny
-title: "Nassau Co Correc Center — Nassau, NY"
+title: "Nassau Co Correc Center — East Meadow, NY"
 type: igsa
 county: "Nassau"
 state: "NY"

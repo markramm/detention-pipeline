@@ -1,6 +1,6 @@
 ---
 id: contra-costa-co-jailwest-contra-costa-ca
-title: "Contra Costa Co Jail/West — Contra Costa, CA"
+title: "Contra Costa Co Jail/West — Richmond, CA"
 type: igsa
 county: "Contra Costa"
 state: "CA"

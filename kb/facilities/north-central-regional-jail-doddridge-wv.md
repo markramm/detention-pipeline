@@ -1,6 +1,6 @@
 ---
 id: north-central-regional-jail-doddridge-wv
-title: "North Central Regional Jail — Doddridge, WV"
+title: "North Central Regional Jail — Greenwood, WV"
 type: igsa
 county: "Doddridge"
 state: "WV"

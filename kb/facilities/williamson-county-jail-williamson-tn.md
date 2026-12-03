@@ -1,6 +1,6 @@
 ---
 id: williamson-county-jail-williamson-tn
-title: "Williamson County Jail — Williamson, TN"
+title: "Williamson County Jail — Franklin, TN"
 type: igsa
 county: "Williamson"
 state: "TN"

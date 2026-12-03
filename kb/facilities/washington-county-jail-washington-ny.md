@@ -1,6 +1,6 @@
 ---
 id: washington-county-jail-washington-ny
-title: "Washington County Jail — Washington, NY"
+title: "Washington County Jail — Fort Edward, NY"
 type: igsa
 county: "Washington"
 state: "NY"

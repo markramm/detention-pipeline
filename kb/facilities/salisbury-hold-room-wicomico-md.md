@@ -1,6 +1,6 @@
 ---
 id: salisbury-hold-room-wicomico-md
-title: "Salisbury Hold Room — Wicomico, MD"
+title: "Salisbury Hold Room — Salisbury, MD"
 type: igsa
 county: "Wicomico"
 state: "MD"

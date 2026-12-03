@@ -1,6 +1,6 @@
 ---
 id: ferndale-hold-room-whatcom-wa
-title: "Ferndale Hold Room — Whatcom, WA"
+title: "Ferndale Hold Room — Ferndale, WA"
 type: igsa
 county: "Whatcom"
 state: "WA"

@@ -1,6 +1,6 @@
 ---
 id: nevada-southern-detention-center-nye-nv
-title: "Nevada Southern Detention Center — Nye, NV"
+title: "Nevada Southern Detention Center — Pahrump, NV"
 type: igsa
 county: "Nye"
 state: "NV"

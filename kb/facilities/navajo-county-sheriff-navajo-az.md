@@ -1,6 +1,6 @@
 ---
 id: navajo-county-sheriff-navajo-az
-title: "Navajo County Sheriff — Navajo, AZ"
+title: "Navajo County Sheriff — Holbrook, AZ"
 type: igsa
 county: "Navajo"
 state: "AZ"

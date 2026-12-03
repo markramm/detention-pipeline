@@ -1,6 +1,6 @@
 ---
 id: yellowstone-county-jail-yellowstone-mt
-title: "Yellowstone County Jail — Yellowstone, MT"
+title: "Yellowstone County Jail — Billings, MT"
 type: igsa
 county: "Yellowstone"
 state: "MT"

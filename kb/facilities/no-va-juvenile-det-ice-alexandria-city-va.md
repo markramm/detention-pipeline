@@ -1,6 +1,6 @@
 ---
 id: no-va-juvenile-det-ice-alexandria-city-va
-title: "No. Va. Juvenile Det - ICE — Alexandria City, VA"
+title: "No. Va. Juvenile Det - ICE — Alexandria, VA"
 type: igsa
 county: "Alexandria City"
 state: "VA"

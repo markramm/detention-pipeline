@@ -1,6 +1,6 @@
 ---
 id: apache-co-jail-apache-az
-title: "Apache Co. Jail — Apache, AZ"
+title: "Apache Co. Jail — St Johns, AZ"
 type: igsa
 county: "Apache"
 state: "AZ"

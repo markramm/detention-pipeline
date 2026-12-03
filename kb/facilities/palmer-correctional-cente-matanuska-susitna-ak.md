@@ -1,6 +1,6 @@
 ---
 id: palmer-correctional-cente-matanuska-susitna-ak
-title: "Palmer Correctional Cente — Matanuska-Susitna, AK"
+title: "Palmer Correctional Cente — Palmer, AK"
 type: igsa
 county: "Matanuska-Susitna"
 state: "AK"

@@ -1,6 +1,6 @@
 ---
 id: chattanooga-hold-room-hamilton-tn
-title: "Chattanooga Hold Room — Hamilton, TN"
+title: "Chattanooga Hold Room — Red Bank, TN"
 type: igsa
 county: "Hamilton"
 state: "TN"

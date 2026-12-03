@@ -1,6 +1,6 @@
 ---
 id: colo-springs-den-hsi-hold-el-paso-co
-title: "Colo Springs Den HSI Hold — El Paso, CO"
+title: "Colo Springs Den HSI Hold — Colorado Springs, CO"
 type: igsa
 county: "El Paso"
 state: "CO"

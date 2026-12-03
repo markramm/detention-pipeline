@@ -1,6 +1,6 @@
 ---
 id: washington-county-jail-washington-ut
-title: "Washington County Jail — Washington, UT"
+title: "Washington County Jail — Hurricane, UT"
 type: igsa
 county: "Washington"
 state: "UT"

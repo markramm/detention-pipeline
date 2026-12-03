@@ -1,6 +1,6 @@
 ---
 id: chautauqua-county-jail-chautauqua-ny
-title: "Chautauqua County Jail — Chautauqua, NY"
+title: "Chautauqua County Jail — Mayville, NY"
 type: igsa
 county: "Chautauqua"
 state: "NY"

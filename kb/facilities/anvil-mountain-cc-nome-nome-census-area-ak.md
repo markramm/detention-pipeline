@@ -1,6 +1,6 @@
 ---
 id: anvil-mountain-cc-nome-nome-census-area-ak
-title: "Anvil Mountain Cc, Nome, — Nome Census Area, AK"
+title: "Anvil Mountain Cc, Nome, — Nome, AK"
 type: igsa
 county: "Nome Census Area"
 state: "AK"

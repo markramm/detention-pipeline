@@ -1,6 +1,6 @@
 ---
 id: middlesex-county-hoc-billerica-middlesex-ma
-title: "Middlesex County H.O.C.-Billerica — Middlesex, MA"
+title: "Middlesex County H.O.C.-Billerica — Cambridge, MA"
 type: igsa
 county: "Middlesex"
 state: "MA"

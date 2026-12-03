@@ -1,6 +1,6 @@
 ---
 id: mcclennan-county-detention-center-mclennan-tx
-title: "Mcclennan County Detention Center — Mclennan, TX"
+title: "Mcclennan County Detention Center — Waco, TX"
 type: igsa
 county: "Mclennan"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: adair-county-regional-jail-adair-ky
-title: "Adair County Regional Jail — Adair, KY"
+title: "Adair County Regional Jail — Columbia, KY"
 type: igsa
 county: "Adair"
 state: "KY"

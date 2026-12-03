@@ -1,6 +1,6 @@
 ---
 id: umatilla-co-jail-umatilla-or
-title: "Umatilla Co Jail — Umatilla, OR"
+title: "Umatilla Co Jail — Pendleton, OR"
 type: igsa
 county: "Umatilla"
 state: "OR"

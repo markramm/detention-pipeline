@@ -1,6 +1,6 @@
 ---
 id: durango-holdroom-la-plata-co
-title: "Durango Holdroom — La Plata, CO"
+title: "Durango Holdroom — Durango, CO"
 type: igsa
 county: "La Plata"
 state: "CO"

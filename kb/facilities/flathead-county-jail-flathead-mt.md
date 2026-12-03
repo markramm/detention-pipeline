@@ -1,6 +1,6 @@
 ---
 id: flathead-county-jail-flathead-mt
-title: "Flathead County Jail — Flathead, MT"
+title: "Flathead County Jail — Kalispell, MT"
 type: igsa
 county: "Flathead"
 state: "MT"

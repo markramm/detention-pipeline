@@ -1,6 +1,6 @@
 ---
 id: allegany-county-jail-allegany-ny
-title: "Allegany County Jail — Allegany, NY"
+title: "Allegany County Jail — Belmont, NY"
 type: igsa
 county: "Allegany"
 state: "NY"

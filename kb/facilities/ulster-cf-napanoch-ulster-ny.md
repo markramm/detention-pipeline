@@ -1,6 +1,6 @@
 ---
 id: ulster-cf-napanoch-ulster-ny
-title: "Ulster CF, Napanoch — Ulster, NY"
+title: "Ulster CF, Napanoch — Napanoch, NY"
 type: igsa
 county: "Ulster"
 state: "NY"

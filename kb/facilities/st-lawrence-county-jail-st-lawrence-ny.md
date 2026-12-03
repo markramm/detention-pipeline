@@ -1,6 +1,6 @@
 ---
 id: st-lawrence-county-jail-st-lawrence-ny
-title: "St Lawrence County Jail — St. Lawrence, NY"
+title: "St Lawrence County Jail — Canton, NY"
 type: igsa
 county: "St. Lawrence"
 state: "NY"

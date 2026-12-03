@@ -1,6 +1,6 @@
 ---
 id: belmont-county-jail-belmont-oh
-title: "Belmont County Jail — Belmont, OH"
+title: "Belmont County Jail — St Clairsville, OH"
 type: igsa
 county: "Belmont"
 state: "OH"

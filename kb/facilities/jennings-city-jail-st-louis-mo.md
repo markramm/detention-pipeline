@@ -1,6 +1,6 @@
 ---
 id: jennings-city-jail-st-louis-mo
-title: "Jennings City Jail — St. Louis, MO"
+title: "Jennings City Jail — Jennings, MO"
 type: igsa
 county: "St. Louis"
 state: "MO"

@@ -1,6 +1,6 @@
 ---
 id: mahoning-county-jail-mahoning-oh
-title: "Mahoning County Jail — Mahoning, OH"
+title: "Mahoning County Jail — Youngstown, OH"
 type: igsa
 county: "Mahoning"
 state: "OH"

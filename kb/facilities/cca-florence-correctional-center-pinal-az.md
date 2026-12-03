@@ -1,6 +1,6 @@
 ---
 id: cca-florence-correctional-center-pinal-az
-title: "CCA, Florence Correctional Center — Pinal, AZ"
+title: "CCA, Florence Correctional Center — Florence, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

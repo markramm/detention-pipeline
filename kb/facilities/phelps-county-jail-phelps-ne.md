@@ -1,6 +1,6 @@
 ---
 id: phelps-county-jail-phelps-ne
-title: "Phelps County Jail — Phelps, NE"
+title: "Phelps County Jail — Holdrege, NE"
 type: igsa
 county: "Phelps"
 state: "NE"

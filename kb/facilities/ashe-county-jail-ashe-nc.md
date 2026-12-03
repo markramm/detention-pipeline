@@ -1,6 +1,6 @@
 ---
 id: ashe-county-jail-ashe-nc
-title: "Ashe County Jail — Ashe, NC"
+title: "Ashe County Jail — Jefferson, NC"
 type: igsa
 county: "Ashe"
 state: "NC"

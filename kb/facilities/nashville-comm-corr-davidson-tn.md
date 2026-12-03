@@ -1,6 +1,6 @@
 ---
 id: nashville-comm-corr-davidson-tn
-title: "Nashville Comm. Corr. — Davidson, TN"
+title: "Nashville Comm. Corr. — Nashville, TN"
 type: igsa
 county: "Davidson"
 state: "TN"

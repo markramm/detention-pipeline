@@ -1,6 +1,6 @@
 ---
 id: dekalb-county-jail-dekalb-ga
-title: "Dekalb County Jail — Dekalb, GA"
+title: "Dekalb County Jail — Decatur, GA"
 type: igsa
 county: "Dekalb"
 state: "GA"

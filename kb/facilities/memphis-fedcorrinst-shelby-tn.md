@@ -1,6 +1,6 @@
 ---
 id: memphis-fedcorrinst-shelby-tn
-title: "Memphis Fed.Corr.Inst. — Shelby, TN"
+title: "Memphis Fed.Corr.Inst. — Memphis, TN"
 type: igsa
 county: "Shelby"
 state: "TN"

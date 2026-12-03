@@ -1,6 +1,6 @@
 ---
 id: lompoc-usp-santa-barbara-ca
-title: "Lompoc USP — Santa Barbara, CA"
+title: "Lompoc USP — Lompoc, CA"
 type: igsa
 county: "Santa Barbara"
 state: "CA"

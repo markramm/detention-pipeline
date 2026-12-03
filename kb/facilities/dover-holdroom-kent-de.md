@@ -1,6 +1,6 @@
 ---
 id: dover-holdroom-kent-de
-title: "Dover Holdroom — Kent, DE"
+title: "Dover Holdroom — Dover, DE"
 type: igsa
 county: "Kent"
 state: "DE"

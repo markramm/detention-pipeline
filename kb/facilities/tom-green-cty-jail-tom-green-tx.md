@@ -1,6 +1,6 @@
 ---
 id: tom-green-cty-jail-tom-green-tx
-title: "Tom Green Cty Jail — Tom Green, TX"
+title: "Tom Green Cty Jail — San Angelo, TX"
 type: igsa
 county: "Tom Green"
 state: "TX"

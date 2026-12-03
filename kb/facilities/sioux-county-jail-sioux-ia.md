@@ -1,6 +1,6 @@
 ---
 id: sioux-county-jail-sioux-ia
-title: "Sioux County Jail — Sioux, IA"
+title: "Sioux County Jail — Orange City, IA"
 type: igsa
 county: "Sioux"
 state: "IA"

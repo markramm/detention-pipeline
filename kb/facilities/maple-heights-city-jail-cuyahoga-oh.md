@@ -1,6 +1,6 @@
 ---
 id: maple-heights-city-jail-cuyahoga-oh
-title: "Maple Heights City Jail — Cuyahoga, OH"
+title: "Maple Heights City Jail — Maple Heights, OH"
 type: igsa
 county: "Cuyahoga"
 state: "OH"

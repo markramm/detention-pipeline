@@ -1,6 +1,6 @@
 ---
 id: mohawk-correctional-oneida-ny
-title: "Mohawk Correctional — Oneida, NY"
+title: "Mohawk Correctional — Rome, NY"
 type: igsa
 county: "Oneida"
 state: "NY"

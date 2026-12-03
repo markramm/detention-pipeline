@@ -1,6 +1,6 @@
 ---
 id: lexington-processing-fayette-co-fayette-ky
-title: "Lexington Processing @ Fayette Co — Fayette, KY"
+title: "Lexington Processing @ Fayette Co — Lexington, KY"
 type: igsa
 county: "Fayette"
 state: "KY"

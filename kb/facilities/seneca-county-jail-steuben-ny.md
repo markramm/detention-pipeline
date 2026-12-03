@@ -1,6 +1,6 @@
 ---
 id: seneca-county-jail-steuben-ny
-title: "Seneca County Jail — Steuben, NY"
+title: "Seneca County Jail — Corning, NY"
 type: igsa
 county: "Steuben"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: lasalle-county-jail-la-salle-tx
-title: "Lasalle County Jail — La Salle, TX"
+title: "Lasalle County Jail — Cotulla, TX"
 type: igsa
 county: "La Salle"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: cameron-county-jail-cameron-tx
-title: "Cameron County Jail — Cameron, TX"
+title: "Cameron County Jail — Brownsville, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

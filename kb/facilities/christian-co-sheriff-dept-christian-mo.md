@@ -1,6 +1,6 @@
 ---
 id: christian-co-sheriff-dept-christian-mo
-title: "Christian Co Sheriff Dept — Christian, MO"
+title: "Christian Co Sheriff Dept — Ozark, MO"
 type: igsa
 county: "Christian"
 state: "MO"

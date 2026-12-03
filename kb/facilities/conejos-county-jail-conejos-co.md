@@ -1,6 +1,6 @@
 ---
 id: conejos-county-jail-conejos-co
-title: "Conejos County Jail — Conejos, CO"
+title: "Conejos County Jail — Antonito, CO"
 type: igsa
 county: "Conejos"
 state: "CO"

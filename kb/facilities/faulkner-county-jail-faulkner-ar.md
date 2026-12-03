@@ -1,6 +1,6 @@
 ---
 id: faulkner-county-jail-faulkner-ar
-title: "Faulkner County Jail — Faulkner, AR"
+title: "Faulkner County Jail — Conway, AR"
 type: igsa
 county: "Faulkner"
 state: "AR"

@@ -1,6 +1,6 @@
 ---
 id: fairfax-co-jail-fairfax-city-va
-title: "Fairfax Co Jail — Fairfax City, VA"
+title: "Fairfax Co Jail — Fairfax, VA"
 type: igsa
 county: "Fairfax City"
 state: "VA"

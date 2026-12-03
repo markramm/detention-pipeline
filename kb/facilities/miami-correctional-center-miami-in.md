@@ -1,6 +1,6 @@
 ---
 id: miami-correctional-center-miami-in
-title: "Miami Correctional Center — Miami, IN"
+title: "Miami Correctional Center — Bunkerhill, IN"
 type: igsa
 county: "Miami"
 state: "IN"

@@ -1,6 +1,6 @@
 ---
 id: imperial-county-jail-imperial-ca
-title: "Imperial County Jail — Imperial, CA"
+title: "Imperial County Jail — El Centro, CA"
 type: igsa
 county: "Imperial"
 state: "CA"

@@ -1,6 +1,6 @@
 ---
 id: cibola-county-correctional-center-cibola-nm
-title: "Cibola County Correctional Center — Cibola, NM"
+title: "Cibola County Correctional Center — Milan, NM"
 type: igsa
 county: "Cibola"
 state: "NM"

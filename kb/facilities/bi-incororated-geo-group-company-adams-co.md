@@ -1,6 +1,6 @@
 ---
 id: bi-incororated-geo-group-company-adams-co
-title: "BI Incororated, GEO Group Company — Adams, CO"
+title: "BI Incororated, GEO Group Company — Aurora, CO"
 type: igsa
 county: "Adams"
 state: "CO"

@@ -1,6 +1,6 @@
 ---
 id: riverside-reg-jail-hopewell-city-va
-title: "Riverside Reg Jail — Hopewell City, VA"
+title: "Riverside Reg Jail — Hopewell, VA"
 type: igsa
 county: "Hopewell City"
 state: "VA"

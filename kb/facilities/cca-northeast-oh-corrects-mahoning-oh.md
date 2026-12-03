@@ -1,6 +1,6 @@
 ---
 id: cca-northeast-oh-corrects-mahoning-oh
-title: "CCA Northeast OH Corrects — Mahoning, OH"
+title: "CCA Northeast OH Corrects — Youngstown, OH"
 type: igsa
 county: "Mahoning"
 state: "OH"

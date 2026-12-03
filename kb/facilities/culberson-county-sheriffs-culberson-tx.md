@@ -1,6 +1,6 @@
 ---
 id: culberson-county-sheriffs-culberson-tx
-title: "Culberson County Sheriff's — Culberson, TX"
+title: "Culberson County Sheriff's — Van Horn, TX"
 type: igsa
 county: "Culberson"
 state: "TX"

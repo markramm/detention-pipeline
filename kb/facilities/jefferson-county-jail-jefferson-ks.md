@@ -1,6 +1,6 @@
 ---
 id: jefferson-county-jail-jefferson-ks
-title: "Jefferson County Jail — Jefferson, KS"
+title: "Jefferson County Jail — Oskaloosa, KS"
 type: igsa
 county: "Jefferson"
 state: "KS"

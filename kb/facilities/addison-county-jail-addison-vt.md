@@ -1,6 +1,6 @@
 ---
 id: addison-county-jail-addison-vt
-title: "Addison County Jail — Addison, VT"
+title: "Addison County Jail — Middlebury, VT"
 type: igsa
 county: "Addison"
 state: "VT"

@@ -1,6 +1,6 @@
 ---
 id: petersburg-fedcorrinst-hopewell-city-va
-title: "Petersburg Fed.Corr.Inst. — Hopewell City, VA"
+title: "Petersburg Fed.Corr.Inst. — Hopewell, VA"
 type: igsa
 county: "Hopewell City"
 state: "VA"

@@ -1,6 +1,6 @@
 ---
 id: norfolk-city-jail-norfolk-city-va
-title: "Norfolk City Jail — Norfolk City, VA"
+title: "Norfolk City Jail — Norfolk, VA"
 type: igsa
 county: "Norfolk City"
 state: "VA"

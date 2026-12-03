@@ -1,6 +1,6 @@
 ---
 id: bourbon-co-det-center-bourbon-ky
-title: "Bourbon Co Det Center — Bourbon, KY"
+title: "Bourbon Co Det Center — Paris, KY"
 type: igsa
 county: "Bourbon"
 state: "KY"

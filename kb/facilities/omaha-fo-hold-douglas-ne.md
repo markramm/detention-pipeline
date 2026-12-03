@@ -1,6 +1,6 @@
 ---
 id: omaha-fo-hold-douglas-ne
-title: "Omaha FO Hold — Douglas, NE"
+title: "Omaha FO Hold — Omaha, NE"
 type: igsa
 county: "Douglas"
 state: "NE"

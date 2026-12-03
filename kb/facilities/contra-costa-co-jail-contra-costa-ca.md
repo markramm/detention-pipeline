@@ -1,6 +1,6 @@
 ---
 id: contra-costa-co-jail-contra-costa-ca
-title: "Contra Costa Co. Jail — Contra Costa, CA"
+title: "Contra Costa Co. Jail — Martinez, CA"
 type: igsa
 county: "Contra Costa"
 state: "CA"

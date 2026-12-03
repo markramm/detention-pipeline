@@ -1,6 +1,6 @@
 ---
 id: goshen-county-jail-goshen-wy
-title: "Goshen County Jail — Goshen, WY"
+title: "Goshen County Jail — Torrington, WY"
 type: igsa
 county: "Goshen"
 state: "WY"

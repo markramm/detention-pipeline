@@ -1,6 +1,6 @@
 ---
 id: pender-county-jail-pender-nc
-title: "Pender County Jail — Pender, NC"
+title: "Pender County Jail — Burgaw, NC"
 type: igsa
 county: "Pender"
 state: "NC"

@@ -1,6 +1,6 @@
 ---
 id: pecos-criminal-justice-center-reeves-tx
-title: "Pecos Criminal Justice Center — Reeves, TX"
+title: "Pecos Criminal Justice Center — Pecos, TX"
 type: igsa
 county: "Reeves"
 state: "TX"

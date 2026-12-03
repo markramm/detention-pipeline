@@ -1,6 +1,6 @@
 ---
 id: douglas-county-detention-center-douglas-co
-title: "Douglas County Detention Center — Douglas, CO"
+title: "Douglas County Detention Center — Castle Rock, CO"
 type: igsa
 county: "Douglas"
 state: "CO"

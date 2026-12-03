@@ -1,6 +1,6 @@
 ---
 id: des-moines-hold-room-polk-ia
-title: "Des Moines Hold Room — Polk, IA"
+title: "Des Moines Hold Room — Des Moines, IA"
 type: igsa
 county: "Polk"
 state: "IA"

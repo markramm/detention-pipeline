@@ -1,6 +1,6 @@
 ---
 id: van-buren-township-pd-wayne-mi
-title: "Van Buren Township PD — Wayne, MI"
+title: "Van Buren Township PD — Belleville, MI"
 type: igsa
 county: "Wayne"
 state: "MI"

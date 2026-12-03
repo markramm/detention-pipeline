@@ -1,6 +1,6 @@
 ---
 id: douglas-county-correction-douglas-ne
-title: "Douglas County Correction — Douglas, NE"
+title: "Douglas County Correction — Omaha, NE"
 type: igsa
 county: "Douglas"
 state: "NE"

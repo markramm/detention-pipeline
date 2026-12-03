@@ -1,6 +1,6 @@
 ---
 id: san-miguel-county-det-ctr-san-miguel-nm
-title: "San Miguel County Det Ctr — San Miguel, NM"
+title: "San Miguel County Det Ctr — Las Vegas, NM"
 type: igsa
 county: "San Miguel"
 state: "NM"

@@ -1,6 +1,6 @@
 ---
 id: natrona-co-juv-det-center-natrona-wy
-title: "Natrona Co. Juv. Det. Center — Natrona, WY"
+title: "Natrona Co. Juv. Det. Center — Casper, WY"
 type: igsa
 county: "Natrona"
 state: "WY"

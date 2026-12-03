@@ -1,6 +1,6 @@
 ---
 id: roberts-co-jail-sd-roberts-sd
-title: "Roberts Co. Jail, SD — Roberts, SD"
+title: "Roberts Co. Jail, SD — Sisseton, SD"
 type: igsa
 county: "Roberts"
 state: "SD"

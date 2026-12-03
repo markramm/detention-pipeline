@@ -1,6 +1,6 @@
 ---
 id: henderson-detention-clark-nv
-title: "Henderson Detention — Clark, NV"
+title: "Henderson Detention — Henderson, NV"
 type: igsa
 county: "Clark"
 state: "NV"

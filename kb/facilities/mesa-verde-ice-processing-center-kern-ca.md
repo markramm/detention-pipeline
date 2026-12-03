@@ -1,6 +1,6 @@
 ---
 id: mesa-verde-ice-processing-center-kern-ca
-title: "Mesa Verde ICE Processing Center — Kern, CA"
+title: "Mesa Verde ICE Processing Center — Bakersfield, CA"
 type: igsa
 county: "Kern"
 state: "CA"

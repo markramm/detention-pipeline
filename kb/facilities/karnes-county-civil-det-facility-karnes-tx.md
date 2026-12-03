@@ -1,6 +1,6 @@
 ---
 id: karnes-county-civil-det-facility-karnes-tx
-title: "Karnes County Civil Det. Facility — Karnes, TX"
+title: "Karnes County Civil Det. Facility — Karnes City, TX"
 type: igsa
 county: "Karnes"
 state: "TX"

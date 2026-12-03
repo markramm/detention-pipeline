@@ -1,6 +1,6 @@
 ---
 id: in-dept-of-corrections-marion-in
-title: "IN Dept. Of Corrections — Marion, IN"
+title: "IN Dept. Of Corrections — Indianapolis, IN"
 type: igsa
 county: "Marion"
 state: "IN"

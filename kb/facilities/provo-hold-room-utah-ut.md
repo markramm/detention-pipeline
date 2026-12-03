@@ -1,6 +1,6 @@
 ---
 id: provo-hold-room-utah-ut
-title: "Provo Hold Room — Utah, UT"
+title: "Provo Hold Room — Spanish Fork, UT"
 type: igsa
 county: "Utah"
 state: "UT"

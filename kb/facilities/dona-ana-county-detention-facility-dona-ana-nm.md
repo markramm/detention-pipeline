@@ -1,6 +1,6 @@
 ---
 id: dona-ana-county-detention-facility-dona-ana-nm
-title: "Dona Ana County Detention Facility — Dona Ana, NM"
+title: "Dona Ana County Detention Facility — Las Cruces, NM"
 type: igsa
 county: "Dona Ana"
 state: "NM"

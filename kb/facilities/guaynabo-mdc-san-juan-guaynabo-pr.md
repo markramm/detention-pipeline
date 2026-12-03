@@ -1,6 +1,6 @@
 ---
 id: guaynabo-mdc-san-juan-guaynabo-pr
-title: "Guaynabo MDC (San Juan) — Guaynabo, PR"
+title: "Guaynabo MDC (San Juan) — San Juan, PR"
 type: igsa
 county: "Guaynabo"
 state: "PR"

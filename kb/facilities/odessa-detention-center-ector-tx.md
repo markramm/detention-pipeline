@@ -1,6 +1,6 @@
 ---
 id: odessa-detention-center-ector-tx
-title: "Odessa Detention Center — Ector, TX"
+title: "Odessa Detention Center — Odessa, TX"
 type: igsa
 county: "Ector"
 state: "TX"

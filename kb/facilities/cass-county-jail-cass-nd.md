@@ -1,6 +1,6 @@
 ---
 id: cass-county-jail-cass-nd
-title: "Cass County Jail — Cass, ND"
+title: "Cass County Jail — Fargo, ND"
 type: igsa
 county: "Cass"
 state: "ND"

@@ -1,6 +1,6 @@
 ---
 id: louisville-hold-room-jefferson-ky
-title: "Louisville Hold Room — Jefferson, KY"
+title: "Louisville Hold Room — Louisville, KY"
 type: igsa
 county: "Jefferson"
 state: "KY"

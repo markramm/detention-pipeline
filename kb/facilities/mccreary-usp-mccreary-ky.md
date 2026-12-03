@@ -1,6 +1,6 @@
 ---
 id: mccreary-usp-mccreary-ky
-title: "Mccreary USP — Mccreary, KY"
+title: "Mccreary USP — Pine Knot, KY"
 type: igsa
 county: "Mccreary"
 state: "KY"

@@ -1,6 +1,6 @@
 ---
 id: collier-county-sheriff-collier-fl
-title: "Collier County Sheriff — Collier, FL"
+title: "Collier County Sheriff — Naples, FL"
 type: igsa
 county: "Collier"
 state: "FL"

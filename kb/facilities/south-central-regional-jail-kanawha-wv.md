@@ -1,6 +1,6 @@
 ---
 id: south-central-regional-jail-kanawha-wv
-title: "South Central Regional Jail — Kanawha, WV"
+title: "South Central Regional Jail — Charleston, WV"
 type: igsa
 county: "Kanawha"
 state: "WV"

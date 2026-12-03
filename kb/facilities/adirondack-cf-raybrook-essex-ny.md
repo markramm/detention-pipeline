@@ -1,6 +1,6 @@
 ---
 id: adirondack-cf-raybrook-essex-ny
-title: "Adirondack CF, Raybrook — Essex, NY"
+title: "Adirondack CF, Raybrook — Ray Brook, NY"
 type: igsa
 county: "Essex"
 state: "NY"

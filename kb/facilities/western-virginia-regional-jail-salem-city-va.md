@@ -1,6 +1,6 @@
 ---
 id: western-virginia-regional-jail-salem-city-va
-title: "Western Virginia Regional Jail — Salem City, VA"
+title: "Western Virginia Regional Jail — Salem, VA"
 type: igsa
 county: "Salem City"
 state: "VA"

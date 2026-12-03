@@ -1,6 +1,6 @@
 ---
 id: platte-county-jail-platte-mo
-title: "Platte County Jail — Platte, MO"
+title: "Platte County Jail — Platte City, MO"
 type: igsa
 county: "Platte"
 state: "MO"

@@ -1,6 +1,6 @@
 ---
 id: imperial-sub-office-hold-room-imperial-ca
-title: "Imperial Sub Office Hold Room — Imperial, CA"
+title: "Imperial Sub Office Hold Room — Calexico, CA"
 type: igsa
 county: "Imperial"
 state: "CA"

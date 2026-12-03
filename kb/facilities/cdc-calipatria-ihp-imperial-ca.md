@@ -1,6 +1,6 @@
 ---
 id: cdc-calipatria-ihp-imperial-ca
-title: "CDC Calipatria IHP — Imperial, CA"
+title: "CDC Calipatria IHP — Calipatria, CA"
 type: igsa
 county: "Imperial"
 state: "CA"

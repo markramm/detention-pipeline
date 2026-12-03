@@ -1,6 +1,6 @@
 ---
 id: walton-county-doc-walton-fl
-title: "Walton County D.O.C. — Walton, FL"
+title: "Walton County D.O.C. — Defuniak Springs, FL"
 type: igsa
 county: "Walton"
 state: "FL"

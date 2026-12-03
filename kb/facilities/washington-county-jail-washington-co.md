@@ -1,6 +1,6 @@
 ---
 id: washington-county-jail-washington-co
-title: "Washington County Jail — Washington, CO"
+title: "Washington County Jail — Akron, CO"
 type: igsa
 county: "Washington"
 state: "CO"

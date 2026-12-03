@@ -1,6 +1,6 @@
 ---
 id: etowah-ero-hold-room-etowah-al
-title: "Etowah ERO Hold Room — Etowah, AL"
+title: "Etowah ERO Hold Room — Gadsden, AL"
 type: igsa
 county: "Etowah"
 state: "AL"

@@ -1,6 +1,6 @@
 ---
 id: pinal-county-jail-pinal-az
-title: "Pinal County Jail — Pinal, AZ"
+title: "Pinal County Jail — Florence, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

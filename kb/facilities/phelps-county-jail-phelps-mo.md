@@ -1,6 +1,6 @@
 ---
 id: phelps-county-jail-phelps-mo
-title: "Phelps County Jail — Phelps, MO"
+title: "Phelps County Jail — Rolla, MO"
 type: igsa
 county: "Phelps"
 state: "MO"

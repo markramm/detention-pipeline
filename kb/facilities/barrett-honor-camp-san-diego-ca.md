@@ -1,6 +1,6 @@
 ---
 id: barrett-honor-camp-san-diego-ca
-title: "Barrett Honor Camp — San Diego, CA"
+title: "Barrett Honor Camp — Alpine, CA"
 type: igsa
 county: "San Diego"
 state: "CA"

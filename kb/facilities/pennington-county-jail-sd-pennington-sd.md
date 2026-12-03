@@ -1,6 +1,6 @@
 ---
 id: pennington-county-jail-sd-pennington-sd
-title: "Pennington County Jail SD — Pennington, SD"
+title: "Pennington County Jail SD — Rapid City, SD"
 type: igsa
 county: "Pennington"
 state: "SD"

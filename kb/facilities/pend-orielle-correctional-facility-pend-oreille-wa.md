@@ -1,6 +1,6 @@
 ---
 id: pend-orielle-correctional-facility-pend-oreille-wa
-title: "Pend Orielle Correctional Facility — Pend Oreille, WA"
+title: "Pend Orielle Correctional Facility — Newport, WA"
 type: igsa
 county: "Pend Oreille"
 state: "WA"

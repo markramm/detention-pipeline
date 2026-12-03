@@ -1,6 +1,6 @@
 ---
 id: lexinton-fedmed-center-fayette-ky
-title: "Lexinton Fed.Med Center — Fayette, KY"
+title: "Lexinton Fed.Med Center — Lexington, KY"
 type: igsa
 county: "Fayette"
 state: "KY"

@@ -1,6 +1,6 @@
 ---
 id: hopkins-county-jail-hopkins-ky
-title: "Hopkins County Jail — Hopkins, KY"
+title: "Hopkins County Jail — Madisonville, KY"
 type: igsa
 county: "Hopkins"
 state: "KY"

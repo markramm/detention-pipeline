@@ -1,6 +1,6 @@
 ---
 id: corpus-christi-eor-hold-room-nueces-tx
-title: "Corpus Christi EOR Hold Room — Nueces, TX"
+title: "Corpus Christi EOR Hold Room — Corpus Christi, TX"
 type: igsa
 county: "Nueces"
 state: "TX"

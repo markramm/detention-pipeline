@@ -1,6 +1,6 @@
 ---
 id: mckinley-county-adult-det-cen-mckinley-nm
-title: "Mckinley County Adult Det. Cen. — Mckinley, NM"
+title: "Mckinley County Adult Det. Cen. — Gallup, NM"
 type: igsa
 county: "Mckinley"
 state: "NM"

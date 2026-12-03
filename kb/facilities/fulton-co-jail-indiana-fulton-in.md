@@ -1,6 +1,6 @@
 ---
 id: fulton-co-jail-indiana-fulton-in
-title: "Fulton Co Jail Indiana — Fulton, IN"
+title: "Fulton Co Jail Indiana — Rochester, IN"
 type: igsa
 county: "Fulton"
 state: "IN"

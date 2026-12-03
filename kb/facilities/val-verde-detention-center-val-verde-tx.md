@@ -1,6 +1,6 @@
 ---
 id: val-verde-detention-center-val-verde-tx
-title: "Val Verde Detention Center — Val Verde, TX"
+title: "Val Verde Detention Center — Del Rio, TX"
 type: igsa
 county: "Val Verde"
 state: "TX"

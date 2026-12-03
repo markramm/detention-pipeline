@@ -1,6 +1,6 @@
 ---
 id: imperial-regional-adult-det-fac-imperial-ca
-title: "Imperial Regional Adult Det Fac — Imperial, CA"
+title: "Imperial Regional Adult Det Fac — Calexico, CA"
 type: igsa
 county: "Imperial"
 state: "CA"

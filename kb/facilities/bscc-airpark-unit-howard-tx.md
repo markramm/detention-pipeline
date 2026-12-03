@@ -1,6 +1,6 @@
 ---
 id: bscc-airpark-unit-howard-tx
-title: "BSCC Airpark Unit — Howard, TX"
+title: "BSCC Airpark Unit — Big Spring, TX"
 type: igsa
 county: "Howard"
 state: "TX"

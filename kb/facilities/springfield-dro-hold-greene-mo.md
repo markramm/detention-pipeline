@@ -1,6 +1,6 @@
 ---
 id: springfield-dro-hold-greene-mo
-title: "Springfield Dro Hold — Greene, MO"
+title: "Springfield Dro Hold — Strafford, MO"
 type: igsa
 county: "Greene"
 state: "MO"

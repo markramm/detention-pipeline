@@ -1,6 +1,6 @@
 ---
 id: fishkill-cf-beacon-ny-dutchess-ny
-title: "Fishkill C.F. Beacon Ny — Dutchess, NY"
+title: "Fishkill C.F. Beacon Ny — Beacon, NY"
 type: igsa
 county: "Dutchess"
 state: "NY"

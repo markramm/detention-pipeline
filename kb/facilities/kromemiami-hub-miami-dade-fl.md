@@ -1,6 +1,6 @@
 ---
 id: kromemiami-hub-miami-dade-fl
-title: "Krome/Miami Hub — Miami-Dade, FL"
+title: "Krome/Miami Hub — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

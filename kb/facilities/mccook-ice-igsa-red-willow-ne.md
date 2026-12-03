@@ -1,6 +1,6 @@
 ---
 id: mccook-ice-igsa-red-willow-ne
-title: "McCook ICE IGSA — Red Willow, NE"
+title: "McCook ICE IGSA — McCook, NE"
 type: igsa
 county: "Red Willow"
 state: "NE"

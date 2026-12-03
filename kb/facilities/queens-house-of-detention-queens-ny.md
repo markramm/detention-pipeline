@@ -1,6 +1,6 @@
 ---
 id: queens-house-of-detention-queens-ny
-title: "Queens House Of Detention — Queens, NY"
+title: "Queens House Of Detention — Kew Gardens, NY"
 type: igsa
 county: "Queens"
 state: "NY"

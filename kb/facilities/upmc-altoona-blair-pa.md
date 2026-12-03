@@ -1,6 +1,6 @@
 ---
 id: upmc-altoona-blair-pa
-title: "UPMC Altoona — Blair, PA"
+title: "UPMC Altoona — Altoona, PA"
 type: igsa
 county: "Blair"
 state: "PA"

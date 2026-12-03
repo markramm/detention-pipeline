@@ -1,6 +1,6 @@
 ---
 id: rio-cosumnes-corrections-rccc-sacramento-ca
-title: "Rio Cosumnes Corrections-RCCC — Sacramento, CA"
+title: "Rio Cosumnes Corrections-RCCC — Elk Grove, CA"
 type: igsa
 county: "Sacramento"
 state: "CA"

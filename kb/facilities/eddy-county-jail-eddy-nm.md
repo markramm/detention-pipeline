@@ -1,6 +1,6 @@
 ---
 id: eddy-county-jail-eddy-nm
-title: "Eddy County Jail — Eddy, NM"
+title: "Eddy County Jail — Carlsbad, NM"
 type: igsa
 county: "Eddy"
 state: "NM"

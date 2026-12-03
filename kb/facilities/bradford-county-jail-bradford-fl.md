@@ -1,6 +1,6 @@
 ---
 id: bradford-county-jail-bradford-fl
-title: "Bradford County Jail — Bradford, FL"
+title: "Bradford County Jail — Starke, FL"
 type: igsa
 county: "Bradford"
 state: "FL"

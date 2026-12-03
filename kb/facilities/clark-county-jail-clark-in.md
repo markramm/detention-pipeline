@@ -1,6 +1,6 @@
 ---
 id: clark-county-jail-clark-in
-title: "Clark County Jail — Clark, IN"
+title: "Clark County Jail — Jeffersonville, IN"
 type: igsa
 county: "Clark"
 state: "IN"

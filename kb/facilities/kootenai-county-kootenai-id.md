@@ -1,6 +1,6 @@
 ---
 id: kootenai-county-kootenai-id
-title: "Kootenai County — Kootenai, ID"
+title: "Kootenai County — Coeur D'Alene, ID"
 type: igsa
 county: "Kootenai"
 state: "ID"

@@ -1,6 +1,6 @@
 ---
 id: shawnee-county-juvdetctr-shawnee-ks
-title: "Shawnee County Juv.Det.Ctr — Shawnee, KS"
+title: "Shawnee County Juv.Det.Ctr — Topeka, KS"
 type: igsa
 county: "Shawnee"
 state: "KS"

@@ -1,6 +1,6 @@
 ---
 id: seminole-county-jail-seminole-fl
-title: "Seminole County Jail — Seminole, FL"
+title: "Seminole County Jail — Sanford, FL"
 type: igsa
 county: "Seminole"
 state: "FL"

@@ -1,6 +1,6 @@
 ---
 id: hampden-cohouse-of-corr-hampden-ma
-title: "Hampden Co.House Of Corr. — Hampden, MA"
+title: "Hampden Co.House Of Corr. — Ludlow, MA"
 type: igsa
 county: "Hampden"
 state: "MA"

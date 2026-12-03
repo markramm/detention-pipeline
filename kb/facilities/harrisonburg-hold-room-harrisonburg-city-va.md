@@ -1,6 +1,6 @@
 ---
 id: harrisonburg-hold-room-harrisonburg-city-va
-title: "Harrisonburg Hold Room — Harrisonburg City, VA"
+title: "Harrisonburg Hold Room — Harrisonburg, VA"
 type: igsa
 county: "Harrisonburg City"
 state: "VA"

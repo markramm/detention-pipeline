@@ -1,6 +1,6 @@
 ---
 id: coos-county-jail-coos-nh
-title: "Coos County Jail — Coos, NH"
+title: "Coos County Jail — West Stewartstown, NH"
 type: igsa
 county: "Coos"
 state: "NH"

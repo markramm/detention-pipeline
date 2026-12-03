@@ -1,6 +1,6 @@
 ---
 id: ray-brook-fedcorrinst-essex-ny
-title: "Ray Brook Fed.Corr.Inst. — Essex, NY"
+title: "Ray Brook Fed.Corr.Inst. — Ray Brook, NY"
 type: igsa
 county: "Essex"
 state: "NY"

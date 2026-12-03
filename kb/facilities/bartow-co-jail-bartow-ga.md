@@ -1,6 +1,6 @@
 ---
 id: bartow-co-jail-bartow-ga
-title: "Bartow Co Jail — Bartow, GA"
+title: "Bartow Co Jail — Cartersville, GA"
 type: igsa
 county: "Bartow"
 state: "GA"

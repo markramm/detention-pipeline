@@ -1,6 +1,6 @@
 ---
 id: florence-staging-facility-pinal-az
-title: "Florence Staging Facility — Pinal, AZ"
+title: "Florence Staging Facility — Florence, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

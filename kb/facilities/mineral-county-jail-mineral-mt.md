@@ -1,6 +1,6 @@
 ---
 id: mineral-county-jail-mineral-mt
-title: "Mineral County Jail — Mineral, MT"
+title: "Mineral County Jail — Superior, MT"
 type: igsa
 county: "Mineral"
 state: "MT"

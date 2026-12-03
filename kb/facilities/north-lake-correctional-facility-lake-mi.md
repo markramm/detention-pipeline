@@ -1,6 +1,6 @@
 ---
 id: north-lake-correctional-facility-lake-mi
-title: "North Lake Correctional Facility — Lake, MI"
+title: "North Lake Correctional Facility — Baldwin, MI"
 type: igsa
 county: "Lake"
 state: "MI"

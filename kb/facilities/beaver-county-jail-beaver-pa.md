@@ -1,6 +1,6 @@
 ---
 id: beaver-county-jail-beaver-pa
-title: "Beaver County Jail — Beaver, PA"
+title: "Beaver County Jail — Aliquippa, PA"
 type: igsa
 county: "Beaver"
 state: "PA"

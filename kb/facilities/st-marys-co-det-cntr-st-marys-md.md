@@ -1,6 +1,6 @@
 ---
 id: st-marys-co-det-cntr-st-marys-md
-title: "St. Mary's Co Det Cntr — St. Mary's, MD"
+title: "St. Mary's Co Det Cntr — Leonardtown, MD"
 type: igsa
 county: "St. Mary's"
 state: "MD"

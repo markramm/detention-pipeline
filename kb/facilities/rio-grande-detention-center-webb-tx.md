@@ -1,6 +1,6 @@
 ---
 id: rio-grande-detention-center-webb-tx
-title: "Rio Grande Detention Center — Webb, TX"
+title: "Rio Grande Detention Center — Laredo, TX"
 type: igsa
 county: "Webb"
 state: "TX"

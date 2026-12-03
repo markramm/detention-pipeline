@@ -1,6 +1,6 @@
 ---
 id: woodbury-county-jail-woodbury-ia
-title: "Woodbury County Jail — Woodbury, IA"
+title: "Woodbury County Jail — Sioux City, IA"
 type: igsa
 county: "Woodbury"
 state: "IA"

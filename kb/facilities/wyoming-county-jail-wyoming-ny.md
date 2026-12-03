@@ -1,6 +1,6 @@
 ---
 id: wyoming-county-jail-wyoming-ny
-title: "Wyoming County Jail — Wyoming, NY"
+title: "Wyoming County Jail — Warsaw, NY"
 type: igsa
 county: "Wyoming"
 state: "NY"

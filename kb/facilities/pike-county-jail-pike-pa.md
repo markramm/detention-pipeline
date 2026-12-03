@@ -1,6 +1,6 @@
 ---
 id: pike-county-jail-pike-pa
-title: "Pike County Jail — Pike, PA"
+title: "Pike County Jail — Lords Valley, PA"
 type: igsa
 county: "Pike"
 state: "PA"

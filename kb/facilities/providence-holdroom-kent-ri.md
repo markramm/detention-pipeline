@@ -1,6 +1,6 @@
 ---
 id: providence-holdroom-kent-ri
-title: "Providence Holdroom — Kent, RI"
+title: "Providence Holdroom — Warwick, RI"
 type: igsa
 county: "Kent"
 state: "RI"

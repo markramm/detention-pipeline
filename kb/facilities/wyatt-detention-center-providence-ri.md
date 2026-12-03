@@ -1,6 +1,6 @@
 ---
 id: wyatt-detention-center-providence-ri
-title: "Wyatt Detention Center — Providence, RI"
+title: "Wyatt Detention Center — Central Falls, RI"
 type: igsa
 county: "Providence"
 state: "RI"

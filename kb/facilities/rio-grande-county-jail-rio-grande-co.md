@@ -1,6 +1,6 @@
 ---
 id: rio-grande-county-jail-rio-grande-co
-title: "Rio Grande County Jail — Rio Grande, CO"
+title: "Rio Grande County Jail — Del Norte, CO"
 type: igsa
 county: "Rio Grande"
 state: "CO"

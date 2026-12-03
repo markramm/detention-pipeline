@@ -1,6 +1,6 @@
 ---
 id: baker-c-i-baker-fl
-title: "Baker C. I. — Baker, FL"
+title: "Baker C. I. — Sanderson, FL"
 type: igsa
 county: "Baker"
 state: "FL"

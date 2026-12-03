@@ -1,6 +1,6 @@
 ---
 id: us-insdetention-deportation-hennepin-mn
-title: "US INS/Detention & Deportation — Hennepin, MN"
+title: "US INS/Detention & Deportation — Bloomington, MN"
 type: igsa
 county: "Hennepin"
 state: "MN"

@@ -1,6 +1,6 @@
 ---
 id: us-marshals-sdtx-harris-tx
-title: "US Marshals  SDTX — Harris, TX"
+title: "US Marshals  SDTX — Houston, TX"
 type: igsa
 county: "Harris"
 state: "TX"

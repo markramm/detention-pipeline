@@ -1,6 +1,6 @@
 ---
 id: marshall-county-jail-marshall-ia
-title: "Marshall County Jail — Marshall, IA"
+title: "Marshall County Jail — Marshalltown, IA"
 type: igsa
 county: "Marshall"
 state: "IA"

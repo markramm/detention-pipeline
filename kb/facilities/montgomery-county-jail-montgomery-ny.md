@@ -1,6 +1,6 @@
 ---
 id: montgomery-county-jail-montgomery-ny
-title: "Montgomery County Jail — Montgomery, NY"
+title: "Montgomery County Jail — Fonda, NY"
 type: igsa
 county: "Montgomery"
 state: "NY"

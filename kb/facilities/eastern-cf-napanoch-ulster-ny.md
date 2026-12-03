@@ -1,6 +1,6 @@
 ---
 id: eastern-cf-napanoch-ulster-ny
-title: "Eastern C.F. Napanoch — Ulster, NY"
+title: "Eastern C.F. Napanoch — Napanoch, NY"
 type: igsa
 county: "Ulster"
 state: "NY"

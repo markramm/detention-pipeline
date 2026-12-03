@@ -1,6 +1,6 @@
 ---
 id: department-of-corrections-guam-gu
-title: "Department Of Corrections — Guam, GU"
+title: "Department Of Corrections — Mangilao, GU"
 type: igsa
 county: "Guam"
 state: "GU"

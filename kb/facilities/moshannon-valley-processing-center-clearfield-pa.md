@@ -1,6 +1,6 @@
 ---
 id: moshannon-valley-processing-center-clearfield-pa
-title: "Moshannon Valley Processing Center — Clearfield, PA"
+title: "Moshannon Valley Processing Center — Philipsburg, PA"
 type: igsa
 county: "Clearfield"
 state: "PA"

@@ -1,6 +1,6 @@
 ---
 id: miami-miramar-hold-room-miami-dade-fl
-title: "Miami (Miramar) Hold Room — Miami-Dade, FL"
+title: "Miami (Miramar) Hold Room — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

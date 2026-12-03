@@ -1,6 +1,6 @@
 ---
 id: az-rem-op-coord-center-arocc-maricopa-az
-title: "AZ Rem Op Coord Center (AROCC) — Maricopa, AZ"
+title: "AZ Rem Op Coord Center (AROCC) — Mesa, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

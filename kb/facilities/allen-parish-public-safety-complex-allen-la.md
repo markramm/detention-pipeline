@@ -1,6 +1,6 @@
 ---
 id: allen-parish-public-safety-complex-allen-la
-title: "Allen Parish Public Safety Complex — Allen, LA"
+title: "Allen Parish Public Safety Complex — Oberlin, LA"
 type: igsa
 county: "Allen"
 state: "LA"

@@ -1,6 +1,6 @@
 ---
 id: brownsville-police-dept-cameron-tx
-title: "Brownsville Police Dept. — Cameron, TX"
+title: "Brownsville Police Dept. — Brownsville, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

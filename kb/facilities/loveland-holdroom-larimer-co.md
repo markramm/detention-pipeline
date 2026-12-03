@@ -1,6 +1,6 @@
 ---
 id: loveland-holdroom-larimer-co
-title: "Loveland Holdroom — Larimer, CO"
+title: "Loveland Holdroom — Loveland, CO"
 type: igsa
 county: "Larimer"
 state: "CO"

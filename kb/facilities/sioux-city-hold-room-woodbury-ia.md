@@ -1,6 +1,6 @@
 ---
 id: sioux-city-hold-room-woodbury-ia
-title: "Sioux City Hold Room — Woodbury, IA"
+title: "Sioux City Hold Room — Sioux City, IA"
 type: igsa
 county: "Woodbury"
 state: "IA"

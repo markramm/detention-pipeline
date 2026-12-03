@@ -1,6 +1,6 @@
 ---
 id: prairieland-detention-center-johnson-tx
-title: "Prairieland Detention Center — Johnson, TX"
+title: "Prairieland Detention Center — Alvarado, TX"
 type: igsa
 county: "Johnson"
 state: "TX"

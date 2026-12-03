@@ -1,6 +1,6 @@
 ---
 id: broadview-service-staging-cook-il
-title: "Broadview Service Staging — Cook, IL"
+title: "Broadview Service Staging — Broadview, IL"
 type: igsa
 county: "Cook"
 state: "IL"

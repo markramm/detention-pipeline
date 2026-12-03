@@ -1,6 +1,6 @@
 ---
 id: floyd-county-jail-floyd-ga
-title: "Floyd County Jail — Floyd, GA"
+title: "Floyd County Jail — Rome, GA"
 type: igsa
 county: "Floyd"
 state: "GA"

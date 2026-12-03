@@ -1,6 +1,6 @@
 ---
 id: wayne-county-detroit-wayne-mi
-title: "Wayne County, Detroit — Wayne, MI"
+title: "Wayne County, Detroit — Detroit, MI"
 type: igsa
 county: "Wayne"
 state: "MI"

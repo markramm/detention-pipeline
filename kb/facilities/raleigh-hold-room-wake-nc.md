@@ -1,6 +1,6 @@
 ---
 id: raleigh-hold-room-wake-nc
-title: "Raleigh Hold Room — Wake, NC"
+title: "Raleigh Hold Room — Cary, NC"
 type: igsa
 county: "Wake"
 state: "NC"

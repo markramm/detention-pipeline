@@ -1,6 +1,6 @@
 ---
 id: savannah-hold-room-chatham-ga
-title: "Savannah Hold Room — Chatham, GA"
+title: "Savannah Hold Room — Savannah, GA"
 type: igsa
 county: "Chatham"
 state: "GA"

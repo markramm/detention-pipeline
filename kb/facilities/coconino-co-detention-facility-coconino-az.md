@@ -1,6 +1,6 @@
 ---
 id: coconino-co-detention-facility-coconino-az
-title: "Coconino Co Detention Facility — Coconino, AZ"
+title: "Coconino Co Detention Facility — Flagstaff, AZ"
 type: igsa
 county: "Coconino"
 state: "AZ"

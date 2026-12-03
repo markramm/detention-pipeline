@@ -1,6 +1,6 @@
 ---
 id: adams-county-jail-adams-co
-title: "Adams County Jail — Adams, CO"
+title: "Adams County Jail — Brighton, CO"
 type: igsa
 county: "Adams"
 state: "CO"

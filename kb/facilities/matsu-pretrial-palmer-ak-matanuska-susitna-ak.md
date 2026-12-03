@@ -1,6 +1,6 @@
 ---
 id: matsu-pretrial-palmer-ak-matanuska-susitna-ak
-title: "Matsu Pretrial, Palmer AK — Matanuska-Susitna, AK"
+title: "Matsu Pretrial, Palmer AK — Palmer, AK"
 type: igsa
 county: "Matanuska-Susitna"
 state: "AK"

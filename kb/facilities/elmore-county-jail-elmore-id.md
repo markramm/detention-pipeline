@@ -1,6 +1,6 @@
 ---
 id: elmore-county-jail-elmore-id
-title: "Elmore County Jail — Elmore, ID"
+title: "Elmore County Jail — Mountain Home, ID"
 type: igsa
 county: "Elmore"
 state: "ID"

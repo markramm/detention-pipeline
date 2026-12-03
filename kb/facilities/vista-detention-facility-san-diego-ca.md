@@ -1,6 +1,6 @@
 ---
 id: vista-detention-facility-san-diego-ca
-title: "Vista Detention Facility — San Diego, CA"
+title: "Vista Detention Facility — Vista, CA"
 type: igsa
 county: "San Diego"
 state: "CA"

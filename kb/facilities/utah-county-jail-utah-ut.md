@@ -1,6 +1,6 @@
 ---
 id: utah-county-jail-utah-ut
-title: "Utah County Jail — Utah, UT"
+title: "Utah County Jail — Spanish Fork, UT"
 type: igsa
 county: "Utah"
 state: "UT"

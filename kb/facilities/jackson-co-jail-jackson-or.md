@@ -1,6 +1,6 @@
 ---
 id: jackson-co-jail-jackson-or
-title: "Jackson Co Jail — Jackson, OR"
+title: "Jackson Co Jail — Medford, OR"
 type: igsa
 county: "Jackson"
 state: "OR"

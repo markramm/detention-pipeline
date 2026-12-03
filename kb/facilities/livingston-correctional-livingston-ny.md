@@ -1,6 +1,6 @@
 ---
 id: livingston-correctional-livingston-ny
-title: "Livingston Correctional — Livingston, NY"
+title: "Livingston Correctional — Sonyea, NY"
 type: igsa
 county: "Livingston"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: crystal-city-corr-center-zavala-tx
-title: "Crystal City Corr. Center — Zavala, TX"
+title: "Crystal City Corr. Center — Crystal City, TX"
 type: igsa
 county: "Zavala"
 state: "TX"

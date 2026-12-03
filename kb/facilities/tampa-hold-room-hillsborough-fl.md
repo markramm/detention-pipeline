@@ -1,6 +1,6 @@
 ---
 id: tampa-hold-room-hillsborough-fl
-title: "Tampa Hold Room — Hillsborough, FL"
+title: "Tampa Hold Room — Tampa, FL"
 type: igsa
 county: "Hillsborough"
 state: "FL"

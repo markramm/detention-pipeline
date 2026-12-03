@@ -1,6 +1,6 @@
 ---
 id: tucson-fedcorrinst-pima-az
-title: "Tucson Fed.Corr.Inst. — Pima, AZ"
+title: "Tucson Fed.Corr.Inst. — Tucson, AZ"
 type: igsa
 county: "Pima"
 state: "AZ"

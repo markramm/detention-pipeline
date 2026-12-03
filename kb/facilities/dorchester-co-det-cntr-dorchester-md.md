@@ -1,6 +1,6 @@
 ---
 id: dorchester-co-det-cntr-dorchester-md
-title: "Dorchester Co Det Cntr — Dorchester, MD"
+title: "Dorchester Co Det Cntr — Cambridge, MD"
 type: igsa
 county: "Dorchester"
 state: "MD"

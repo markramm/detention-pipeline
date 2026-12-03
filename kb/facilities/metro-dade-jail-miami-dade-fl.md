@@ -1,6 +1,6 @@
 ---
 id: metro-dade-jail-miami-dade-fl
-title: "Metro Dade Jail — Miami-Dade, FL"
+title: "Metro Dade Jail — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

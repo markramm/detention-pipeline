@@ -1,6 +1,6 @@
 ---
 id: central-valley-annex-kern-ca
-title: "Central Valley Annex — Kern, CA"
+title: "Central Valley Annex — Mcfarland, CA"
 type: igsa
 county: "Kern"
 state: "CA"

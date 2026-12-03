@@ -1,6 +1,6 @@
 ---
 id: la-palma-corr-ctr-apso-pinal-az
-title: "La Palma Corr Ctr APSO — Pinal, AZ"
+title: "La Palma Corr Ctr APSO — Eloy, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

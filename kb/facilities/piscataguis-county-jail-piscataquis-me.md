@@ -1,6 +1,6 @@
 ---
 id: piscataguis-county-jail-piscataquis-me
-title: "Piscataguis County Jail — Piscataquis, ME"
+title: "Piscataguis County Jail — Dover-Foxcroft, ME"
 type: igsa
 county: "Piscataquis"
 state: "ME"

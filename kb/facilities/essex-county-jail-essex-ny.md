@@ -1,6 +1,6 @@
 ---
 id: essex-county-jail-essex-ny
-title: "Essex County Jail — Essex, NY"
+title: "Essex County Jail — Lewis, NY"
 type: igsa
 county: "Essex"
 state: "NY"

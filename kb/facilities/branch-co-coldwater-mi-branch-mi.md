@@ -1,6 +1,6 @@
 ---
 id: branch-co-coldwater-mi-branch-mi
-title: "Branch Co, Coldwater, MI — Branch, MI"
+title: "Branch Co, Coldwater, MI — Coldwater, MI"
 type: igsa
 county: "Branch"
 state: "MI"

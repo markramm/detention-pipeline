@@ -1,6 +1,6 @@
 ---
 id: penobscot-county-jail-penobscot-me
-title: "Penobscot County Jail — Penobscot, ME"
+title: "Penobscot County Jail — Bangor, ME"
 type: igsa
 county: "Penobscot"
 state: "ME"

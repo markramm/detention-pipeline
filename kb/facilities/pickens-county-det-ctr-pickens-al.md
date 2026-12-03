@@ -1,6 +1,6 @@
 ---
 id: pickens-county-det-ctr-pickens-al
-title: "Pickens County Det Ctr — Pickens, AL"
+title: "Pickens County Det Ctr — Carrollton, AL"
 type: igsa
 county: "Pickens"
 state: "AL"

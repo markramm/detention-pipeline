@@ -1,6 +1,6 @@
 ---
 id: hudspeth-county-jail-hudspeth-tx
-title: "Hudspeth County Jail — Hudspeth, TX"
+title: "Hudspeth County Jail — Sierra Blanca, TX"
 type: igsa
 county: "Hudspeth"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: washington-county-jail-washington-mn
-title: "Washington County Jail — Washington, MN"
+title: "Washington County Jail — Stillwater, MN"
 type: igsa
 county: "Washington"
 state: "MN"

@@ -1,6 +1,6 @@
 ---
 id: mchenry-county-sheriffs-mchenry-il
-title: "McHenry County Sheriff's — Mchenry, IL"
+title: "McHenry County Sheriff's — Woodstock, IL"
 type: igsa
 county: "Mchenry"
 state: "IL"

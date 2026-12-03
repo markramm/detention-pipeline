@@ -1,6 +1,6 @@
 ---
 id: wayne-county-jail-wayne-ny
-title: "Wayne County Jail — Wayne, NY"
+title: "Wayne County Jail — Lyons, NY"
 type: igsa
 county: "Wayne"
 state: "NY"

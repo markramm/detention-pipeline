@@ -1,6 +1,6 @@
 ---
 id: irwin-county-detention-center-irwin-ga
-title: "Irwin County Detention Center — Irwin, GA"
+title: "Irwin County Detention Center — Ocilla, GA"
 type: igsa
 county: "Irwin"
 state: "GA"

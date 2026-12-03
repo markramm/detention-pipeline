@@ -1,6 +1,6 @@
 ---
 id: agana-ins-guam-gu
-title: "Agana INS — Guam, GU"
+title: "Agana INS — Hagatna, GU"
 type: igsa
 county: "Guam"
 state: "GU"

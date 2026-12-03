@@ -1,6 +1,6 @@
 ---
 id: big-horn-county-jail-wy-big-horn-wy
-title: "Big Horn County Jail, WY — Big Horn, WY"
+title: "Big Horn County Jail, WY — Basin, WY"
 type: igsa
 county: "Big Horn"
 state: "WY"

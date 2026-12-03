@@ -1,6 +1,6 @@
 ---
 id: nw-reg-juv-det-ctr-winchester-city-va
-title: "NW Reg Juv Det Ctr — Winchester City, VA"
+title: "NW Reg Juv Det Ctr — Winchester, VA"
 type: igsa
 county: "Winchester City"
 state: "VA"

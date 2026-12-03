@@ -1,6 +1,6 @@
 ---
 id: lawrence-co-jail-sd-lawrence-sd
-title: "Lawrence Co. Jail, SD — Lawrence, SD"
+title: "Lawrence Co. Jail, SD — Deadwood, SD"
 type: igsa
 county: "Lawrence"
 state: "SD"

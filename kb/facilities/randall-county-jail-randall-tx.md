@@ -1,6 +1,6 @@
 ---
 id: randall-county-jail-randall-tx
-title: "Randall County Jail — Randall, TX"
+title: "Randall County Jail — Amarillo, TX"
 type: igsa
 county: "Randall"
 state: "TX"

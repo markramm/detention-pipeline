@@ -1,6 +1,6 @@
 ---
 id: berks-county-residential-center-berks-pa
-title: "Berks County Residential Center — Berks, PA"
+title: "Berks County Residential Center — Leesport, PA"
 type: igsa
 county: "Berks"
 state: "PA"

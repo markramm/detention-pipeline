@@ -1,6 +1,6 @@
 ---
 id: ordnance-road-correctional-center-anne-arundel-md
-title: "Ordnance Road Correctional Center — Anne Arundel, MD"
+title: "Ordnance Road Correctional Center — Glen Burnie, MD"
 type: igsa
 county: "Anne Arundel"
 state: "MD"

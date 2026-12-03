@@ -1,6 +1,6 @@
 ---
 id: las-cruces-hold-room-dona-ana-nm
-title: "Las Cruces Hold Room — Dona Ana, NM"
+title: "Las Cruces Hold Room — Las Cruces, NM"
 type: igsa
 county: "Dona Ana"
 state: "NM"

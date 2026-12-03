@@ -1,6 +1,6 @@
 ---
 id: broome-county-jail-broome-ny
-title: "Broome County Jail — Broome, NY"
+title: "Broome County Jail — Binghampton, NY"
 type: igsa
 county: "Broome"
 state: "NY"

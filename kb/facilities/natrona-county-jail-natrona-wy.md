@@ -1,6 +1,6 @@
 ---
 id: natrona-county-jail-natrona-wy
-title: "Natrona County Jail — Natrona, WY"
+title: "Natrona County Jail — Casper, WY"
 type: igsa
 county: "Natrona"
 state: "WY"

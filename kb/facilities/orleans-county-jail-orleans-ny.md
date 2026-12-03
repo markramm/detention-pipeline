@@ -1,6 +1,6 @@
 ---
 id: orleans-county-jail-orleans-ny
-title: "Orleans County Jail — Orleans, NY"
+title: "Orleans County Jail — Albion, NY"
 type: igsa
 county: "Orleans"
 state: "NY"

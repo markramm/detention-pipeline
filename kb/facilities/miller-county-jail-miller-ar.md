@@ -1,6 +1,6 @@
 ---
 id: miller-county-jail-miller-ar
-title: "Miller County Jail — Miller, AR"
+title: "Miller County Jail — Texarkana, AR"
 type: igsa
 county: "Miller"
 state: "AR"

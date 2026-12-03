@@ -1,6 +1,6 @@
 ---
 id: florida-soft-sided-facility-south-collier-fl
-title: "Florida Soft-Sided Facility-South — Collier, FL"
+title: "Florida Soft-Sided Facility-South — Ochopee, FL"
 type: igsa
 county: "Collier"
 state: "FL"

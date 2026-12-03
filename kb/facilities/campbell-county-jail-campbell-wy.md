@@ -1,6 +1,6 @@
 ---
 id: campbell-county-jail-campbell-wy
-title: "Campbell County Jail — Campbell, WY"
+title: "Campbell County Jail — Gillette, WY"
 type: igsa
 county: "Campbell"
 state: "WY"

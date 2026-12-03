@@ -1,6 +1,6 @@
 ---
 id: steuben-county-jail-steuben-ny
-title: "Steuben County Jail — Steuben, NY"
+title: "Steuben County Jail — Bath, NY"
 type: igsa
 county: "Steuben"
 state: "NY"

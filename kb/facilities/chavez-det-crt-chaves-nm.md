@@ -1,6 +1,6 @@
 ---
 id: chavez-det-crt-chaves-nm
-title: "Chavez Det Crt — Chaves, NM"
+title: "Chavez Det Crt — Roswell, NM"
 type: igsa
 county: "Chaves"
 state: "NM"

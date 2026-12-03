@@ -1,6 +1,6 @@
 ---
 id: washington-county-jail-washington-me
-title: "Washington County Jail — Washington, ME"
+title: "Washington County Jail — Machias, ME"
 type: igsa
 county: "Washington"
 state: "ME"

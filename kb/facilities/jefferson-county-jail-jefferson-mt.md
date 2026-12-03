@@ -1,6 +1,6 @@
 ---
 id: jefferson-county-jail-jefferson-mt
-title: "Jefferson County Jail — Jefferson, MT"
+title: "Jefferson County Jail — Boulder, MT"
 type: igsa
 county: "Jefferson"
 state: "MT"

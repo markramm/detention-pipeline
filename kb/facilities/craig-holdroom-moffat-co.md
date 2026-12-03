@@ -1,6 +1,6 @@
 ---
 id: craig-holdroom-moffat-co
-title: "Craig Holdroom — Moffat, CO"
+title: "Craig Holdroom — Craig, CO"
 type: igsa
 county: "Moffat"
 state: "CO"

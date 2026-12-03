@@ -1,6 +1,6 @@
 ---
 id: washington-county-jail-washington-ar
-title: "Washington County Jail — Washington, AR"
+title: "Washington County Jail — Fayetteville, AR"
 type: igsa
 county: "Washington"
 state: "AR"

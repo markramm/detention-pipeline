@@ -1,6 +1,6 @@
 ---
 id: franklin-county-franklin-wa
-title: "Franklin County — Franklin, WA"
+title: "Franklin County — Pasco, WA"
 type: igsa
 county: "Franklin"
 state: "WA"

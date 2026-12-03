@@ -1,6 +1,6 @@
 ---
 id: eden-det-center-concho-tx
-title: "Eden Det Center — Concho, TX"
+title: "Eden Det Center — Eden, TX"
 type: igsa
 county: "Concho"
 state: "TX"

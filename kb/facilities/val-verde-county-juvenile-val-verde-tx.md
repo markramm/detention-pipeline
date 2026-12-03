@@ -1,6 +1,6 @@
 ---
 id: val-verde-county-juvenile-val-verde-tx
-title: "Val Verde County Juvenile — Val Verde, TX"
+title: "Val Verde County Juvenile — Del Rio, TX"
 type: igsa
 county: "Val Verde"
 state: "TX"

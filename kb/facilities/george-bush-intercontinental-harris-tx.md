@@ -1,6 +1,6 @@
 ---
 id: george-bush-intercontinental-harris-tx
-title: "George Bush Intercontinental — Harris, TX"
+title: "George Bush Intercontinental — Houston, TX"
 type: igsa
 county: "Harris"
 state: "TX"

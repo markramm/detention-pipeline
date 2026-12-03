@@ -1,6 +1,6 @@
 ---
 id: lewisburg-us-pen-union-pa
-title: "Lewisburg U.S. Pen. — Union, PA"
+title: "Lewisburg U.S. Pen. — Lewisburg, PA"
 type: igsa
 county: "Union"
 state: "PA"

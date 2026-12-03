@@ -1,6 +1,6 @@
 ---
 id: carroll-county-detention-center-carroll-md
-title: "Carroll County Detention Center — Carroll, MD"
+title: "Carroll County Detention Center — Westminster, MD"
 type: igsa
 county: "Carroll"
 state: "MD"

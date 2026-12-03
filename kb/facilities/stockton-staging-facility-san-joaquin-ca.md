@@ -1,6 +1,6 @@
 ---
 id: stockton-staging-facility-san-joaquin-ca
-title: "Stockton Staging Facility — San Joaquin, CA"
+title: "Stockton Staging Facility — Stockton, CA"
 type: igsa
 county: "San Joaquin"
 state: "CA"

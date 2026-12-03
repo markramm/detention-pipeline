@@ -1,6 +1,6 @@
 ---
 id: sheridan-fedcorrinst-yamhill-or
-title: "Sheridan Fed.Corr.Inst. — Yamhill, OR"
+title: "Sheridan Fed.Corr.Inst. — Sheridan, OR"
 type: igsa
 county: "Yamhill"
 state: "OR"

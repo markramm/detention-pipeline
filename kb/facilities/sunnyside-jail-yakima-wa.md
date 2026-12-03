@@ -1,6 +1,6 @@
 ---
 id: sunnyside-jail-yakima-wa
-title: "Sunnyside Jail — Yakima, WA"
+title: "Sunnyside Jail — Sunnyside, WA"
 type: igsa
 county: "Yakima"
 state: "WA"

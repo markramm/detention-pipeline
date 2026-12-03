@@ -1,6 +1,6 @@
 ---
 id: mcallen-hold-room-hidalgo-tx
-title: "Mcallen Hold Room — Hidalgo, TX"
+title: "Mcallen Hold Room — Edinburg, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

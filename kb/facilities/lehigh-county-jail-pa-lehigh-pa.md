@@ -1,6 +1,6 @@
 ---
 id: lehigh-county-jail-pa-lehigh-pa
-title: "Lehigh County Jail, PA — Lehigh, PA"
+title: "Lehigh County Jail, PA — Allentown, PA"
 type: igsa
 county: "Lehigh"
 state: "PA"

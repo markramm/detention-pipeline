@@ -1,6 +1,6 @@
 ---
 id: cheyenne-holdroom-laramie-wy
-title: "Cheyenne Holdroom — Laramie, WY"
+title: "Cheyenne Holdroom — Cheyenne, WY"
 type: igsa
 county: "Laramie"
 state: "WY"

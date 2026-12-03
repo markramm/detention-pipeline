@@ -1,6 +1,6 @@
 ---
 id: northern-oregon-corrfac-wasco-or
-title: "Northern Oregon Corr.Fac. — Wasco, OR"
+title: "Northern Oregon Corr.Fac. — The Dalles, OR"
 type: igsa
 county: "Wasco"
 state: "OR"

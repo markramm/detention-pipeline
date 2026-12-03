@@ -1,6 +1,6 @@
 ---
 id: maine-youth-center-long-creek-cumberland-me
-title: "Maine Youth Center - Long Creek — Cumberland, ME"
+title: "Maine Youth Center - Long Creek — South Portland, ME"
 type: igsa
 county: "Cumberland"
 state: "ME"

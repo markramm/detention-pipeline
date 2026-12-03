@@ -1,6 +1,6 @@
 ---
 id: stone-park-police-dept-cook-il
-title: "Stone Park Police Dept. — Cook, IL"
+title: "Stone Park Police Dept. — Stone Park, IL"
 type: igsa
 county: "Cook"
 state: "IL"

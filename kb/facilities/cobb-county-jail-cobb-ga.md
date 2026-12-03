@@ -1,6 +1,6 @@
 ---
 id: cobb-county-jail-cobb-ga
-title: "Cobb County Jail — Cobb, GA"
+title: "Cobb County Jail — Marietta, GA"
 type: igsa
 county: "Cobb"
 state: "GA"

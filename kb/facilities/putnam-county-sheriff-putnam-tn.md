@@ -1,6 +1,6 @@
 ---
 id: putnam-county-sheriff-putnam-tn
-title: "Putnam County Sheriff — Putnam, TN"
+title: "Putnam County Sheriff — Cookeville, TN"
 type: igsa
 county: "Putnam"
 state: "TN"
