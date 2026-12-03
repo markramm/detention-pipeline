@@ -1,6 +1,6 @@
 ---
 id: three-rivers-fci-live-oak-tx
-title: "Three Rivers FCI — Live Oak, TX"
+title: "Three Rivers FCI — Three Rivers, TX"
 type: igsa
 county: "Live Oak"
 state: "TX"

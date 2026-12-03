@@ -1,6 +1,6 @@
 ---
 id: bakerfield-hold-kern-ca
-title: "Bakerfield Hold — Kern, CA"
+title: "Bakerfield Hold — Bakersfield, CA"
 type: igsa
 county: "Kern"
 state: "CA"

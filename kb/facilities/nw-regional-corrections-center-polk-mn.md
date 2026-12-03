@@ -1,6 +1,6 @@
 ---
 id: nw-regional-corrections-center-polk-mn
-title: "NW Regional Corrections Center — Polk, MN"
+title: "NW Regional Corrections Center — Crookston, MN"
 type: igsa
 county: "Polk"
 state: "MN"

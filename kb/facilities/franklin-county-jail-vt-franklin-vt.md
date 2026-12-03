@@ -1,6 +1,6 @@
 ---
 id: franklin-county-jail-vt-franklin-vt
-title: "Franklin County Jail, VT — Franklin, VT"
+title: "Franklin County Jail, VT — Saint Albans, VT"
 type: igsa
 county: "Franklin"
 state: "VT"

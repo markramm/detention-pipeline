@@ -1,6 +1,6 @@
 ---
 id: salt-lake-city-hold-room-salt-lake-ut
-title: "Salt Lake City Hold Room — Salt Lake, UT"
+title: "Salt Lake City Hold Room — West Valley City, UT"
 type: igsa
 county: "Salt Lake"
 state: "UT"

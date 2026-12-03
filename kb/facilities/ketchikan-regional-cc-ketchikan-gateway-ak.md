@@ -1,6 +1,6 @@
 ---
 id: ketchikan-regional-cc-ketchikan-gateway-ak
-title: "Ketchikan Regional CC — Ketchikan Gateway, AK"
+title: "Ketchikan Regional CC — Ketchikan, AK"
 type: igsa
 county: "Ketchikan Gateway"
 state: "AK"

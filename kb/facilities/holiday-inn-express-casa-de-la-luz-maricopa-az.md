@@ -1,6 +1,6 @@
 ---
 id: holiday-inn-express-casa-de-la-luz-maricopa-az
-title: "Holiday Inn Express Casa De La Luz — Maricopa, AZ"
+title: "Holiday Inn Express Casa De La Luz — Phoenix, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

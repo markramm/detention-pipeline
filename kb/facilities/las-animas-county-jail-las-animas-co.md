@@ -1,6 +1,6 @@
 ---
 id: las-animas-county-jail-las-animas-co
-title: "Las Animas County Jail — Las Animas, CO"
+title: "Las Animas County Jail — Trinidad, CO"
 type: igsa
 county: "Las Animas"
 state: "CO"

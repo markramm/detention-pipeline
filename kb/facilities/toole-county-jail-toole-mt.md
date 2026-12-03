@@ -1,6 +1,6 @@
 ---
 id: toole-county-jail-toole-mt
-title: "Toole County Jail — Toole, MT"
+title: "Toole County Jail — Shelby, MT"
 type: igsa
 county: "Toole"
 state: "MT"

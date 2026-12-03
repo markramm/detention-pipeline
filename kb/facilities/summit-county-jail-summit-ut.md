@@ -1,6 +1,6 @@
 ---
 id: summit-county-jail-summit-ut
-title: "Summit County Jail — Summit, UT"
+title: "Summit County Jail — Park City, UT"
 type: igsa
 county: "Summit"
 state: "UT"

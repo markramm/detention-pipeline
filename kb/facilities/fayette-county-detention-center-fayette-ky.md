@@ -1,6 +1,6 @@
 ---
 id: fayette-county-detention-center-fayette-ky
-title: "Fayette County Detention Center — Fayette, KY"
+title: "Fayette County Detention Center — Lexington, KY"
 type: igsa
 county: "Fayette"
 state: "KY"

@@ -1,6 +1,6 @@
 ---
 id: central-islip-hold-room-suffolk-ny
-title: "Central Islip Hold Room — Suffolk, NY"
+title: "Central Islip Hold Room — Central Islip, NY"
 type: igsa
 county: "Suffolk"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: coos-co-jail-coos-or
-title: "Coos Co. Jail — Coos, OR"
+title: "Coos Co. Jail — Coquille, OR"
 type: igsa
 county: "Coos"
 state: "OR"

@@ -1,6 +1,6 @@
 ---
 id: gallatin-county-jail-gallatin-mt
-title: "Gallatin County Jail — Gallatin, MT"
+title: "Gallatin County Jail — Bozeman, MT"
 type: igsa
 county: "Gallatin"
 state: "MT"

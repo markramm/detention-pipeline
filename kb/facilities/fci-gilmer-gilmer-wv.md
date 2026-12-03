@@ -1,6 +1,6 @@
 ---
 id: fci-gilmer-gilmer-wv
-title: "FCI Gilmer — Gilmer, WV"
+title: "FCI Gilmer — Glenville, WV"
 type: igsa
 county: "Gilmer"
 state: "WV"

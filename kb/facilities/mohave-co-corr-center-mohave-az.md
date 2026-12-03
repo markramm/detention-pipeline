@@ -1,6 +1,6 @@
 ---
 id: mohave-co-corr-center-mohave-az
-title: "Mohave Co Corr Center — Mohave, AZ"
+title: "Mohave Co Corr Center — Kingman, AZ"
 type: igsa
 county: "Mohave"
 state: "AZ"

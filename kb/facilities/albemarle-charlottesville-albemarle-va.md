@@ -1,6 +1,6 @@
 ---
 id: albemarle-charlottesville-albemarle-va
-title: "Albemarle-Charlottesville — Albemarle, VA"
+title: "Albemarle-Charlottesville — Charlottesville, VA"
 type: igsa
 county: "Albemarle"
 state: "VA"

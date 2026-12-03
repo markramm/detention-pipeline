@@ -1,6 +1,6 @@
 ---
 id: colo-dept-of-corrections-fremont-co
-title: "Colo Dept Of Corrections — Fremont, CO"
+title: "Colo Dept Of Corrections — Canon City, CO"
 type: igsa
 county: "Fremont"
 state: "CO"

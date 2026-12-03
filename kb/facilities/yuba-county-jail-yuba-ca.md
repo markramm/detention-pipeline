@@ -1,6 +1,6 @@
 ---
 id: yuba-county-jail-yuba-ca
-title: "Yuba County Jail — Yuba, CA"
+title: "Yuba County Jail — Marysville, CA"
 type: igsa
 county: "Yuba"
 state: "CA"

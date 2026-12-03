@@ -1,6 +1,6 @@
 ---
 id: palmview-police-dept-hidalgo-tx
-title: "Palmview Police Dept. — Hidalgo, TX"
+title: "Palmview Police Dept. — Palmview, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

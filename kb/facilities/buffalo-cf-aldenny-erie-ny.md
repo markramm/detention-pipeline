@@ -1,6 +1,6 @@
 ---
 id: buffalo-cf-aldenny-erie-ny
-title: "Buffalo CF, Alden,Ny — Erie, NY"
+title: "Buffalo CF, Alden,Ny — Alden, NY"
 type: igsa
 county: "Erie"
 state: "NY"

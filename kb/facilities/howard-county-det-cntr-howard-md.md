@@ -1,6 +1,6 @@
 ---
 id: howard-county-det-cntr-howard-md
-title: "Howard County Det Cntr — Howard, MD"
+title: "Howard County Det Cntr — Jessup, MD"
 type: igsa
 county: "Howard"
 state: "MD"

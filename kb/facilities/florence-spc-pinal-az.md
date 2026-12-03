@@ -1,6 +1,6 @@
 ---
 id: florence-spc-pinal-az
-title: "Florence SPC — Pinal, AZ"
+title: "Florence SPC — Florence, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

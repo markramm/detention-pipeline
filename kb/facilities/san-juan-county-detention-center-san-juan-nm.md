@@ -1,6 +1,6 @@
 ---
 id: san-juan-county-detention-center-san-juan-nm
-title: "San Juan County Detention Center — San Juan, NM"
+title: "San Juan County Detention Center — Aztec, NM"
 type: igsa
 county: "San Juan"
 state: "NM"

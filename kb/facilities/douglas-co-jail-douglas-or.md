@@ -1,6 +1,6 @@
 ---
 id: douglas-co-jail-douglas-or
-title: "Douglas Co. Jail — Douglas, OR"
+title: "Douglas Co. Jail — Roseburg, OR"
 type: igsa
 county: "Douglas"
 state: "OR"

@@ -1,6 +1,6 @@
 ---
 id: golden-state-annex-kern-ca
-title: "Golden State Annex — Kern, CA"
+title: "Golden State Annex — Mcfarland, CA"
 type: igsa
 county: "Kern"
 state: "CA"

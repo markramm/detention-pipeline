@@ -1,6 +1,6 @@
 ---
 id: henderson-county-jail-henderson-tx
-title: "Henderson County Jail — Henderson, TX"
+title: "Henderson County Jail — Athens, TX"
 type: igsa
 county: "Henderson"
 state: "TX"

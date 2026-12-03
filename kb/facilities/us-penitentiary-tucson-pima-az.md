@@ -1,6 +1,6 @@
 ---
 id: us-penitentiary-tucson-pima-az
-title: "US Penitentiary Tucson — Pima, AZ"
+title: "US Penitentiary Tucson — Tucson, AZ"
 type: igsa
 county: "Pima"
 state: "AZ"

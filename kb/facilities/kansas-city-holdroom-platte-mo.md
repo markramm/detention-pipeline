@@ -1,6 +1,6 @@
 ---
 id: kansas-city-holdroom-platte-mo
-title: "Kansas City Holdroom — Platte, MO"
+title: "Kansas City Holdroom — Kansas City, MO"
 type: igsa
 county: "Platte"
 state: "MO"

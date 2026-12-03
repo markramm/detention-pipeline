@@ -1,6 +1,6 @@
 ---
 id: clark-county-jail-clark-wa
-title: "Clark County Jail — Clark, WA"
+title: "Clark County Jail — Vancouver, WA"
 type: igsa
 county: "Clark"
 state: "WA"

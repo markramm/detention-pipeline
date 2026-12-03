@@ -1,6 +1,6 @@
 ---
 id: butte-silver-bow-county-jail-silver-bow-mt
-title: "Butte-Silver Bow County Jail — Silver Bow, MT"
+title: "Butte-Silver Bow County Jail — Butte, MT"
 type: igsa
 county: "Silver Bow"
 state: "MT"

@@ -1,6 +1,6 @@
 ---
 id: southern-ute-detention-center-la-plata-co
-title: "Southern Ute Detention Center — La Plata, CO"
+title: "Southern Ute Detention Center — Ignacio, CO"
 type: igsa
 county: "La Plata"
 state: "CO"

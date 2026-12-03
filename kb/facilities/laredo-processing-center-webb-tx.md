@@ -1,6 +1,6 @@
 ---
 id: laredo-processing-center-webb-tx
-title: "Laredo Processing Center — Webb, TX"
+title: "Laredo Processing Center — Laredo, TX"
 type: igsa
 county: "Webb"
 state: "TX"

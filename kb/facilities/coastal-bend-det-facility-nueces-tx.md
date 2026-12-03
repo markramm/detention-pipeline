@@ -1,6 +1,6 @@
 ---
 id: coastal-bend-det-facility-nueces-tx
-title: "Coastal Bend Det. Facility — Nueces, TX"
+title: "Coastal Bend Det. Facility — Robstown, TX"
 type: igsa
 county: "Nueces"
 state: "TX"

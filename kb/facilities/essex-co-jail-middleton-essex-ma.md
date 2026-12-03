@@ -1,6 +1,6 @@
 ---
 id: essex-co-jail-middleton-essex-ma
-title: "Essex Co. Jail, Middleton — Essex, MA"
+title: "Essex Co. Jail, Middleton — Middleton, MA"
 type: igsa
 county: "Essex"
 state: "MA"

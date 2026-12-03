@@ -1,6 +1,6 @@
 ---
 id: madison-co-jail-ms-madison-ms
-title: "Madison Co. Jail, MS. — Madison, MS"
+title: "Madison Co. Jail, MS. — Canton, MS"
 type: igsa
 county: "Madison"
 state: "MS"

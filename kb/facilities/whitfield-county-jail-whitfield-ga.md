@@ -1,6 +1,6 @@
 ---
 id: whitfield-county-jail-whitfield-ga
-title: "Whitfield County Jail — Whitfield, GA"
+title: "Whitfield County Jail — Dalton, GA"
 type: igsa
 county: "Whitfield"
 state: "GA"

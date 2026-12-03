@@ -1,6 +1,6 @@
 ---
 id: garden-city-processing-finney-co-finney-ks
-title: "Garden City Processing @ Finney Co — Finney, KS"
+title: "Garden City Processing @ Finney Co — Garden City, KS"
 type: igsa
 county: "Finney"
 state: "KS"

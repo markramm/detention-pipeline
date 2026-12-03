@@ -1,6 +1,6 @@
 ---
 id: miami-feddetcenter-miami-dade-fl
-title: "Miami Fed.Det.Center — Miami-Dade, FL"
+title: "Miami Fed.Det.Center — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

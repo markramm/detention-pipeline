@@ -1,6 +1,6 @@
 ---
 id: caroline-detention-facility-caroline-va
-title: "Caroline Detention Facility — Caroline, VA"
+title: "Caroline Detention Facility — Bowling Green, VA"
 type: igsa
 county: "Caroline"
 state: "VA"

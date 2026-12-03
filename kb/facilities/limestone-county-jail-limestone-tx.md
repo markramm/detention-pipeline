@@ -1,6 +1,6 @@
 ---
 id: limestone-county-jail-limestone-tx
-title: "Limestone County Jail — Limestone, TX"
+title: "Limestone County Jail — Groesbeck, TX"
 type: igsa
 county: "Limestone"
 state: "TX"

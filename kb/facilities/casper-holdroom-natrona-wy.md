@@ -1,6 +1,6 @@
 ---
 id: casper-holdroom-natrona-wy
-title: "Casper Holdroom — Natrona, WY"
+title: "Casper Holdroom — Casper, WY"
 type: igsa
 county: "Natrona"
 state: "WY"

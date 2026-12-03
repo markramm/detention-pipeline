@@ -1,6 +1,6 @@
 ---
 id: lompoc-fci-santa-barbara-ca
-title: "Lompoc FCI — Santa Barbara, CA"
+title: "Lompoc FCI — Lompoc, CA"
 type: igsa
 county: "Santa Barbara"
 state: "CA"

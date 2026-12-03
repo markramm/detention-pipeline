@@ -1,6 +1,6 @@
 ---
 id: berks-county-family-shelter-berks-pa
-title: "Berks County Family Shelter — Berks, PA"
+title: "Berks County Family Shelter — Leesport, PA"
 type: igsa
 county: "Berks"
 state: "PA"

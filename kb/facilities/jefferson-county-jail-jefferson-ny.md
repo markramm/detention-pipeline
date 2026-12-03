@@ -1,6 +1,6 @@
 ---
 id: jefferson-county-jail-jefferson-ny
-title: "Jefferson County Jail — Jefferson, NY"
+title: "Jefferson County Jail — Watertown, NY"
 type: igsa
 county: "Jefferson"
 state: "NY"

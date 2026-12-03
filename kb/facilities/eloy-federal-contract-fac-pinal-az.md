@@ -1,6 +1,6 @@
 ---
 id: eloy-federal-contract-fac-pinal-az
-title: "Eloy Federal Contract Fac — Pinal, AZ"
+title: "Eloy Federal Contract Fac — Eloy, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

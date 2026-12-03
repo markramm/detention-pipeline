@@ -1,6 +1,6 @@
 ---
 id: trusted-adult-karnes-fsc-bexar-tx
-title: "Trusted Adult Karnes FSC — Bexar, TX"
+title: "Trusted Adult Karnes FSC — San Antonio, TX"
 type: igsa
 county: "Bexar"
 state: "TX"

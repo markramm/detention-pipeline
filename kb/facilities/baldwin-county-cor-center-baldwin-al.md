@@ -1,6 +1,6 @@
 ---
 id: baldwin-county-cor-center-baldwin-al
-title: "Baldwin County Cor. Center — Baldwin, AL"
+title: "Baldwin County Cor. Center — Bay Minette, AL"
 type: igsa
 county: "Baldwin"
 state: "AL"

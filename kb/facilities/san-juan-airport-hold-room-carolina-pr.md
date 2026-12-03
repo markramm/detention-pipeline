@@ -1,6 +1,6 @@
 ---
 id: san-juan-airport-hold-room-carolina-pr
-title: "San Juan Airport Hold Room — Carolina, PR"
+title: "San Juan Airport Hold Room — San Juan, PR"
 type: igsa
 county: "Carolina"
 state: "PR"

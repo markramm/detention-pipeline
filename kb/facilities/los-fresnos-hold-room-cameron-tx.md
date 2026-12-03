@@ -1,6 +1,6 @@
 ---
 id: los-fresnos-hold-room-cameron-tx
-title: "Los Fresnos Hold Room — Cameron, TX"
+title: "Los Fresnos Hold Room — Los Fresnos, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

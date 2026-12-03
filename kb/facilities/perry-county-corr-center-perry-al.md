@@ -1,6 +1,6 @@
 ---
 id: perry-county-corr-center-perry-al
-title: "Perry County Corr. Center — Perry, AL"
+title: "Perry County Corr. Center — Uniontown, AL"
 type: igsa
 county: "Perry"
 state: "AL"

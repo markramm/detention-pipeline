@@ -1,6 +1,6 @@
 ---
 id: harlingen-staging-facility-cameron-tx
-title: "Harlingen Staging Facility — Cameron, TX"
+title: "Harlingen Staging Facility — Harlingen, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

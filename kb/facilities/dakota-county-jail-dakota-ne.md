@@ -1,6 +1,6 @@
 ---
 id: dakota-county-jail-dakota-ne
-title: "Dakota County Jail — Dakota, NE"
+title: "Dakota County Jail — Dakota City, NE"
 type: igsa
 county: "Dakota"
 state: "NE"

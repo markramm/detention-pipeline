@@ -1,6 +1,6 @@
 ---
 id: harlingen-police-dept-cameron-tx
-title: "Harlingen Police Dept. — Cameron, TX"
+title: "Harlingen Police Dept. — Harlingen, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

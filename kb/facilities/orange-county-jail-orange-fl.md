@@ -1,6 +1,6 @@
 ---
 id: orange-county-jail-orange-fl
-title: "Orange County Jail — Orange, FL"
+title: "Orange County Jail — Orlando, FL"
 type: igsa
 county: "Orange"
 state: "FL"

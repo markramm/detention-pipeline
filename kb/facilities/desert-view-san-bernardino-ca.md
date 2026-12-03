@@ -1,6 +1,6 @@
 ---
 id: desert-view-san-bernardino-ca
-title: "Desert View — San Bernardino, CA"
+title: "Desert View — Adelanto, CA"
 type: igsa
 county: "San Bernardino"
 state: "CA"

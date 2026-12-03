@@ -1,6 +1,6 @@
 ---
 id: buffalo-usbp-hold-room-erie-ny
-title: "Buffalo Usbp Hold Room — Erie, NY"
+title: "Buffalo Usbp Hold Room — Buffalo, NY"
 type: igsa
 county: "Erie"
 state: "NY"

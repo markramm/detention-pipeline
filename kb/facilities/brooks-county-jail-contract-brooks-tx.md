@@ -1,6 +1,6 @@
 ---
 id: brooks-county-jail-contract-brooks-tx
-title: "Brooks County Jail (Contract) — Brooks, TX"
+title: "Brooks County Jail (Contract) — Falfurrias, TX"
 type: igsa
 county: "Brooks"
 state: "TX"

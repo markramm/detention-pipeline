@@ -1,6 +1,6 @@
 ---
 id: solon-city-jail-cuyahoga-oh
-title: "Solon City Jail — Cuyahoga, OH"
+title: "Solon City Jail — Solon, OH"
 type: igsa
 county: "Cuyahoga"
 state: "OH"

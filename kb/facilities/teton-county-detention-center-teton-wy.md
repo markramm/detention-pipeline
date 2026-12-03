@@ -1,6 +1,6 @@
 ---
 id: teton-county-detention-center-teton-wy
-title: "Teton County Detention Center — Teton, WY"
+title: "Teton County Detention Center — Jackson, WY"
 type: igsa
 county: "Teton"
 state: "WY"

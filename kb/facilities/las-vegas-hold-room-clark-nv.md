@@ -1,6 +1,6 @@
 ---
 id: las-vegas-hold-room-clark-nv
-title: "Las Vegas Hold Room — Clark, NV"
+title: "Las Vegas Hold Room — Las Vegas, NV"
 type: igsa
 county: "Clark"
 state: "NV"

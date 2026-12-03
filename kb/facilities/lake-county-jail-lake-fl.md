@@ -1,6 +1,6 @@
 ---
 id: lake-county-jail-lake-fl
-title: "Lake County Jail — Lake, FL"
+title: "Lake County Jail — Tavares, FL"
 type: igsa
 county: "Lake"
 state: "FL"

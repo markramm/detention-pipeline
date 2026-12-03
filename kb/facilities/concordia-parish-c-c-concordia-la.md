@@ -1,6 +1,6 @@
 ---
 id: concordia-parish-c-c-concordia-la
-title: "Concordia Parish C C — Concordia, LA"
+title: "Concordia Parish C C — Ferriday, LA"
 type: igsa
 county: "Concordia"
 state: "LA"

@@ -1,6 +1,6 @@
 ---
 id: bell-county-jail-bell-tx
-title: "Bell County Jail — Bell, TX"
+title: "Bell County Jail — Belton, TX"
 type: igsa
 county: "Bell"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: bay-county-bay-fl
-title: "Bay County — Bay, FL"
+title: "Bay County — Panama City, FL"
 type: igsa
 county: "Bay"
 state: "FL"

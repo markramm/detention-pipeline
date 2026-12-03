@@ -1,6 +1,6 @@
 ---
 id: union-county-detention-center-union-nm
-title: "Union County Detention Center — Union, NM"
+title: "Union County Detention Center — Clayton, NM"
 type: igsa
 county: "Union"
 state: "NM"

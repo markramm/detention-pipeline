@@ -1,6 +1,6 @@
 ---
 id: el-paso-county-jail-co-el-paso-co
-title: "El Paso County Jail (CO) — El Paso, CO"
+title: "El Paso County Jail (CO) — Colorado Springs, CO"
 type: igsa
 county: "El Paso"
 state: "CO"

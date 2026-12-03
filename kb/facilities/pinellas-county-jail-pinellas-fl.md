@@ -1,6 +1,6 @@
 ---
 id: pinellas-county-jail-pinellas-fl
-title: "Pinellas County Jail — Pinellas, FL"
+title: "Pinellas County Jail — Clearwater, FL"
 type: igsa
 county: "Pinellas"
 state: "FL"

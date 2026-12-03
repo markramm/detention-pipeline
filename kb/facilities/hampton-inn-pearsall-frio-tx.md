@@ -1,6 +1,6 @@
 ---
 id: hampton-inn-pearsall-frio-tx
-title: "Hampton Inn Pearsall — Frio, TX"
+title: "Hampton Inn Pearsall — Pearsall, TX"
 type: igsa
 county: "Frio"
 state: "TX"

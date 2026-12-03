@@ -1,6 +1,6 @@
 ---
 id: aroostook-county-jail-aroostook-me
-title: "Aroostook County Jail — Aroostook, ME"
+title: "Aroostook County Jail — Houlton, ME"
 type: igsa
 county: "Aroostook"
 state: "ME"

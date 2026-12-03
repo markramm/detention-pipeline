@@ -1,6 +1,6 @@
 ---
 id: broadwater-county-jail-broadwater-mt
-title: "Broadwater County Jail — Broadwater, MT"
+title: "Broadwater County Jail — Townsend, MT"
 type: igsa
 county: "Broadwater"
 state: "MT"

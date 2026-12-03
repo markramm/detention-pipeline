@@ -1,6 +1,6 @@
 ---
 id: aurora-city-jail-arapahoe-co
-title: "Aurora City Jail — Arapahoe, CO"
+title: "Aurora City Jail — Aurora, CO"
 type: igsa
 county: "Arapahoe"
 state: "CO"

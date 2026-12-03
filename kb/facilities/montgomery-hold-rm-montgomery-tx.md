@@ -1,6 +1,6 @@
 ---
 id: montgomery-hold-rm-montgomery-tx
-title: "Montgomery Hold Rm — Montgomery, TX"
+title: "Montgomery Hold Rm — Conroe, TX"
 type: igsa
 county: "Montgomery"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: river-correctional-center-concordia-la
-title: "River Correctional Center — Concordia, LA"
+title: "River Correctional Center — Ferriday, LA"
 type: igsa
 county: "Concordia"
 state: "LA"

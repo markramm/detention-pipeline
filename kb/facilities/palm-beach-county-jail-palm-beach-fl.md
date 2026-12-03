@@ -1,6 +1,6 @@
 ---
 id: palm-beach-county-jail-palm-beach-fl
-title: "Palm Beach County Jail — Palm Beach, FL"
+title: "Palm Beach County Jail — West Palm Beach, FL"
 type: igsa
 county: "Palm Beach"
 state: "FL"

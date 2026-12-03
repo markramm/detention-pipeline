@@ -1,6 +1,6 @@
 ---
 id: nassau-county-jail-nassau-fl
-title: "Nassau County Jail — Nassau, FL"
+title: "Nassau County Jail — Yulee, FL"
 type: igsa
 county: "Nassau"
 state: "FL"

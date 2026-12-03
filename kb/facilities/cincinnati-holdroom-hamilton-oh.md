@@ -1,6 +1,6 @@
 ---
 id: cincinnati-holdroom-hamilton-oh
-title: "Cincinnati Holdroom — Hamilton, OH"
+title: "Cincinnati Holdroom — Cincinnati, OH"
 type: igsa
 county: "Hamilton"
 state: "OH"

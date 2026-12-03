@@ -1,6 +1,6 @@
 ---
 id: greer-hold-room-greenville-sc
-title: "Greer Hold Room — Greenville, SC"
+title: "Greer Hold Room — Greer, SC"
 type: igsa
 county: "Greenville"
 state: "SC"

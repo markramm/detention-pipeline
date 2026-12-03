@@ -1,6 +1,6 @@
 ---
 id: columbia-sc-holdroom-richland-sc
-title: "Columbia, SC Holdroom — Richland, SC"
+title: "Columbia, SC Holdroom — Columbia, SC"
 type: igsa
 county: "Richland"
 state: "SC"

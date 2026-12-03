@@ -1,6 +1,6 @@
 ---
 id: nassau-county-ice-trailer-nassau-ny
-title: "Nassau County ICE Trailer — Nassau, NY"
+title: "Nassau County ICE Trailer — East Meadow, NY"
 type: igsa
 county: "Nassau"
 state: "NY"

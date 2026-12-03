@@ -1,6 +1,6 @@
 ---
 id: san-luis-regional-det-center-yuma-az
-title: "San Luis Regional Det Center — Yuma, AZ"
+title: "San Luis Regional Det Center — San Luis, AZ"
 type: igsa
 county: "Yuma"
 state: "AZ"

@@ -1,6 +1,6 @@
 ---
 id: zavala-county-jail-zavala-tx
-title: "Zavala County Jail — Zavala, TX"
+title: "Zavala County Jail — Crystal City, TX"
 type: igsa
 county: "Zavala"
 state: "TX"

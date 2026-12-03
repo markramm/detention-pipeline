@@ -1,6 +1,6 @@
 ---
 id: duvaljacksonville-jail-duval-fl
-title: "Duval/Jacksonville Jail — Duval, FL"
+title: "Duval/Jacksonville Jail — Jacksonville, FL"
 type: igsa
 county: "Duval"
 state: "FL"

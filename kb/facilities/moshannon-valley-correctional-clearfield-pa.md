@@ -1,6 +1,6 @@
 ---
 id: moshannon-valley-correctional-clearfield-pa
-title: "Moshannon Valley Correctional — Clearfield, PA"
+title: "Moshannon Valley Correctional — Philipsburg, PA"
 type: igsa
 county: "Clearfield"
 state: "PA"

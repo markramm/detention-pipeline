@@ -1,6 +1,6 @@
 ---
 id: dodge-county-jail-juneau-dodge-wi
-title: "Dodge County Jail, Juneau — Dodge, WI"
+title: "Dodge County Jail, Juneau — Juneau, WI"
 type: igsa
 county: "Dodge"
 state: "WI"

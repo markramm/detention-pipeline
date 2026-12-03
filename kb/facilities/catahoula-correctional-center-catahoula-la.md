@@ -1,6 +1,6 @@
 ---
 id: catahoula-correctional-center-catahoula-la
-title: "Catahoula Correctional Center — Catahoula, LA"
+title: "Catahoula Correctional Center — Harrisonburg, LA"
 type: igsa
 county: "Catahoula"
 state: "LA"

@@ -1,6 +1,6 @@
 ---
 id: bossier-parish-cor-center-bossier-la
-title: "Bossier Parish Cor. Center — Bossier, LA"
+title: "Bossier Parish Cor. Center — Plain Dealing, LA"
 type: igsa
 county: "Bossier"
 state: "LA"

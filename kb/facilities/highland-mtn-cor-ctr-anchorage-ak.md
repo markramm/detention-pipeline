@@ -1,6 +1,6 @@
 ---
 id: highland-mtn-cor-ctr-anchorage-ak
-title: "Highland Mtn Cor Ctr — Anchorage, AK"
+title: "Highland Mtn Cor Ctr — Eagle River, AK"
 type: igsa
 county: "Anchorage"
 state: "AK"

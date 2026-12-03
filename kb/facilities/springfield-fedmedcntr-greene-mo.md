@@ -1,6 +1,6 @@
 ---
 id: springfield-fedmedcntr-greene-mo
-title: "Springfield Fed.Med.Cntr — Greene, MO"
+title: "Springfield Fed.Med.Cntr — Springfield, MO"
 type: igsa
 county: "Greene"
 state: "MO"

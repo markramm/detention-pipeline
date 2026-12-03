@@ -1,6 +1,6 @@
 ---
 id: fayetteville-hold-room-washington-ar
-title: "Fayetteville Hold Room — Washington, AR"
+title: "Fayetteville Hold Room — Fayetteville, AR"
 type: igsa
 county: "Washington"
 state: "AR"

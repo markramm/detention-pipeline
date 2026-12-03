@@ -1,6 +1,6 @@
 ---
 id: kittitas-county-jail-kittitas-wa
-title: "Kittitas County Jail — Kittitas, WA"
+title: "Kittitas County Jail — Ellensburg, WA"
 type: igsa
 county: "Kittitas"
 state: "WA"

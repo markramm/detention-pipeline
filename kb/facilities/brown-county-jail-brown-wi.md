@@ -1,6 +1,6 @@
 ---
 id: brown-county-jail-brown-wi
-title: "Brown County Jail — Brown, WI"
+title: "Brown County Jail — Green Bay, WI"
 type: igsa
 county: "Brown"
 state: "WI"

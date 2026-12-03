@@ -1,6 +1,6 @@
 ---
 id: saline-county-jail-saline-ne
-title: "Saline County Jail — Saline, NE"
+title: "Saline County Jail — Wilber, NE"
 type: igsa
 county: "Saline"
 state: "NE"

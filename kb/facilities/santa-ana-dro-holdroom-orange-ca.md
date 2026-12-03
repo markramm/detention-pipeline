@@ -1,6 +1,6 @@
 ---
 id: santa-ana-dro-holdroom-orange-ca
-title: "Santa Ana DRO Holdroom — Orange, CA"
+title: "Santa Ana DRO Holdroom — Santa Ana, CA"
 type: igsa
 county: "Orange"
 state: "CA"

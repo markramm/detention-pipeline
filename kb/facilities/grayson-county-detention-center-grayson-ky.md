@@ -1,6 +1,6 @@
 ---
 id: grayson-county-detention-center-grayson-ky
-title: "Grayson County Detention Center — Grayson, KY"
+title: "Grayson County Detention Center — Leitchfield, KY"
 type: igsa
 county: "Grayson"
 state: "KY"

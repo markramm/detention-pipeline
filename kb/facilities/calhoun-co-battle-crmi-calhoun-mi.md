@@ -1,6 +1,6 @@
 ---
 id: calhoun-co-battle-crmi-calhoun-mi
-title: "Calhoun Co., Battle Cr,MI — Calhoun, MI"
+title: "Calhoun Co., Battle Cr,MI — Battle Creek, MI"
 type: igsa
 county: "Calhoun"
 state: "MI"

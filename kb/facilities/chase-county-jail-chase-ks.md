@@ -1,6 +1,6 @@
 ---
 id: chase-county-jail-chase-ks
-title: "Chase County Jail — Chase, KS"
+title: "Chase County Jail — Cottonwood Falls, KS"
 type: igsa
 county: "Chase"
 state: "KS"

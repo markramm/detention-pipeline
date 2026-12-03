@@ -1,6 +1,6 @@
 ---
 id: reno-hold-room-washoe-nv
-title: "Reno Hold Room — Washoe, NV"
+title: "Reno Hold Room — Reno, NV"
 type: igsa
 county: "Washoe"
 state: "NV"

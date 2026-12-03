@@ -1,6 +1,6 @@
 ---
 id: oklahoma-county-jail-oklahoma-ok
-title: "Oklahoma County Jail — Oklahoma, OK"
+title: "Oklahoma County Jail — Oklahoma City, OK"
 type: igsa
 county: "Oklahoma"
 state: "OK"

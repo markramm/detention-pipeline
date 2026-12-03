@@ -1,6 +1,6 @@
 ---
 id: platte-county-jail-platte-wy
-title: "Platte County Jail — Platte, WY"
+title: "Platte County Jail — Wheatland, WY"
 type: igsa
 county: "Platte"
 state: "WY"

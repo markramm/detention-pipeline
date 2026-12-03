@@ -1,6 +1,6 @@
 ---
 id: grand-rapids-holdroom-kent-mi
-title: "Grand Rapids Holdroom — Kent, MI"
+title: "Grand Rapids Holdroom — Grand Rapids, MI"
 type: igsa
 county: "Kent"
 state: "MI"

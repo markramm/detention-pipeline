@@ -1,6 +1,6 @@
 ---
 id: winkler-county-jail-winkler-tx
-title: "Winkler County Jail — Winkler, TX"
+title: "Winkler County Jail — Kermit, TX"
 type: igsa
 county: "Winkler"
 state: "TX"

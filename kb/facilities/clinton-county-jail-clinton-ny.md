@@ -1,6 +1,6 @@
 ---
 id: clinton-county-jail-clinton-ny
-title: "Clinton County Jail — Clinton, NY"
+title: "Clinton County Jail — Plattsburgh, NY"
 type: igsa
 county: "Clinton"
 state: "NY"

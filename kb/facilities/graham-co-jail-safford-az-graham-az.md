@@ -1,6 +1,6 @@
 ---
 id: graham-co-jail-safford-az-graham-az
-title: "Graham Co Jail Safford AZ — Graham, AZ"
+title: "Graham Co Jail Safford AZ — Safford, AZ"
 type: igsa
 county: "Graham"
 state: "AZ"

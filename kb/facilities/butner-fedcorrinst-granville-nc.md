@@ -1,6 +1,6 @@
 ---
 id: butner-fedcorrinst-granville-nc
-title: "Butner Fed.Corr.Inst. — Granville, NC"
+title: "Butner Fed.Corr.Inst. — Butner, NC"
 type: igsa
 county: "Granville"
 state: "NC"

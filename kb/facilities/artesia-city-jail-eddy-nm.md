@@ -1,6 +1,6 @@
 ---
 id: artesia-city-jail-eddy-nm
-title: "Artesia City Jail — Eddy, NM"
+title: "Artesia City Jail — Artesia, NM"
 type: igsa
 county: "Eddy"
 state: "NM"

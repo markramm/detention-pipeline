@@ -1,6 +1,6 @@
 ---
 id: webb-county-detention-center-cca-webb-tx
-title: "Webb County Detention Center (CCA) — Webb, TX"
+title: "Webb County Detention Center (CCA) — Laredo, TX"
 type: igsa
 county: "Webb"
 state: "TX"

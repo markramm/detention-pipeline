@@ -1,6 +1,6 @@
 ---
 id: kent-cogrand-rapidsmi-kent-mi
-title: "Kent Co.,Grand Rapids,MI — Kent, MI"
+title: "Kent Co.,Grand Rapids,MI — Grand Rapids, MI"
 type: igsa
 county: "Kent"
 state: "MI"

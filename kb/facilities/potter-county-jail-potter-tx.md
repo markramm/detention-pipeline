@@ -1,6 +1,6 @@
 ---
 id: potter-county-jail-potter-tx
-title: "Potter County Jail — Potter, TX"
+title: "Potter County Jail — Amarillo, TX"
 type: igsa
 county: "Potter"
 state: "TX"

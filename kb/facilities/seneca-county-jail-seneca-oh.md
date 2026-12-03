@@ -1,6 +1,6 @@
 ---
 id: seneca-county-jail-seneca-oh
-title: "Seneca County Jail — Seneca, OH"
+title: "Seneca County Jail — Tiffin, OH"
 type: igsa
 county: "Seneca"
 state: "OH"

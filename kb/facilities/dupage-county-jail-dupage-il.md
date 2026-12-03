@@ -1,6 +1,6 @@
 ---
 id: dupage-county-jail-dupage-il
-title: "Dupage County Jail — Dupage, IL"
+title: "Dupage County Jail — Wheaton, IL"
 type: igsa
 county: "Dupage"
 state: "IL"

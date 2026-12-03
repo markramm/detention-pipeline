@@ -1,6 +1,6 @@
 ---
 id: prince-william-manassas-city-va
-title: "Prince William — Manassas City, VA"
+title: "Prince William — Manassas, VA"
 type: igsa
 county: "Manassas City"
 state: "VA"

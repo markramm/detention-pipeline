@@ -1,6 +1,6 @@
 ---
 id: stes-on-scottsdale-casa-de-alegria-maricopa-az
-title: "Stes On Scottsdale Casa De Alegria — Maricopa, AZ"
+title: "Stes On Scottsdale Casa De Alegria — Scottsdale, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

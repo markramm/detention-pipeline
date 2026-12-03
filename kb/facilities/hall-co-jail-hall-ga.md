@@ -1,6 +1,6 @@
 ---
 id: hall-co-jail-hall-ga
-title: "Hall Co Jail — Hall, GA"
+title: "Hall Co Jail — Gainesville, GA"
 type: igsa
 county: "Hall"
 state: "GA"

@@ -1,6 +1,6 @@
 ---
 id: benton-county-benton-wa
-title: "Benton County — Benton, WA"
+title: "Benton County — Kennewick, WA"
 type: igsa
 county: "Benton"
 state: "WA"

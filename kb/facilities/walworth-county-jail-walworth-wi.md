@@ -1,6 +1,6 @@
 ---
 id: walworth-county-jail-walworth-wi
-title: "Walworth County Jail — Walworth, WI"
+title: "Walworth County Jail — Elkhorn, WI"
 type: igsa
 county: "Walworth"
 state: "WI"

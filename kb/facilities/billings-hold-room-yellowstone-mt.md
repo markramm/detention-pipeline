@@ -1,6 +1,6 @@
 ---
 id: billings-hold-room-yellowstone-mt
-title: "Billings Hold Room — Yellowstone, MT"
+title: "Billings Hold Room — Billings, MT"
 type: igsa
 county: "Yellowstone"
 state: "MT"

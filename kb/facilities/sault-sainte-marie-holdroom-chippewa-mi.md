@@ -1,6 +1,6 @@
 ---
 id: sault-sainte-marie-holdroom-chippewa-mi
-title: "Sault Sainte Marie Holdroom — Chippewa, MI"
+title: "Sault Sainte Marie Holdroom — Sault Ste. Marie, MI"
 type: igsa
 county: "Chippewa"
 state: "MI"

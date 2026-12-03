@@ -1,6 +1,6 @@
 ---
 id: silverdalehamilton-county-hamilton-tn
-title: "Silverdale/Hamilton County — Hamilton, TN"
+title: "Silverdale/Hamilton County — Chattanooga, TN"
 type: igsa
 county: "Hamilton"
 state: "TN"

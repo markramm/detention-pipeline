@@ -1,6 +1,6 @@
 ---
 id: saint-albans-hold-room-franklin-vt
-title: "Saint Albans Hold Room — Franklin, VT"
+title: "Saint Albans Hold Room — Saint Albans, VT"
 type: igsa
 county: "Franklin"
 state: "VT"

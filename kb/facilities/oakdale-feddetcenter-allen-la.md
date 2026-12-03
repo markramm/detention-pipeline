@@ -1,6 +1,6 @@
 ---
 id: oakdale-feddetcenter-allen-la
-title: "Oakdale Fed.Det.Center — Allen, LA"
+title: "Oakdale Fed.Det.Center — Oakdale, LA"
 type: igsa
 county: "Allen"
 state: "LA"

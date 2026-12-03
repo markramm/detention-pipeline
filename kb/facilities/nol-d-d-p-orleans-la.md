@@ -1,6 +1,6 @@
 ---
 id: nol-d-d-p-orleans-la
-title: "Nol D D & P — Orleans, LA"
+title: "Nol D D & P — New Orleans, LA"
 type: igsa
 county: "Orleans"
 state: "LA"

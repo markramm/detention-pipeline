@@ -1,6 +1,6 @@
 ---
 id: ogden-hold-room-weber-ut
-title: "Ogden Hold Room — Weber, UT"
+title: "Ogden Hold Room — Ogden, UT"
 type: igsa
 county: "Weber"
 state: "UT"

@@ -1,6 +1,6 @@
 ---
 id: levy-county-jail-levy-fl
-title: "Levy County Jail — Levy, FL"
+title: "Levy County Jail — Bronson, FL"
 type: igsa
 county: "Levy"
 state: "FL"

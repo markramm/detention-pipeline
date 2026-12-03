@@ -1,6 +1,6 @@
 ---
 id: roanoke-county-jail-salem-city-va
-title: "Roanoke County Jail — Salem City, VA"
+title: "Roanoke County Jail — Salem, VA"
 type: igsa
 county: "Salem City"
 state: "VA"

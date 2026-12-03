@@ -1,6 +1,6 @@
 ---
 id: redding-hold-room-shasta-ca
-title: "Redding Hold Room — Shasta, CA"
+title: "Redding Hold Room — Redding, CA"
 type: igsa
 county: "Shasta"
 state: "CA"

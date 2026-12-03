@@ -1,6 +1,6 @@
 ---
 id: winn-corr-institute-winn-la
-title: "Winn Corr Institute — Winn, LA"
+title: "Winn Corr Institute — Winnfield, LA"
 type: igsa
 county: "Winn"
 state: "LA"

@@ -1,6 +1,6 @@
 ---
 id: broward-correctional-broward-fl
-title: "Broward Correctional — Broward, FL"
+title: "Broward Correctional — Fort Lauderdale, FL"
 type: igsa
 county: "Broward"
 state: "FL"

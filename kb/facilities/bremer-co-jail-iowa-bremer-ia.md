@@ -1,6 +1,6 @@
 ---
 id: bremer-co-jail-iowa-bremer-ia
-title: "Bremer Co Jail, Iowa — Bremer, IA"
+title: "Bremer Co Jail, Iowa — Waverly, IA"
 type: igsa
 county: "Bremer"
 state: "IA"

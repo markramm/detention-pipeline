@@ -1,6 +1,6 @@
 ---
 id: otero-county-jail-otero-co
-title: "Otero County Jail — Otero, CO"
+title: "Otero County Jail — Lajunta, CO"
 type: igsa
 county: "Otero"
 state: "CO"

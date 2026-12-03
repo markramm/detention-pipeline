@@ -1,6 +1,6 @@
 ---
 id: big-horn-county-jail-mt-big-horn-mt
-title: "Big Horn County Jail, MT — Big Horn, MT"
+title: "Big Horn County Jail, MT — Hardin, MT"
 type: igsa
 county: "Big Horn"
 state: "MT"

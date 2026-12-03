@@ -1,6 +1,6 @@
 ---
 id: davidson-co-sheriff-dept-davidson-tn
-title: "Davidson Co. Sheriff Dept — Davidson, TN"
+title: "Davidson Co. Sheriff Dept — Nashville, TN"
 type: igsa
 county: "Davidson"
 state: "TN"

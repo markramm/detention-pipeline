@@ -1,6 +1,6 @@
 ---
 id: custer-county-jail-custer-mt
-title: "Custer County Jail — Custer, MT"
+title: "Custer County Jail — Miles City, MT"
 type: igsa
 county: "Custer"
 state: "MT"

@@ -1,6 +1,6 @@
 ---
 id: turner-guiford-knight-tgk-jail-miami-dade-fl
-title: "Turner Guiford Knight (TGK) Jail — Miami-Dade, FL"
+title: "Turner Guiford Knight (TGK) Jail — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

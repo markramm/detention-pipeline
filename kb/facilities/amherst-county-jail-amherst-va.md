@@ -1,6 +1,6 @@
 ---
 id: amherst-county-jail-amherst-va
-title: "Amherst County Jail — Amherst, VA"
+title: "Amherst County Jail — Madison Heights, VA"
 type: igsa
 county: "Amherst"
 state: "VA"

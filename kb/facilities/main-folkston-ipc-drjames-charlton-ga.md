@@ -1,6 +1,6 @@
 ---
 id: main-folkston-ipc-drjames-charlton-ga
-title: "Main Folkston IPC Drjames — Charlton, GA"
+title: "Main Folkston IPC Drjames — Folkston, GA"
 type: igsa
 county: "Charlton"
 state: "GA"

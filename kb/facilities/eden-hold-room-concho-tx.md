@@ -1,6 +1,6 @@
 ---
 id: eden-hold-room-concho-tx
-title: "Eden Hold Room — Concho, TX"
+title: "Eden Hold Room — Eden, TX"
 type: igsa
 county: "Concho"
 state: "TX"

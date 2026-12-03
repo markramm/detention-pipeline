@@ -1,6 +1,6 @@
 ---
 id: gaston-county-jail-gaston-nc
-title: "Gaston County Jail — Gaston, NC"
+title: "Gaston County Jail — Gastonia, NC"
 type: igsa
 county: "Gaston"
 state: "NC"

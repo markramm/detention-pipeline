@@ -1,6 +1,6 @@
 ---
 id: richmond-sub-office-hold-richmond-city-va
-title: "Richmond Sub-Office Hold — Richmond City, VA"
+title: "Richmond Sub-Office Hold — Richmond, VA"
 type: igsa
 county: "Richmond City"
 state: "VA"

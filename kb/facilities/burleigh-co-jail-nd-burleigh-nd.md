@@ -1,6 +1,6 @@
 ---
 id: burleigh-co-jail-nd-burleigh-nd
-title: "Burleigh Co. Jail, ND — Burleigh, ND"
+title: "Burleigh Co. Jail, ND — Bismarck, ND"
 type: igsa
 county: "Burleigh"
 state: "ND"

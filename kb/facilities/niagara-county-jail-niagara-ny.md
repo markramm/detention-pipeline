@@ -1,6 +1,6 @@
 ---
 id: niagara-county-jail-niagara-ny
-title: "Niagara County Jail — Niagara, NY"
+title: "Niagara County Jail — Lockport, NY"
 type: igsa
 county: "Niagara"
 state: "NY"

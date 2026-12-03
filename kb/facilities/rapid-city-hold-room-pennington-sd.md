@@ -1,6 +1,6 @@
 ---
 id: rapid-city-hold-room-pennington-sd
-title: "Rapid City Hold Room — Pennington, SD"
+title: "Rapid City Hold Room — Rapid City, SD"
 type: igsa
 county: "Pennington"
 state: "SD"

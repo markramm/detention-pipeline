@@ -119,6 +119,13 @@ def resolve_fips(county_name, state):
     return ""
 
 
+def county_label(county, state):
+    """County name with its suffix, unless it already carries one."""
+    if re.search(r"(?i)\b(county|parish|borough|city|municipality)$", county):
+        return county
+    return f"{county} Parish" if state == "LA" else f"{county} County"
+
+
 def slugify(name):
     """Generate a URL-safe slug from facility name."""
     s = name.lower()
@@ -249,7 +256,15 @@ def main():
             slug = slugify(f['name'])
 
         # Build entry
-        title = f"{f['name']} — {f['county']}, {f['state']}" if f['county'] else f"{f['name']} — {f['state']}"
+        # Title names the place: the city when Vera gives one. The county
+        # name alone read as a city ("Lincoln County Jail — Lincoln, NE"
+        # for a jail in North Platte), so it only appears with its suffix.
+        if f['city']:
+            title = f"{f['name']} — {f['city']}, {f['state']}"
+        elif f['county']:
+            title = f"{f['name']} — {county_label(f['county'], f['state'])}, {f['state']}"
+        else:
+            title = f"{f['name']} — {f['state']}"
 
         lines = [
             "---",

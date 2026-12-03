@@ -1,6 +1,6 @@
 ---
 id: department-of-youth-affairs-guam-gu
-title: "Department Of Youth Affairs — Guam, GU"
+title: "Department Of Youth Affairs — Barrigada, GU"
 type: igsa
 county: "Guam"
 state: "GU"

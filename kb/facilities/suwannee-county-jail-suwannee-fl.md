@@ -1,6 +1,6 @@
 ---
 id: suwannee-county-jail-suwannee-fl
-title: "Suwannee County Jail — Suwannee, FL"
+title: "Suwannee County Jail — Live Oak, FL"
 type: igsa
 county: "Suwannee"
 state: "FL"

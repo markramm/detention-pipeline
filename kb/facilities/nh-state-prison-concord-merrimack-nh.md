@@ -1,6 +1,6 @@
 ---
 id: nh-state-prison-concord-merrimack-nh
-title: "NH State Prison, Concord — Merrimack, NH"
+title: "NH State Prison, Concord — Concord, NH"
 type: igsa
 county: "Merrimack"
 state: "NH"

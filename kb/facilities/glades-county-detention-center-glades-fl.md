@@ -1,6 +1,6 @@
 ---
 id: glades-county-detention-center-glades-fl
-title: "Glades County Detention Center — Glades, FL"
+title: "Glades County Detention Center — Moore Haven, FL"
 type: igsa
 county: "Glades"
 state: "FL"

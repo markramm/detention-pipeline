@@ -1,6 +1,6 @@
 ---
 id: phoenix-dist-office-maricopa-az
-title: "Phoenix Dist Office — Maricopa, AZ"
+title: "Phoenix Dist Office — Phoenix, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

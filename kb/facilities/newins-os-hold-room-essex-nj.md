@@ -1,6 +1,6 @@
 ---
 id: newins-os-hold-room-essex-nj
-title: "New/INS Os Hold Room — Essex, NJ"
+title: "New/INS Os Hold Room — Newark, NJ"
 type: igsa
 county: "Essex"
 state: "NJ"

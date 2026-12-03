@@ -1,6 +1,6 @@
 ---
 id: seattle-field-office-hold-room-king-wa
-title: "Seattle Field Office Hold Room — King, WA"
+title: "Seattle Field Office Hold Room — Seattle, WA"
 type: igsa
 county: "King"
 state: "WA"

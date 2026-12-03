@@ -1,6 +1,6 @@
 ---
 id: elizabeth-contract-df-union-nj
-title: "Elizabeth Contract D.F. — Union, NJ"
+title: "Elizabeth Contract D.F. — Elizabeth, NJ"
 type: igsa
 county: "Union"
 state: "NJ"

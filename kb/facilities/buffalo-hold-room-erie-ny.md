@@ -1,6 +1,6 @@
 ---
 id: buffalo-hold-room-erie-ny
-title: "Buffalo Hold Room — Erie, NY"
+title: "Buffalo Hold Room — Buffalo, NY"
 type: igsa
 county: "Erie"
 state: "NY"

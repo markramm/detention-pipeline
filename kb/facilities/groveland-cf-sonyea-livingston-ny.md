@@ -1,6 +1,6 @@
 ---
 id: groveland-cf-sonyea-livingston-ny
-title: "Groveland C.F. Sonyea — Livingston, NY"
+title: "Groveland C.F. Sonyea — Sonyea, NY"
 type: igsa
 county: "Livingston"
 state: "NY"

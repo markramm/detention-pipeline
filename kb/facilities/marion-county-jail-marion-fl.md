@@ -1,6 +1,6 @@
 ---
 id: marion-county-jail-marion-fl
-title: "Marion County Jail — Marion, FL"
+title: "Marion County Jail — Ocala, FL"
 type: igsa
 county: "Marion"
 state: "FL"

@@ -1,6 +1,6 @@
 ---
 id: park-county-jail-park-co
-title: "Park County Jail — Park, CO"
+title: "Park County Jail — Fairplay, CO"
 type: igsa
 county: "Park"
 state: "CO"

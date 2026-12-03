@@ -1,6 +1,6 @@
 ---
 id: hendersonville-hold-room-henderson-nc
-title: "Hendersonville Hold Room — Henderson, NC"
+title: "Hendersonville Hold Room — Hendersonville, NC"
 type: igsa
 county: "Henderson"
 state: "NC"

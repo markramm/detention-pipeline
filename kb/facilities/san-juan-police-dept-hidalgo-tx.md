@@ -1,6 +1,6 @@
 ---
 id: san-juan-police-dept-hidalgo-tx
-title: "San Juan Police Dept. — Hidalgo, TX"
+title: "San Juan Police Dept. — San Juan, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

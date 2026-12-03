@@ -1,6 +1,6 @@
 ---
 id: lemon-creek-juneauak-city-and-borough-of-juneau-ak
-title: "Lemon Creek, Juneau,AK — City And Borough Of Juneau, AK"
+title: "Lemon Creek, Juneau,AK — Juneau, AK"
 type: igsa
 county: "City And Borough Of Juneau"
 state: "AK"

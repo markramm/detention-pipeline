@@ -1,6 +1,6 @@
 ---
 id: allen-county-jail-allen-in
-title: "Allen County Jail — Allen, IN"
+title: "Allen County Jail — Ft. Wayne, IN"
 type: igsa
 county: "Allen"
 state: "IN"

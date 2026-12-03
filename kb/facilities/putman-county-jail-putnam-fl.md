@@ -1,6 +1,6 @@
 ---
 id: putman-county-jail-putnam-fl
-title: "Putman County Jail — Putnam, FL"
+title: "Putman County Jail — Palatka, FL"
 type: igsa
 county: "Putnam"
 state: "FL"

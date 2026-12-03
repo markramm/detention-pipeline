@@ -1,6 +1,6 @@
 ---
 id: suffolk-hoc-sbay-suffolk-ma
-title: "Suffolk Hoc Sbay — Suffolk, MA"
+title: "Suffolk Hoc Sbay — Boston, MA"
 type: igsa
 county: "Suffolk"
 state: "MA"

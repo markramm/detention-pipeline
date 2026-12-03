@@ -1,6 +1,6 @@
 ---
 id: nye-county-sheriff-pahrump-nye-nv
-title: "Nye County Sheriff-Pahrump — Nye, NV"
+title: "Nye County Sheriff-Pahrump — Pahrump, NV"
 type: igsa
 county: "Nye"
 state: "NV"

@@ -1,6 +1,6 @@
 ---
 id: grady-county-law-enforcement-ctr-grady-ok
-title: "Grady County Law Enforcement Ctr — Grady, OK"
+title: "Grady County Law Enforcement Ctr — Chickasha, OK"
 type: igsa
 county: "Grady"
 state: "OK"

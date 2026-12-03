@@ -1,6 +1,6 @@
 ---
 id: cabarrus-county-jail-cabarrus-nc
-title: "Cabarrus County Jail — Cabarrus, NC"
+title: "Cabarrus County Jail — Concord, NC"
 type: igsa
 county: "Cabarrus"
 state: "NC"

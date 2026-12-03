@@ -1,6 +1,6 @@
 ---
 id: brrj-abingdon-washington-va
-title: "B.R.R.J. Abingdon — Washington, VA"
+title: "B.R.R.J. Abingdon — Abingdon, VA"
 type: igsa
 county: "Washington"
 state: "VA"

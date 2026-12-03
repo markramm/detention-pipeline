@@ -1,6 +1,6 @@
 ---
 id: pierce-county-jail-pierce-nd
-title: "Pierce County Jail — Pierce, ND"
+title: "Pierce County Jail — Rugby, ND"
 type: igsa
 county: "Pierce"
 state: "ND"

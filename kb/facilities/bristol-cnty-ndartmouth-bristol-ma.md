@@ -1,6 +1,6 @@
 ---
 id: bristol-cnty-ndartmouth-bristol-ma
-title: "Bristol Cnty Ndartmouth — Bristol, MA"
+title: "Bristol Cnty Ndartmouth — North Dartmouth, MA"
 type: igsa
 county: "Bristol"
 state: "MA"

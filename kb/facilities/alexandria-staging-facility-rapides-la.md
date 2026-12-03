@@ -1,6 +1,6 @@
 ---
 id: alexandria-staging-facility-rapides-la
-title: "Alexandria Staging Facility — Rapides, LA"
+title: "Alexandria Staging Facility — Alexandria, LA"
 type: igsa
 county: "Rapides"
 state: "LA"

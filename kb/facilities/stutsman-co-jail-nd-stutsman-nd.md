@@ -1,6 +1,6 @@
 ---
 id: stutsman-co-jail-nd-stutsman-nd
-title: "Stutsman Co. Jail, ND — Stutsman, ND"
+title: "Stutsman Co. Jail, ND — Jamestown, ND"
 type: igsa
 county: "Stutsman"
 state: "ND"

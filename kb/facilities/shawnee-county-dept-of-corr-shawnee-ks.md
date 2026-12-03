@@ -1,6 +1,6 @@
 ---
 id: shawnee-county-dept-of-corr-shawnee-ks
-title: "Shawnee County Dept Of Corr. — Shawnee, KS"
+title: "Shawnee County Dept Of Corr. — Topeka, KS"
 type: igsa
 county: "Shawnee"
 state: "KS"

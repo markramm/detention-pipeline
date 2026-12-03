@@ -1,6 +1,6 @@
 ---
 id: taylor-county-adult-det-taylor-tx
-title: "Taylor County Adult Det. — Taylor, TX"
+title: "Taylor County Adult Det. — Abilene, TX"
 type: igsa
 county: "Taylor"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: kodiak-city-jail-kodiak-island-ak
-title: "Kodiak City Jail — Kodiak Island, AK"
+title: "Kodiak City Jail — Kodiak, AK"
 type: igsa
 county: "Kodiak Island"
 state: "AK"

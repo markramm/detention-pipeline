@@ -1,6 +1,6 @@
 ---
 id: peabody-pd-essex-ma
-title: "Peabody PD — Essex, MA"
+title: "Peabody PD — Peabody, MA"
 type: igsa
 county: "Essex"
 state: "MA"

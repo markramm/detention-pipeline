@@ -1,6 +1,6 @@
 ---
 id: rochester-fedmedcenter-olmsted-mn
-title: "Rochester Fed.Med.Center — Olmsted, MN"
+title: "Rochester Fed.Med.Center — Rochester, MN"
 type: igsa
 county: "Olmsted"
 state: "MN"

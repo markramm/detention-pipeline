@@ -1,6 +1,6 @@
 ---
 id: cambria-county-jail-pa-cambria-pa
-title: "Cambria County Jail, PA — Cambria, PA"
+title: "Cambria County Jail, PA — Ebensburg, PA"
 type: igsa
 county: "Cambria"
 state: "PA"

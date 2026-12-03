@@ -1,6 +1,6 @@
 ---
 id: prairieland-suboffice-hold-room-johnson-tx
-title: "Prairieland Suboffice Hold Room — Johnson, TX"
+title: "Prairieland Suboffice Hold Room — Alvarado, TX"
 type: igsa
 county: "Johnson"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: adelanto-ice-processing-center-san-bernardino-ca
-title: "Adelanto ICE Processing Center — San Bernardino, CA"
+title: "Adelanto ICE Processing Center — Adelanto, CA"
 type: igsa
 county: "San Bernardino"
 state: "CA"

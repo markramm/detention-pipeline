@@ -1,6 +1,6 @@
 ---
 id: rapp-sec-center-fredericksburg-city-va
-title: "Rapp Sec Center — Fredericksburg City, VA"
+title: "Rapp Sec Center — Stafford, VA"
 type: igsa
 county: "Fredericksburg City"
 state: "VA"

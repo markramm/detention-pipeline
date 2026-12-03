@@ -1,6 +1,6 @@
 ---
 id: miami-staging-facility-miami-dade-fl
-title: "Miami Staging Facility — Miami-Dade, FL"
+title: "Miami Staging Facility — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

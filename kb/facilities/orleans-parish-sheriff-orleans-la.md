@@ -1,6 +1,6 @@
 ---
 id: orleans-parish-sheriff-orleans-la
-title: "Orleans Parish Sheriff — Orleans, LA"
+title: "Orleans Parish Sheriff — New Orleans, LA"
 type: igsa
 county: "Orleans"
 state: "LA"

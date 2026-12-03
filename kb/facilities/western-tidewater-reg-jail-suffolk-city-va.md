@@ -1,6 +1,6 @@
 ---
 id: western-tidewater-reg-jail-suffolk-city-va
-title: "Western Tidewater Reg. Jail — Suffolk City, VA"
+title: "Western Tidewater Reg. Jail — Suffolk, VA"
 type: igsa
 county: "Suffolk City"
 state: "VA"

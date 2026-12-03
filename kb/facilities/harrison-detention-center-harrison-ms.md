@@ -1,6 +1,6 @@
 ---
 id: harrison-detention-center-harrison-ms
-title: "Harrison Detention Center — Harrison, MS"
+title: "Harrison Detention Center — Gulfport, MS"
 type: igsa
 county: "Harrison"
 state: "MS"

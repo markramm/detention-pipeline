@@ -1,6 +1,6 @@
 ---
 id: monmouth-county-jail-monmouth-nj
-title: "Monmouth County Jail — Monmouth, NJ"
+title: "Monmouth County Jail — Freehold, NJ"
 type: igsa
 county: "Monmouth"
 state: "NJ"

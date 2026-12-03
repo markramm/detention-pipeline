@@ -1,6 +1,6 @@
 ---
 id: lincoln-county-jail-lincoln-ne
-title: "Lincoln County Jail — Lincoln, NE"
+title: "Lincoln County Jail — North Platte, NE"
 type: igsa
 county: "Lincoln"
 state: "NE"

@@ -1,6 +1,6 @@
 ---
 id: wakulla-county-jail-wakulla-fl
-title: "Wakulla County Jail — Wakulla, FL"
+title: "Wakulla County Jail — Crawfordville, FL"
 type: igsa
 county: "Wakulla"
 state: "FL"

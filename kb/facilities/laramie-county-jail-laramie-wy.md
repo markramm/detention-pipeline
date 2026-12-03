@@ -1,6 +1,6 @@
 ---
 id: laramie-county-jail-laramie-wy
-title: "Laramie County Jail — Laramie, WY"
+title: "Laramie County Jail — Cheyenne, WY"
 type: igsa
 county: "Laramie"
 state: "WY"

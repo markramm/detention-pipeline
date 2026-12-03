@@ -1,6 +1,6 @@
 ---
 id: oakdale-holding-room-allen-la
-title: "Oakdale Holding Room — Allen, LA"
+title: "Oakdale Holding Room — Oakdale, LA"
 type: igsa
 county: "Allen"
 state: "LA"

@@ -1,6 +1,6 @@
 ---
 id: kenton-co-detention-ctr-kenton-ky
-title: "Kenton Co Detention Ctr — Kenton, KY"
+title: "Kenton Co Detention Ctr — Covington, KY"
 type: igsa
 county: "Kenton"
 state: "KY"

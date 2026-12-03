@@ -1,6 +1,6 @@
 ---
 id: dekalb-county-detention-center-dekalb-al
-title: "Dekalb County Detention Center — Dekalb, AL"
+title: "Dekalb County Detention Center — Fort Payne, AL"
 type: igsa
 county: "Dekalb"
 state: "AL"

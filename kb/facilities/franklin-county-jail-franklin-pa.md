@@ -1,6 +1,6 @@
 ---
 id: franklin-county-jail-franklin-pa
-title: "Franklin County Jail — Franklin, PA"
+title: "Franklin County Jail — Chambersburg, PA"
 type: igsa
 county: "Franklin"
 state: "PA"

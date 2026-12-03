@@ -1,6 +1,6 @@
 ---
 id: douglas-co-wisconsin-douglas-wi
-title: "Douglas Co. Wisconsin — Douglas, WI"
+title: "Douglas Co. Wisconsin — Superior, WI"
 type: igsa
 county: "Douglas"
 state: "WI"

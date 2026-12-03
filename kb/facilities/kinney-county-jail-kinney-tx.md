@@ -1,6 +1,6 @@
 ---
 id: kinney-county-jail-kinney-tx
-title: "Kinney County Jail — Kinney, TX"
+title: "Kinney County Jail — Brackettville, TX"
 type: igsa
 county: "Kinney"
 state: "TX"

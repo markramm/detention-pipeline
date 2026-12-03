@@ -1,6 +1,6 @@
 ---
 id: johnson-county-jail-johnson-tx
-title: "Johnson County Jail — Johnson, TX"
+title: "Johnson County Jail — Cleburne, TX"
 type: igsa
 county: "Johnson"
 state: "TX"

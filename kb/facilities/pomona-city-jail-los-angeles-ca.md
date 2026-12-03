@@ -1,6 +1,6 @@
 ---
 id: pomona-city-jail-los-angeles-ca
-title: "Pomona City Jail — Los Angeles, CA"
+title: "Pomona City Jail — Pomona, CA"
 type: igsa
 county: "Los Angeles"
 state: "CA"

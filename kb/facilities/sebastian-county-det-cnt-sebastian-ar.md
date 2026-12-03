@@ -1,6 +1,6 @@
 ---
 id: sebastian-county-det-cnt-sebastian-ar
-title: "Sebastian County Det Cnt — Sebastian, AR"
+title: "Sebastian County Det Cnt — Fort Smith, AR"
 type: igsa
 county: "Sebastian"
 state: "AR"

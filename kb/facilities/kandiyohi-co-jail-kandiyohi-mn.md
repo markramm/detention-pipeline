@@ -1,6 +1,6 @@
 ---
 id: kandiyohi-co-jail-kandiyohi-mn
-title: "Kandiyohi Co. Jail — Kandiyohi, MN"
+title: "Kandiyohi Co. Jail — Willmar, MN"
 type: igsa
 county: "Kandiyohi"
 state: "MN"

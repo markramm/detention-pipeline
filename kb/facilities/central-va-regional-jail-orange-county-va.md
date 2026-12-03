@@ -1,6 +1,6 @@
 ---
 id: central-va-regional-jail-orange-county-va
-title: "Central VA Regional Jail — Orange County, VA"
+title: "Central VA Regional Jail — Orange, VA"
 type: igsa
 county: "Orange County"
 state: "VA"

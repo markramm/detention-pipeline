@@ -1,6 +1,6 @@
 ---
 id: glenwood-springs-holdroom-garfield-co
-title: "Glenwood Springs Holdroom — Garfield, CO"
+title: "Glenwood Springs Holdroom — Glenwood Springs, CO"
 type: igsa
 county: "Garfield"
 state: "CO"

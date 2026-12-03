@@ -1,6 +1,6 @@
 ---
 id: monterey-park-police-dept-los-angeles-ca
-title: "Monterey Park Police Dept — Los Angeles, CA"
+title: "Monterey Park Police Dept — Monterey Park, CA"
 type: igsa
 county: "Los Angeles"
 state: "CA"

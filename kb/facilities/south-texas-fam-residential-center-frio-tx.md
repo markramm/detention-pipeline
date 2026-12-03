@@ -1,6 +1,6 @@
 ---
 id: south-texas-fam-residential-center-frio-tx
-title: "South Texas Fam Residential Center — Frio, TX"
+title: "South Texas Fam Residential Center — Dilley, TX"
 type: igsa
 county: "Frio"
 state: "TX"

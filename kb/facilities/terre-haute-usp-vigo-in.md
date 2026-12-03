@@ -1,6 +1,6 @@
 ---
 id: terre-haute-usp-vigo-in
-title: "Terre Haute USP — Vigo, IN"
+title: "Terre Haute USP — Terre Haute, IN"
 type: igsa
 county: "Vigo"
 state: "IN"

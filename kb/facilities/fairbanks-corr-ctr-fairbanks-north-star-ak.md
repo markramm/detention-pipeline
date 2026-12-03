@@ -1,6 +1,6 @@
 ---
 id: fairbanks-corr-ctr-fairbanks-north-star-ak
-title: "Fairbanks Corr Ctr — Fairbanks North Star, AK"
+title: "Fairbanks Corr Ctr — Fairbanks, AK"
 type: igsa
 county: "Fairbanks North Star"
 state: "AK"

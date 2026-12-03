@@ -1,6 +1,6 @@
 ---
 id: dawson-county-jail-dawson-mt
-title: "Dawson County Jail — Dawson, MT"
+title: "Dawson County Jail — Glendive, MT"
 type: igsa
 county: "Dawson"
 state: "MT"

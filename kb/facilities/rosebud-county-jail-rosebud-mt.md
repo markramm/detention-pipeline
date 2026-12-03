@@ -1,6 +1,6 @@
 ---
 id: rosebud-county-jail-rosebud-mt
-title: "Rosebud County Jail — Rosebud, MT"
+title: "Rosebud County Jail — Forsyth, MT"
 type: igsa
 county: "Rosebud"
 state: "MT"

@@ -1,6 +1,6 @@
 ---
 id: alexandria-city-jail-alexandria-city-va
-title: "Alexandria City Jail — Alexandria City, VA"
+title: "Alexandria City Jail — Alexandria, VA"
 type: igsa
 county: "Alexandria City"
 state: "VA"

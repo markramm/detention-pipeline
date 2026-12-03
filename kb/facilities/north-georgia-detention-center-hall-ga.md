@@ -1,6 +1,6 @@
 ---
 id: north-georgia-detention-center-hall-ga
-title: "North Georgia Detention Center — Hall, GA"
+title: "North Georgia Detention Center — Gainesville, GA"
 type: igsa
 county: "Hall"
 state: "GA"

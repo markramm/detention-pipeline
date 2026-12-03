@@ -1,6 +1,6 @@
 ---
 id: oklahoma-city-hold-room-oklahoma-ok
-title: "Oklahoma City Hold Room. — Oklahoma, OK"
+title: "Oklahoma City Hold Room. — Oklahoma City, OK"
 type: igsa
 county: "Oklahoma"
 state: "OK"

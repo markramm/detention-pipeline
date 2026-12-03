@@ -1,6 +1,6 @@
 ---
 id: reeves-county-det-center-reeves-tx
-title: "Reeves County Det. Center — Reeves, TX"
+title: "Reeves County Det. Center — Pecos, TX"
 type: igsa
 county: "Reeves"
 state: "TX"

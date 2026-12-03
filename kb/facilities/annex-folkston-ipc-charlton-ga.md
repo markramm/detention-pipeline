@@ -1,6 +1,6 @@
 ---
 id: annex-folkston-ipc-charlton-ga
-title: "Annex Folkston IPC — Charlton, GA"
+title: "Annex Folkston IPC — Folkston, GA"
 type: igsa
 county: "Charlton"
 state: "GA"

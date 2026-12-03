@@ -1,6 +1,6 @@
 ---
 id: frio-county-jail-frio-tx
-title: "Frio County Jail — Frio, TX"
+title: "Frio County Jail — Pearsall, TX"
 type: igsa
 county: "Frio"
 state: "TX"

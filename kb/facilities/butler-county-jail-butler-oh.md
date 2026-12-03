@@ -1,6 +1,6 @@
 ---
 id: butler-county-jail-butler-oh
-title: "Butler County Jail — Butler, OH"
+title: "Butler County Jail — Hamilton, OH"
 type: igsa
 county: "Butler"
 state: "OH"

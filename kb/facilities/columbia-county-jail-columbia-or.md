@@ -1,6 +1,6 @@
 ---
 id: columbia-county-jail-columbia-or
-title: "Columbia County Jail — Columbia, OR"
+title: "Columbia County Jail — Saint Helens, OR"
 type: igsa
 county: "Columbia"
 state: "OR"

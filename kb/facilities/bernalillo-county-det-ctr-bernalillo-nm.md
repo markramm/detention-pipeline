@@ -1,6 +1,6 @@
 ---
 id: bernalillo-county-det-ctr-bernalillo-nm
-title: "Bernalillo County Det Ctr — Bernalillo, NM"
+title: "Bernalillo County Det Ctr — Albuquerque, NM"
 type: igsa
 county: "Bernalillo"
 state: "NM"

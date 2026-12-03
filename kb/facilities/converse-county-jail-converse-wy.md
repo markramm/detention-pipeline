@@ -1,6 +1,6 @@
 ---
 id: converse-county-jail-converse-wy
-title: "Converse County Jail — Converse, WY"
+title: "Converse County Jail — Douglas, WY"
 type: igsa
 county: "Converse"
 state: "WY"

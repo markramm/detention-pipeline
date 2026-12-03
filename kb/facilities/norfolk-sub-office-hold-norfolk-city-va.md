@@ -1,6 +1,6 @@
 ---
 id: norfolk-sub-office-hold-norfolk-city-va
-title: "Norfolk Sub-Office Hold — Norfolk City, VA"
+title: "Norfolk Sub-Office Hold — Norfolk, VA"
 type: igsa
 county: "Norfolk City"
 state: "VA"

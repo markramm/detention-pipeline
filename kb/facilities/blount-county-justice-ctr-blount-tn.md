@@ -1,6 +1,6 @@
 ---
 id: blount-county-justice-ctr-blount-tn
-title: "Blount County Justice Ctr — Blount, TN"
+title: "Blount County Justice Ctr — Maryville, TN"
 type: igsa
 county: "Blount"
 state: "TN"

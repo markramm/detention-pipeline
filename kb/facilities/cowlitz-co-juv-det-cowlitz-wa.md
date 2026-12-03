@@ -1,6 +1,6 @@
 ---
 id: cowlitz-co-juv-det-cowlitz-wa
-title: "Cowlitz Co. Juv. Det. — Cowlitz, WA"
+title: "Cowlitz Co. Juv. Det. — Longview, WA"
 type: igsa
 county: "Cowlitz"
 state: "WA"

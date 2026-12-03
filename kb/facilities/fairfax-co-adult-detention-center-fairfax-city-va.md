@@ -1,6 +1,6 @@
 ---
 id: fairfax-co-adult-detention-center-fairfax-city-va
-title: "Fairfax Co. Adult Detention Center — Fairfax City, VA"
+title: "Fairfax Co. Adult Detention Center — Fairfax, VA"
 type: igsa
 county: "Fairfax City"
 state: "VA"

@@ -1,6 +1,6 @@
 ---
 id: atlanta-dist-hold-rm-fulton-ga
-title: "Atlanta Dist. Hold Rm — Fulton, GA"
+title: "Atlanta Dist. Hold Rm — Atlanta, GA"
 type: igsa
 county: "Fulton"
 state: "GA"

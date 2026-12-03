@@ -1,6 +1,6 @@
 ---
 id: denver-contract-det-fac-adams-co
-title: "Denver Contract Det. Fac. — Adams, CO"
+title: "Denver Contract Det. Fac. — Aurora, CO"
 type: igsa
 county: "Adams"
 state: "CO"

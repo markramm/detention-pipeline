@@ -1,6 +1,6 @@
 ---
 id: morgan-county-sheriffs-dept-morgan-mo
-title: "Morgan County Sheriff's Dept — Morgan, MO"
+title: "Morgan County Sheriff's Dept — Versailles, MO"
 type: igsa
 county: "Morgan"
 state: "MO"

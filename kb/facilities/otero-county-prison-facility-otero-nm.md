@@ -1,6 +1,6 @@
 ---
 id: otero-county-prison-facility-otero-nm
-title: "Otero County Prison Facility — Otero, NM"
+title: "Otero County Prison Facility — Chaparral, NM"
 type: igsa
 county: "Otero"
 state: "NM"

@@ -1,6 +1,6 @@
 ---
 id: minncf-oak-park-hgts-washington-mn
-title: "Minn.C.F, Oak Park Hgts — Washington, MN"
+title: "Minn.C.F, Oak Park Hgts — Oak Park Heights, MN"
 type: igsa
 county: "Washington"
 state: "MN"

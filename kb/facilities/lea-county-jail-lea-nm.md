@@ -1,6 +1,6 @@
 ---
 id: lea-county-jail-lea-nm
-title: "Lea County Jail — Lea, NM"
+title: "Lea County Jail — Lovington, NM"
 type: igsa
 county: "Lea"
 state: "NM"

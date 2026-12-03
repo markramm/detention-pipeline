@@ -1,6 +1,6 @@
 ---
 id: tensas-parish-det-cntr-tensas-la
-title: "Tensas Parish Det. Cntr. — Tensas, LA"
+title: "Tensas Parish Det. Cntr. — Waterproof, LA"
 type: igsa
 county: "Tensas"
 state: "LA"

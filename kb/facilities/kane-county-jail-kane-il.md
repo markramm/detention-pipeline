@@ -1,6 +1,6 @@
 ---
 id: kane-county-jail-kane-il
-title: "Kane County Jail — Kane, IL"
+title: "Kane County Jail — St Charles, IL"
 type: igsa
 county: "Kane"
 state: "IL"

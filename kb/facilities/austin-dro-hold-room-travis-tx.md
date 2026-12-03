@@ -1,6 +1,6 @@
 ---
 id: austin-dro-hold-room-travis-tx
-title: "Austin DRO Hold Room — Travis, TX"
+title: "Austin DRO Hold Room — Austin, TX"
 type: igsa
 county: "Travis"
 state: "TX"

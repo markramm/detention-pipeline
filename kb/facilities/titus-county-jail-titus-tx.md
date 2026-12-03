@@ -1,6 +1,6 @@
 ---
 id: titus-county-jail-titus-tx
-title: "Titus County Jail — Titus, TX"
+title: "Titus County Jail — Mt. Pleasant, TX"
 type: igsa
 county: "Titus"
 state: "TX"

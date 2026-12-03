@@ -1,6 +1,6 @@
 ---
 id: fort-myers-ero-holdroom-lee-fl
-title: "Fort Myers ERO Holdroom — Lee, FL"
+title: "Fort Myers ERO Holdroom — Fort Myers, FL"
 type: igsa
 county: "Lee"
 state: "FL"

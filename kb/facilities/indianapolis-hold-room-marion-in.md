@@ -1,6 +1,6 @@
 ---
 id: indianapolis-hold-room-marion-in
-title: "Indianapolis Hold Room — Marion, IN"
+title: "Indianapolis Hold Room — Indianapolis, IN"
 type: igsa
 county: "Marion"
 state: "IN"

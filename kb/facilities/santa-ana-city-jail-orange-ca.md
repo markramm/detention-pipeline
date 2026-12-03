@@ -1,6 +1,6 @@
 ---
 id: santa-ana-city-jail-orange-ca
-title: "Santa Ana City Jail — Orange, CA"
+title: "Santa Ana City Jail — Santa Ana, CA"
 type: igsa
 county: "Orange"
 state: "CA"

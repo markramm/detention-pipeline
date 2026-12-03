@@ -1,6 +1,6 @@
 ---
 id: franklin-county-detention-center-franklin-nc
-title: "Franklin County Detention Center — Franklin, NC"
+title: "Franklin County Detention Center — Louisburg, NC"
 type: igsa
 county: "Franklin"
 state: "NC"

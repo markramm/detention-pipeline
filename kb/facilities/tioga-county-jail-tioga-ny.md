@@ -1,6 +1,6 @@
 ---
 id: tioga-county-jail-tioga-ny
-title: "Tioga County Jail — Tioga, NY"
+title: "Tioga County Jail — Owego, NY"
 type: igsa
 county: "Tioga"
 state: "NY"

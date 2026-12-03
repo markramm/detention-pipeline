@@ -1,6 +1,6 @@
 ---
 id: routt-county-jail-routt-co
-title: "Routt County Jail — Routt, CO"
+title: "Routt County Jail — Steamboat Springs, CO"
 type: igsa
 county: "Routt"
 state: "CO"

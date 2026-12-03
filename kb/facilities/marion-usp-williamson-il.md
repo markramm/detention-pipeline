@@ -1,6 +1,6 @@
 ---
 id: marion-usp-williamson-il
-title: "Marion USP — Williamson, IL"
+title: "Marion USP — Marion, IL"
 type: igsa
 county: "Williamson"
 state: "IL"

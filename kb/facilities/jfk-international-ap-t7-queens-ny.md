@@ -1,6 +1,6 @@
 ---
 id: jfk-international-ap-t7-queens-ny
-title: "JFK International Ap - T7 — Queens, NY"
+title: "JFK International Ap - T7 — Jamaica, NY"
 type: igsa
 county: "Queens"
 state: "NY"

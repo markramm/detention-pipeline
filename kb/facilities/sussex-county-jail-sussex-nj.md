@@ -1,6 +1,6 @@
 ---
 id: sussex-county-jail-sussex-nj
-title: "Sussex County Jail — Sussex, NJ"
+title: "Sussex County Jail — Newton, NJ"
 type: igsa
 county: "Sussex"
 state: "NJ"

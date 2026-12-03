@@ -1,6 +1,6 @@
 ---
 id: courthouse-usm-cntl-islip-suffolk-ny
-title: "Courthouse USM Cntl Islip — Suffolk, NY"
+title: "Courthouse USM Cntl Islip — Central Islip, NY"
 type: igsa
 county: "Suffolk"
 state: "NY"

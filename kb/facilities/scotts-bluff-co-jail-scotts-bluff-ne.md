@@ -1,6 +1,6 @@
 ---
 id: scotts-bluff-co-jail-scotts-bluff-ne
-title: "Scotts Bluff Co Jail — Scotts Bluff, NE"
+title: "Scotts Bluff Co Jail — Gering, NE"
 type: igsa
 county: "Scotts Bluff"
 state: "NE"

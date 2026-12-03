@@ -1,6 +1,6 @@
 ---
 id: pecos-hold-room-reeves-tx
-title: "Pecos Hold Room — Reeves, TX"
+title: "Pecos Hold Room — Pecos, TX"
 type: igsa
 county: "Reeves"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: st-lucie-county-jail-st-lucie-fl
-title: "St. Lucie County Jail — St. Lucie, FL"
+title: "St. Lucie County Jail — Fort Pierce, FL"
 type: igsa
 county: "St. Lucie"
 state: "FL"

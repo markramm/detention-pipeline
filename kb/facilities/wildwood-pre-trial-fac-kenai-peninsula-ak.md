@@ -1,6 +1,6 @@
 ---
 id: wildwood-pre-trial-fac-kenai-peninsula-ak
-title: "Wildwood Pre-Trial Fac. — Kenai Peninsula, AK"
+title: "Wildwood Pre-Trial Fac. — Kenai, AK"
 type: igsa
 county: "Kenai Peninsula"
 state: "AK"

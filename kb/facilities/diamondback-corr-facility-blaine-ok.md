@@ -1,6 +1,6 @@
 ---
 id: diamondback-corr-facility-blaine-ok
-title: "Diamondback Corr Facility — Blaine, OK"
+title: "Diamondback Corr Facility — Watonga, OK"
 type: igsa
 county: "Blaine"
 state: "OK"

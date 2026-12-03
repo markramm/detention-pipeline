@@ -1,6 +1,6 @@
 ---
 id: baker-county-sheriff-dept-baker-fl
-title: "Baker County Sheriff Dept. — Baker, FL"
+title: "Baker County Sheriff Dept. — Macclenny, FL"
 type: igsa
 county: "Baker"
 state: "FL"

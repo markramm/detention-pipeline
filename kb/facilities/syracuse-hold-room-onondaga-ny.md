@@ -1,6 +1,6 @@
 ---
 id: syracuse-hold-room-onondaga-ny
-title: "Syracuse Hold Room — Onondaga, NY"
+title: "Syracuse Hold Room — N Syracuse, NY"
 type: igsa
 county: "Onondaga"
 state: "NY"

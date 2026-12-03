@@ -1,6 +1,6 @@
 ---
 id: st-clair-county-jail-st-clair-mi
-title: "St. Clair County Jail — St. Clair, MI"
+title: "St. Clair County Jail — Port Huron, MI"
 type: igsa
 county: "St. Clair"
 state: "MI"

@@ -1,6 +1,6 @@
 ---
 id: tallahassee-hold-room-leon-fl
-title: "Tallahassee Hold Room — Leon, FL"
+title: "Tallahassee Hold Room — Tallahassee, FL"
 type: igsa
 county: "Leon"
 state: "FL"

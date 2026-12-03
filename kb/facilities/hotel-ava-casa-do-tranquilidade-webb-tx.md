@@ -1,6 +1,6 @@
 ---
 id: hotel-ava-casa-do-tranquilidade-webb-tx
-title: "Hotel Ava Casa Do Tranquilidade — Webb, TX"
+title: "Hotel Ava Casa Do Tranquilidade — Laredo, TX"
 type: igsa
 county: "Webb"
 state: "TX"

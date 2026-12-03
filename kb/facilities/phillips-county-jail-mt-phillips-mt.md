@@ -1,6 +1,6 @@
 ---
 id: phillips-county-jail-mt-phillips-mt
-title: "Phillips County Jail, MT — Phillips, MT"
+title: "Phillips County Jail, MT — Malta, MT"
 type: igsa
 county: "Phillips"
 state: "MT"

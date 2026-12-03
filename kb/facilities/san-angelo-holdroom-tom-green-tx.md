@@ -1,6 +1,6 @@
 ---
 id: san-angelo-holdroom-tom-green-tx
-title: "San Angelo Holdroom — Tom Green, TX"
+title: "San Angelo Holdroom — San Angelo, TX"
 type: igsa
 county: "Tom Green"
 state: "TX"

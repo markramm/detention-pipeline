@@ -1,6 +1,6 @@
 ---
 id: mercer-county-corrections-mercer-il
-title: "Mercer County Corrections — Mercer, IL"
+title: "Mercer County Corrections — Aledo, IL"
 type: igsa
 county: "Mercer"
 state: "IL"

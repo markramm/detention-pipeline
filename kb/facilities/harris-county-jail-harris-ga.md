@@ -1,6 +1,6 @@
 ---
 id: harris-county-jail-harris-ga
-title: "Harris County Jail — Harris, GA"
+title: "Harris County Jail — Hamilton, GA"
 type: igsa
 county: "Harris"
 state: "GA"

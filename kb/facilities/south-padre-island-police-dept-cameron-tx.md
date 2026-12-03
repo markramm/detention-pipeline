@@ -1,6 +1,6 @@
 ---
 id: south-padre-island-police-dept-cameron-tx
-title: "South Padre Island Police Dept. — Cameron, TX"
+title: "South Padre Island Police Dept. — South Padre Island, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

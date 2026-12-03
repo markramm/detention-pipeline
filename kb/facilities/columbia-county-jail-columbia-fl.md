@@ -1,6 +1,6 @@
 ---
 id: columbia-county-jail-columbia-fl
-title: "Columbia County Jail — Columbia, FL"
+title: "Columbia County Jail — Lake City, FL"
 type: igsa
 county: "Columbia"
 state: "FL"

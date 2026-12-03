@@ -1,6 +1,6 @@
 ---
 id: colombia-county-jail-columbia-ny
-title: "Colombia County Jail — Columbia, NY"
+title: "Colombia County Jail — Hudson, NY"
 type: igsa
 county: "Columbia"
 state: "NY"

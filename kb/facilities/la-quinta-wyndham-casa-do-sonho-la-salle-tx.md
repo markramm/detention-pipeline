@@ -1,6 +1,6 @@
 ---
 id: la-quinta-wyndham-casa-do-sonho-la-salle-tx
-title: "La Quinta Wyndham Casa Do Sonho — La Salle, TX"
+title: "La Quinta Wyndham Casa Do Sonho — Cotulla, TX"
 type: igsa
 county: "La Salle"
 state: "TX"

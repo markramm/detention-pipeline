@@ -1,6 +1,6 @@
 ---
 id: dept-of-corrections-hagatna-guam-gu
-title: "Dept Of Corrections-Hagatna — Guam, GU"
+title: "Dept Of Corrections-Hagatna — Hagatna, GU"
 type: igsa
 county: "Guam"
 state: "GU"

@@ -1,6 +1,6 @@
 ---
 id: williamson-county-jail-williamson-tx
-title: "Williamson County Jail — Williamson, TX"
+title: "Williamson County Jail — Georgetown, TX"
 type: igsa
 county: "Williamson"
 state: "TX"

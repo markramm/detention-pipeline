@@ -1,6 +1,6 @@
 ---
 id: bluebonnet-det-fclty-jones-tx
-title: "Bluebonnet Det Fclty — Jones, TX"
+title: "Bluebonnet Det Fclty — Anson, TX"
 type: igsa
 county: "Jones"
 state: "TX"

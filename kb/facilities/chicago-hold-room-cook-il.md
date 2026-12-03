@@ -1,6 +1,6 @@
 ---
 id: chicago-hold-room-cook-il
-title: "Chicago Hold Room — Cook, IL"
+title: "Chicago Hold Room — Chicago, IL"
 type: igsa
 county: "Cook"
 state: "IL"

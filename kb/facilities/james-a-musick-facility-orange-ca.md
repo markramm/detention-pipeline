@@ -1,6 +1,6 @@
 ---
 id: james-a-musick-facility-orange-ca
-title: "James A Musick Facility — Orange, CA"
+title: "James A Musick Facility — Irvine, CA"
 type: igsa
 county: "Orange"
 state: "CA"

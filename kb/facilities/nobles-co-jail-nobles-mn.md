@@ -1,6 +1,6 @@
 ---
 id: nobles-co-jail-nobles-mn
-title: "Nobles Co. Jail — Nobles, MN"
+title: "Nobles Co. Jail — Worthington, MN"
 type: igsa
 county: "Nobles"
 state: "MN"

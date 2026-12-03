@@ -1,6 +1,6 @@
 ---
 id: brevard-correctional-brevard-fl
-title: "Brevard Correctional — Brevard, FL"
+title: "Brevard Correctional — Cocoa, FL"
 type: igsa
 county: "Brevard"
 state: "FL"

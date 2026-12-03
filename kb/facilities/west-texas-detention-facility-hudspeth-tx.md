@@ -1,6 +1,6 @@
 ---
 id: west-texas-detention-facility-hudspeth-tx
-title: "West Texas Detention Facility — Hudspeth, TX"
+title: "West Texas Detention Facility — Sierra Blanca, TX"
 type: igsa
 county: "Hudspeth"
 state: "TX"

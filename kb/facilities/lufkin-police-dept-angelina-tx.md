@@ -1,6 +1,6 @@
 ---
 id: lufkin-police-dept-angelina-tx
-title: "Lufkin Police Dept. — Angelina, TX"
+title: "Lufkin Police Dept. — Lufkin, TX"
 type: igsa
 county: "Angelina"
 state: "TX"

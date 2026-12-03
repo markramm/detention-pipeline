@@ -1,6 +1,6 @@
 ---
 id: huntsville-state-p-walker-tx
-title: "Huntsville State P. — Walker, TX"
+title: "Huntsville State P. — Huntsville, TX"
 type: igsa
 county: "Walker"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: washington-correctional-washington-ny
-title: "Washington Correctional — Washington, NY"
+title: "Washington Correctional — Comstock, NY"
 type: igsa
 county: "Washington"
 state: "NY"

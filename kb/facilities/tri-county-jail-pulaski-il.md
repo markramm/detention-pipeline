@@ -1,6 +1,6 @@
 ---
 id: tri-county-jail-pulaski-il
-title: "Tri-County Jail — Pulaski, IL"
+title: "Tri-County Jail — Ullin, IL"
 type: igsa
 county: "Pulaski"
 state: "IL"

@@ -1,6 +1,6 @@
 ---
 id: union-county-jail-union-sd
-title: "Union County Jail — Union, SD"
+title: "Union County Jail — Elk Point, SD"
 type: igsa
 county: "Union"
 state: "SD"

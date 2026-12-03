@@ -1,6 +1,6 @@
 ---
 id: la-plata-county-jail-la-plata-co
-title: "La Plata County Jail — La Plata, CO"
+title: "La Plata County Jail — Durango, CO"
 type: igsa
 county: "La Plata"
 state: "CO"

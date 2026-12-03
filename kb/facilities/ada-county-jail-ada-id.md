@@ -1,6 +1,6 @@
 ---
 id: ada-county-jail-ada-id
-title: "Ada County Jail — Ada, ID"
+title: "Ada County Jail — Boise, ID"
 type: igsa
 county: "Ada"
 state: "ID"

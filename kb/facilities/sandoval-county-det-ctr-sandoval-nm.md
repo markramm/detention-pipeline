@@ -1,6 +1,6 @@
 ---
 id: sandoval-county-det-ctr-sandoval-nm
-title: "Sandoval County Det Ctr — Sandoval, NM"
+title: "Sandoval County Det Ctr — Bernalillo, NM"
 type: igsa
 county: "Sandoval"
 state: "NM"

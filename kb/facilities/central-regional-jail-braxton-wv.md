@@ -1,6 +1,6 @@
 ---
 id: central-regional-jail-braxton-wv
-title: "Central Regional Jail — Braxton, WV"
+title: "Central Regional Jail — Sutton, WV"
 type: igsa
 county: "Braxton"
 state: "WV"

@@ -1,6 +1,6 @@
 ---
 id: oldham-county-jail-oldham-ky
-title: "Oldham County Jail — Oldham, KY"
+title: "Oldham County Jail — La Grange, KY"
 type: igsa
 county: "Oldham"
 state: "KY"

@@ -1,6 +1,6 @@
 ---
 id: ogle-county-jail-ogle-il
-title: "Ogle County Jail — Ogle, IL"
+title: "Ogle County Jail — Oregon, IL"
 type: igsa
 county: "Ogle"
 state: "IL"

@@ -1,6 +1,6 @@
 ---
 id: atlanta-pretrial-detn-ctr-fulton-ga
-title: "Atlanta Pretrial Detn Ctr — Fulton, GA"
+title: "Atlanta Pretrial Detn Ctr — Atlanta, GA"
 type: igsa
 county: "Fulton"
 state: "GA"

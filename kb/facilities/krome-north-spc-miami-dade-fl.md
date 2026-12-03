@@ -1,6 +1,6 @@
 ---
 id: krome-north-spc-miami-dade-fl
-title: "Krome North SPC — Miami-Dade, FL"
+title: "Krome North SPC — Miami, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

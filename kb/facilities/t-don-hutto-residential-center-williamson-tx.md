@@ -1,6 +1,6 @@
 ---
 id: t-don-hutto-residential-center-williamson-tx
-title: "T Don Hutto Residential Center — Williamson, TX"
+title: "T Don Hutto Residential Center — Taylor, TX"
 type: igsa
 county: "Williamson"
 state: "TX"

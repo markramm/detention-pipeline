@@ -1,6 +1,6 @@
 ---
 id: ica-farmville-prince-edward-va
-title: "ICA - Farmville — Prince Edward, VA"
+title: "ICA - Farmville — Farmville, VA"
 type: igsa
 county: "Prince Edward"
 state: "VA"

@@ -1,6 +1,6 @@
 ---
 id: jacksonville-sub-office-duval-fl
-title: "Jacksonville Sub-Office — Duval, FL"
+title: "Jacksonville Sub-Office — Jacksonville, FL"
 type: igsa
 county: "Duval"
 state: "FL"

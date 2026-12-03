@@ -1,6 +1,6 @@
 ---
 id: sumter-county-jail-sumter-fl
-title: "Sumter County Jail — Sumter, FL"
+title: "Sumter County Jail — Bushnell, FL"
 type: igsa
 county: "Sumter"
 state: "FL"

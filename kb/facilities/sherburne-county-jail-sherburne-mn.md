@@ -1,6 +1,6 @@
 ---
 id: sherburne-county-jail-sherburne-mn
-title: "Sherburne County Jail — Sherburne, MN"
+title: "Sherburne County Jail — Elk River, MN"
 type: igsa
 county: "Sherburne"
 state: "MN"

@@ -1,6 +1,6 @@
 ---
 id: houston-fo-holdroom-harris-tx
-title: "Houston FO Holdroom — Harris, TX"
+title: "Houston FO Holdroom — Houston, TX"
 type: igsa
 county: "Harris"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: west-valley-san-bernardino-ca
-title: "West Valley — San Bernardino, CA"
+title: "West Valley — Rancho Cucamonga, CA"
 type: igsa
 county: "San Bernardino"
 state: "CA"

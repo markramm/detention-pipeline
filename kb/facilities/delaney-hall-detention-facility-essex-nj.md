@@ -1,6 +1,6 @@
 ---
 id: delaney-hall-detention-facility-essex-nj
-title: "Delaney Hall Detention Facility — Essex, NJ"
+title: "Delaney Hall Detention Facility — Newark, NJ"
 type: igsa
 county: "Essex"
 state: "NJ"

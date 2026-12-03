@@ -1,6 +1,6 @@
 ---
 id: sarpy-county-jail-sarpy-ne
-title: "Sarpy County Jail — Sarpy, NE"
+title: "Sarpy County Jail — Papillion, NE"
 type: igsa
 county: "Sarpy"
 state: "NE"

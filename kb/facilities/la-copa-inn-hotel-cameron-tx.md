@@ -1,6 +1,6 @@
 ---
 id: la-copa-inn-hotel-cameron-tx
-title: "La Copa Inn Hotel — Cameron, TX"
+title: "La Copa Inn Hotel — South Padre Island, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

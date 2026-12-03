@@ -1,6 +1,6 @@
 ---
 id: fort-smith-holdroom-sebastian-ar
-title: "Fort Smith Holdroom — Sebastian, AR"
+title: "Fort Smith Holdroom — Fort Smith, AR"
 type: igsa
 county: "Sebastian"
 state: "AR"

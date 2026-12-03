@@ -1,6 +1,6 @@
 ---
 id: charlotte-ci-punta-gorda-charlotte-fl
-title: "Charlotte CI, Punta Gorda — Charlotte, FL"
+title: "Charlotte CI, Punta Gorda — Punta Gorda, FL"
 type: igsa
 county: "Charlotte"
 state: "FL"

@@ -1,6 +1,6 @@
 ---
 id: la-paz-county-adult-det-fac-la-paz-az
-title: "La Paz County Adult Det. Fac. — La Paz, AZ"
+title: "La Paz County Adult Det. Fac. — Parker, AZ"
 type: igsa
 county: "La Paz"
 state: "AZ"

@@ -1,6 +1,6 @@
 ---
 id: cedar-rapids-hold-room-linn-ia
-title: "Cedar Rapids Hold Room — Linn, IA"
+title: "Cedar Rapids Hold Room — Cedar Rapids, IA"
 type: igsa
 county: "Linn"
 state: "IA"

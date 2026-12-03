@@ -1,6 +1,6 @@
 ---
 id: marion-county-jail-marion-in
-title: "Marion County Jail — Marion, IN"
+title: "Marion County Jail — Indianapolis, IN"
 type: igsa
 county: "Marion"
 state: "IN"

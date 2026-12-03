@@ -1,6 +1,6 @@
 ---
 id: south-texas-ice-processing-center-frio-tx
-title: "South Texas ICE Processing Center — Frio, TX"
+title: "South Texas ICE Processing Center — Pearsall, TX"
 type: igsa
 county: "Frio"
 state: "TX"

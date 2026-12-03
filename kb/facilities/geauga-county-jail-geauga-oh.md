@@ -1,6 +1,6 @@
 ---
 id: geauga-county-jail-geauga-oh
-title: "Geauga County Jail — Geauga, OH"
+title: "Geauga County Jail — Chardon, OH"
 type: igsa
 county: "Geauga"
 state: "OH"

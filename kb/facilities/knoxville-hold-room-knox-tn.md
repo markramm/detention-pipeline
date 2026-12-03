@@ -1,6 +1,6 @@
 ---
 id: knoxville-hold-room-knox-tn
-title: "Knoxville Hold Room — Knox, TN"
+title: "Knoxville Hold Room — Knoxville, TN"
 type: igsa
 county: "Knox"
 state: "TN"

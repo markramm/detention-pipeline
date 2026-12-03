@@ -1,6 +1,6 @@
 ---
 id: pueblo-holdroom-fremont-co
-title: "Pueblo Holdroom — Fremont, CO"
+title: "Pueblo Holdroom — Florence, CO"
 type: igsa
 county: "Fremont"
 state: "CO"

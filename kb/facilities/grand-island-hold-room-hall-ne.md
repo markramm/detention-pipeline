@@ -1,6 +1,6 @@
 ---
 id: grand-island-hold-room-hall-ne
-title: "Grand Island Hold Room — Hall, NE"
+title: "Grand Island Hold Room — Grand Island, NE"
 type: igsa
 county: "Hall"
 state: "NE"

@@ -1,6 +1,6 @@
 ---
 id: story-county-jail-story-ia
-title: "Story County Jail — Story, IA"
+title: "Story County Jail — Nevada, IA"
 type: igsa
 county: "Story"
 state: "IA"

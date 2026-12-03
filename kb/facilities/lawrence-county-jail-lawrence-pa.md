@@ -1,6 +1,6 @@
 ---
 id: lawrence-county-jail-lawrence-pa
-title: "Lawrence County Jail — Lawrence, PA"
+title: "Lawrence County Jail — New Castle, PA"
 type: igsa
 county: "Lawrence"
 state: "PA"

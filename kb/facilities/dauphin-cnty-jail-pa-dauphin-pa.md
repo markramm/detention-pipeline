@@ -1,6 +1,6 @@
 ---
 id: dauphin-cnty-jail-pa-dauphin-pa
-title: "Dauphin Cnty Jail, PA — Dauphin, PA"
+title: "Dauphin Cnty Jail, PA — Harrisburg, PA"
 type: igsa
 county: "Dauphin"
 state: "PA"

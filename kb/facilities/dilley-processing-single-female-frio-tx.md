@@ -1,6 +1,6 @@
 ---
 id: dilley-processing-single-female-frio-tx
-title: "Dilley Processing Single Female — Frio, TX"
+title: "Dilley Processing Single Female — Dilley, TX"
 type: igsa
 county: "Frio"
 state: "TX"

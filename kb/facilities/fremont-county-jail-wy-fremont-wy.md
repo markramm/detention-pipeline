@@ -1,6 +1,6 @@
 ---
 id: fremont-county-jail-wy-fremont-wy
-title: "Fremont County Jail, WY — Fremont, WY"
+title: "Fremont County Jail, WY — Lander, WY"
 type: igsa
 county: "Fremont"
 state: "WY"

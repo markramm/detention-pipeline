@@ -1,6 +1,6 @@
 ---
 id: phoenix-fedcorrinst-maricopa-az
-title: "Phoenix Fed.Corr.Inst. — Maricopa, AZ"
+title: "Phoenix Fed.Corr.Inst. — Phoenix, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

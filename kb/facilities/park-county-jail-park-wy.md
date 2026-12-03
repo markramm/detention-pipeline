@@ -1,6 +1,6 @@
 ---
 id: park-county-jail-park-wy
-title: "Park County Jail — Park, WY"
+title: "Park County Jail — Cody, WY"
 type: igsa
 county: "Park"
 state: "WY"

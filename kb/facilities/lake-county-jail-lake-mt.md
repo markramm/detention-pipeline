@@ -1,6 +1,6 @@
 ---
 id: lake-county-jail-lake-mt
-title: "Lake County Jail — Lake, MT"
+title: "Lake County Jail — Polson, MT"
 type: igsa
 county: "Lake"
 state: "MT"

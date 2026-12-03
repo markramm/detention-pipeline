@@ -1,6 +1,6 @@
 ---
 id: allegheny-co-jail-allegheny-pa
-title: "Allegheny Co. Jail — Allegheny, PA"
+title: "Allegheny Co. Jail — Pittsburgh, PA"
 type: igsa
 county: "Allegheny"
 state: "PA"

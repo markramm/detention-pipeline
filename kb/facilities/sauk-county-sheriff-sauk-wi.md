@@ -1,6 +1,6 @@
 ---
 id: sauk-county-sheriff-sauk-wi
-title: "Sauk County Sheriff — Sauk, WI"
+title: "Sauk County Sheriff — Baraboo, WI"
 type: igsa
 county: "Sauk"
 state: "WI"

@@ -1,6 +1,6 @@
 ---
 id: stuart-hold-room-martin-fl
-title: "Stuart Hold Room — Martin, FL"
+title: "Stuart Hold Room — Stuart, FL"
 type: igsa
 county: "Martin"
 state: "FL"

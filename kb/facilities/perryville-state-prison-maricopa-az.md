@@ -1,6 +1,6 @@
 ---
 id: perryville-state-prison-maricopa-az
-title: "Perryville State Prison — Maricopa, AZ"
+title: "Perryville State Prison — Goodyear, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

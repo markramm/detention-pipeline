@@ -1,6 +1,6 @@
 ---
 id: pinckneyville-correctional-center-perry-il
-title: "Pinckneyville Correctional Center — Perry, IL"
+title: "Pinckneyville Correctional Center — Pinckneyville, IL"
 type: igsa
 county: "Perry"
 state: "IL"

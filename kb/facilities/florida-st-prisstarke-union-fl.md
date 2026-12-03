@@ -1,6 +1,6 @@
 ---
 id: florida-st-prisstarke-union-fl
-title: "Florida St. Pris.,Starke — Union, FL"
+title: "Florida St. Pris.,Starke — Raiford, FL"
 type: igsa
 county: "Union"
 state: "FL"

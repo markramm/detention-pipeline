@@ -1,6 +1,6 @@
 ---
 id: indianapolis-metropolitan-pd-marion-in
-title: "Indianapolis Metropolitan PD — Marion, IN"
+title: "Indianapolis Metropolitan PD — Indianapolis, IN"
 type: igsa
 county: "Marion"
 state: "IN"

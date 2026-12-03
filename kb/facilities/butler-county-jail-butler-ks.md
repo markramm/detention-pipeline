@@ -1,6 +1,6 @@
 ---
 id: butler-county-jail-butler-ks
-title: "Butler County Jail — Butler, KS"
+title: "Butler County Jail — El Dorado, KS"
 type: igsa
 county: "Butler"
 state: "KS"

@@ -1,6 +1,6 @@
 ---
 id: park-county-det-center-park-mt
-title: "Park County Det Center — Park, MT"
+title: "Park County Det Center — Livingston, MT"
 type: igsa
 county: "Park"
 state: "MT"

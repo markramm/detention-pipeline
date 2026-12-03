@@ -1,6 +1,6 @@
 ---
 id: charleston-county-correct-charleston-sc
-title: "Charleston County Correct — Charleston, SC"
+title: "Charleston County Correct — North Charleston, SC"
 type: igsa
 county: "Charleston"
 state: "SC"

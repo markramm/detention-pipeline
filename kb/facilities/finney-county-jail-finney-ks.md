@@ -1,6 +1,6 @@
 ---
 id: finney-county-jail-finney-ks
-title: "Finney County Jail — Finney, KS"
+title: "Finney County Jail — Garden City, KS"
 type: igsa
 county: "Finney"
 state: "KS"

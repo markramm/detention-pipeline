@@ -1,6 +1,6 @@
 ---
 id: usp-canaan-wayne-pa
-title: "USP Canaan — Wayne, PA"
+title: "USP Canaan — Waymart, PA"
 type: igsa
 county: "Wayne"
 state: "PA"

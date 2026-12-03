@@ -1,6 +1,6 @@
 ---
 id: joe-corley-processing-ctr-montgomery-tx
-title: "Joe Corley Processing Ctr — Montgomery, TX"
+title: "Joe Corley Processing Ctr — Conroe, TX"
 type: igsa
 county: "Montgomery"
 state: "TX"

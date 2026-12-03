@@ -1,6 +1,6 @@
 ---
 id: d-ray-james-prison-charlton-ga
-title: "D. Ray James Prison — Charlton, GA"
+title: "D. Ray James Prison — Folkston, GA"
 type: igsa
 county: "Charlton"
 state: "GA"

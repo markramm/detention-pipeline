@@ -1,6 +1,6 @@
 ---
 id: fci-berlin-coos-nh
-title: "FCI Berlin — Coos, NH"
+title: "FCI Berlin — Berlin, NH"
 type: igsa
 county: "Coos"
 state: "NH"

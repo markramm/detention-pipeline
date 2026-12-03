@@ -1,6 +1,6 @@
 ---
 id: teller-county-jail-teller-co
-title: "Teller County Jail — Teller, CO"
+title: "Teller County Jail — Divide, CO"
 type: igsa
 county: "Teller"
 state: "CO"

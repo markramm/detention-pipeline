@@ -1,6 +1,6 @@
 ---
 id: jackson-county-juvenile-jackson-or
-title: "Jackson County Juvenile — Jackson, OR"
+title: "Jackson County Juvenile — Medford, OR"
 type: igsa
 county: "Jackson"
 state: "OR"

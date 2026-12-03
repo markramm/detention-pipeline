@@ -1,6 +1,6 @@
 ---
 id: marion-co-jail-marion-or
-title: "Marion Co Jail — Marion, OR"
+title: "Marion Co Jail — Salem, OR"
 type: igsa
 county: "Marion"
 state: "OR"

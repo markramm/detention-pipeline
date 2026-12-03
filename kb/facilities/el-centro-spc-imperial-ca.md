@@ -1,6 +1,6 @@
 ---
 id: el-centro-spc-imperial-ca
-title: "El Centro SPC — Imperial, CA"
+title: "El Centro SPC — El Centro, CA"
 type: igsa
 county: "Imperial"
 state: "CA"

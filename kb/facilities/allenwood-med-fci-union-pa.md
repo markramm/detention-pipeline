@@ -1,6 +1,6 @@
 ---
 id: allenwood-med-fci-union-pa
-title: "Allenwood (Med) FCI — Union, PA"
+title: "Allenwood (Med) FCI — White Deer, PA"
 type: igsa
 county: "Union"
 state: "PA"

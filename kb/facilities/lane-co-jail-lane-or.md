@@ -1,6 +1,6 @@
 ---
 id: lane-co-jail-lane-or
-title: "Lane Co Jail — Lane, OR"
+title: "Lane Co Jail — Eugene, OR"
 type: igsa
 county: "Lane"
 state: "OR"

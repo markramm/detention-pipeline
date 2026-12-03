@@ -1,6 +1,6 @@
 ---
 id: santa-cruz-co-jail-az-santa-cruz-az
-title: "Santa Cruz Co Jail AZ — Santa Cruz, AZ"
+title: "Santa Cruz Co Jail AZ — Nogales, AZ"
 type: igsa
 county: "Santa Cruz"
 state: "AZ"

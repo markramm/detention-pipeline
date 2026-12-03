@@ -1,6 +1,6 @@
 ---
 id: bedford-city-jail-tarrant-tx
-title: "Bedford City Jail — Tarrant, TX"
+title: "Bedford City Jail — Bedford, TX"
 type: igsa
 county: "Tarrant"
 state: "TX"

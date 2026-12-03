@@ -1,6 +1,6 @@
 ---
 id: cass-county-jail-cass-ne
-title: "Cass County Jail — Cass, NE"
+title: "Cass County Jail — Plattsmouth, NE"
 type: igsa
 county: "Cass"
 state: "NE"

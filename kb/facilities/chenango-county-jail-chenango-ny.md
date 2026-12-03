@@ -1,6 +1,6 @@
 ---
 id: chenango-county-jail-chenango-ny
-title: "Chenango County Jail — Chenango, NY"
+title: "Chenango County Jail — Norwich, NY"
 type: igsa
 county: "Chenango"
 state: "NY"

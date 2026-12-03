@@ -1,6 +1,6 @@
 ---
 id: northeast-ohio-correctional-center-mahoning-oh
-title: "Northeast Ohio Correctional Center — Mahoning, OH"
+title: "Northeast Ohio Correctional Center — Youngstown, OH"
 type: igsa
 county: "Mahoning"
 state: "OH"

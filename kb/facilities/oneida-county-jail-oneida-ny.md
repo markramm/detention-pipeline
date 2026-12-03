@@ -1,6 +1,6 @@
 ---
 id: oneida-county-jail-oneida-ny
-title: "Oneida County Jail — Oneida, NY"
+title: "Oneida County Jail — Oriskany, NY"
 type: igsa
 county: "Oneida"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: northwest-state-correctional-ctr-franklin-vt
-title: "Northwest State Correctional Ctr. — Franklin, VT"
+title: "Northwest State Correctional Ctr. — Swanton, VT"
 type: igsa
 county: "Franklin"
 state: "VT"

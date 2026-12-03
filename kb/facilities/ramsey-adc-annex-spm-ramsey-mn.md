@@ -1,6 +1,6 @@
 ---
 id: ramsey-adc-annex-spm-ramsey-mn
-title: "Ramsey ADC Annex, SPM — Ramsey, MN"
+title: "Ramsey ADC Annex, SPM — St. Paul, MN"
 type: igsa
 county: "Ramsey"
 state: "MN"

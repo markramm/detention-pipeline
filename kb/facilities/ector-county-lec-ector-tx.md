@@ -1,6 +1,6 @@
 ---
 id: ector-county-lec-ector-tx
-title: "Ector County L.E.C. — Ector, TX"
+title: "Ector County L.E.C. — Odessa, TX"
 type: igsa
 county: "Ector"
 state: "TX"

@@ -1,6 +1,6 @@
 ---
 id: grant-county-grant-wa
-title: "Grant County — Grant, WA"
+title: "Grant County — Ephrata, WA"
 type: igsa
 county: "Grant"
 state: "WA"

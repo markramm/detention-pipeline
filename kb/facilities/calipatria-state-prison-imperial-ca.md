@@ -1,6 +1,6 @@
 ---
 id: calipatria-state-prison-imperial-ca
-title: "Calipatria State Prison — Imperial, CA"
+title: "Calipatria State Prison — Calipatria, CA"
 type: igsa
 county: "Imperial"
 state: "CA"

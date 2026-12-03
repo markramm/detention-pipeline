@@ -1,6 +1,6 @@
 ---
 id: compass-house-shelter-erie-ny
-title: "Compass House Shelter — Erie, NY"
+title: "Compass House Shelter — Buffalo, NY"
 type: igsa
 county: "Erie"
 state: "NY"

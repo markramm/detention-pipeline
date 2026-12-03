@@ -1,6 +1,6 @@
 ---
 id: central-texas-detention-facility-bexar-tx
-title: "Central Texas Detention Facility — Bexar, TX"
+title: "Central Texas Detention Facility — San Antonio, TX"
 type: igsa
 county: "Bexar"
 state: "TX"

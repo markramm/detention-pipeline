@@ -1,6 +1,6 @@
 ---
 id: morgan-county-jail-morgan-co
-title: "Morgan County Jail — Morgan, CO"
+title: "Morgan County Jail — Fort Morgan, CO"
 type: igsa
 county: "Morgan"
 state: "CO"

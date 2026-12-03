@@ -1,6 +1,6 @@
 ---
 id: madison-county-jail-madison-id
-title: "Madison County Jail — Madison, ID"
+title: "Madison County Jail — Rexburg, ID"
 type: igsa
 county: "Madison"
 state: "ID"

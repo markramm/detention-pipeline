@@ -1,6 +1,6 @@
 ---
 id: jefferson-county-jail-jefferson-id
-title: "Jefferson County Jail — Jefferson, ID"
+title: "Jefferson County Jail — Rigby, ID"
 type: igsa
 county: "Jefferson"
 state: "ID"

@@ -1,6 +1,6 @@
 ---
 id: iah-secure-adult-det-facility-polk-tx
-title: "IAH Secure Adult Det. Facility — Polk, TX"
+title: "IAH Secure Adult Det. Facility — Livingston, TX"
 type: igsa
 county: "Polk"
 state: "TX"

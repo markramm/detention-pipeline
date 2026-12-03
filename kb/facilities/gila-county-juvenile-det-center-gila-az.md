@@ -1,6 +1,6 @@
 ---
 id: gila-county-juvenile-det-center-gila-az
-title: "Gila County Juvenile Det Center — Gila, AZ"
+title: "Gila County Juvenile Det Center — Globe, AZ"
 type: igsa
 county: "Gila"
 state: "AZ"

@@ -1,6 +1,6 @@
 ---
 id: las-colinas-women-det-fac-san-diego-ca
-title: "Las Colinas Women Det Fac — San Diego, CA"
+title: "Las Colinas Women Det Fac — Santee, CA"
 type: igsa
 county: "San Diego"
 state: "CA"

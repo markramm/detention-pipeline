@@ -1,6 +1,6 @@
 ---
 id: new-river-valley-reg-jail-pulaski-va
-title: "New River Valley Reg. Jail — Pulaski, VA"
+title: "New River Valley Reg. Jail — Dublin, VA"
 type: igsa
 county: "Pulaski"
 state: "VA"

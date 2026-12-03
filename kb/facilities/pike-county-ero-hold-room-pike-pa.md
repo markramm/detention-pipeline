@@ -1,6 +1,6 @@
 ---
 id: pike-county-ero-hold-room-pike-pa
-title: "Pike County ERO Hold Room — Pike, PA"
+title: "Pike County ERO Hold Room — Hawley, PA"
 type: igsa
 county: "Pike"
 state: "PA"

@@ -1,6 +1,6 @@
 ---
 id: cochise-co-jail-bisbee-az-cochise-az
-title: "Cochise Co Jail Bisbee AZ — Cochise, AZ"
+title: "Cochise Co Jail Bisbee AZ — Bisbee, AZ"
 type: igsa
 county: "Cochise"
 state: "AZ"

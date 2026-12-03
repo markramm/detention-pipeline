@@ -1,6 +1,6 @@
 ---
 id: st-tammany-parish-jail-st-tammany-la
-title: "St Tammany Parish Jail — St. Tammany, LA"
+title: "St Tammany Parish Jail — Covington, LA"
 type: igsa
 county: "St. Tammany"
 state: "LA"

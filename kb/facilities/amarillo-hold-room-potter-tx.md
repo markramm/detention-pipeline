@@ -1,6 +1,6 @@
 ---
 id: amarillo-hold-room-potter-tx
-title: "Amarillo Hold Room — Potter, TX"
+title: "Amarillo Hold Room — Amarillo, TX"
 type: igsa
 county: "Potter"
 state: "TX"

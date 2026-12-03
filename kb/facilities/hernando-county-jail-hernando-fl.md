@@ -1,6 +1,6 @@
 ---
 id: hernando-county-jail-hernando-fl
-title: "Hernando County Jail — Hernando, FL"
+title: "Hernando County Jail — Brooksville, FL"
 type: igsa
 county: "Hernando"
 state: "FL"

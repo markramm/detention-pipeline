@@ -1,6 +1,6 @@
 ---
 id: orlando-hold-room-orange-fl
-title: "Orlando Hold Room — Orange, FL"
+title: "Orlando Hold Room — Orlando, FL"
 type: igsa
 county: "Orange"
 state: "FL"

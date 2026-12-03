@@ -1,6 +1,6 @@
 ---
 id: strafford-co-dept-of-corr-strafford-nh
-title: "Strafford Co Dept Of Corr — Strafford, NH"
+title: "Strafford Co Dept Of Corr — Dover, NH"
 type: igsa
 county: "Strafford"
 state: "NH"

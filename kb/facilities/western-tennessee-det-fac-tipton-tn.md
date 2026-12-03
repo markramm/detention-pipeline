@@ -1,6 +1,6 @@
 ---
 id: western-tennessee-det-fac-tipton-tn
-title: "Western Tennessee Det. Fac. — Tipton, TN"
+title: "Western Tennessee Det. Fac. — Mason, TN"
 type: igsa
 county: "Tipton"
 state: "TN"

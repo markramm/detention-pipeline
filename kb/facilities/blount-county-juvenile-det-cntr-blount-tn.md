@@ -1,6 +1,6 @@
 ---
 id: blount-county-juvenile-det-cntr-blount-tn
-title: "Blount County Juvenile Det Cntr — Blount, TN"
+title: "Blount County Juvenile Det Cntr — Maryville, TN"
 type: igsa
 county: "Blount"
 state: "TN"

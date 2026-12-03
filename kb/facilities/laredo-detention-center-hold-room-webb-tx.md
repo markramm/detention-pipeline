@@ -1,6 +1,6 @@
 ---
 id: laredo-detention-center-hold-room-webb-tx
-title: "Laredo Detention Center Hold Room — Webb, TX"
+title: "Laredo Detention Center Hold Room — Laredo, TX"
 type: igsa
 county: "Webb"
 state: "TX"

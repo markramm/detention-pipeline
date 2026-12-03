@@ -1,6 +1,6 @@
 ---
 id: wildwood-state-corr-ctr-kenai-peninsula-ak
-title: "Wildwood State Corr. Ctr. — Kenai Peninsula, AK"
+title: "Wildwood State Corr. Ctr. — Kenai, AK"
 type: igsa
 county: "Kenai Peninsula"
 state: "AK"

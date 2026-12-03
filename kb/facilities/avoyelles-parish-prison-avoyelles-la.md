@@ -1,6 +1,6 @@
 ---
 id: avoyelles-parish-prison-avoyelles-la
-title: "Avoyelles Parish Prison — Avoyelles, LA"
+title: "Avoyelles Parish Prison — Marksville, LA"
 type: igsa
 county: "Avoyelles"
 state: "LA"

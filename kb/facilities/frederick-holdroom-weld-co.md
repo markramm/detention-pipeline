@@ -1,6 +1,6 @@
 ---
 id: frederick-holdroom-weld-co
-title: "Frederick Holdroom — Weld, CO"
+title: "Frederick Holdroom — Frederick, CO"
 type: igsa
 county: "Weld"
 state: "CO"

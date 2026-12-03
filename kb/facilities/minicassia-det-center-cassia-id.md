@@ -1,6 +1,6 @@
 ---
 id: minicassia-det-center-cassia-id
-title: "Minicassia Det. Center — Cassia, ID"
+title: "Minicassia Det. Center — Burley, ID"
 type: igsa
 county: "Cassia"
 state: "ID"

@@ -1,6 +1,6 @@
 ---
 id: heart-of-america-corr-pierce-nd
-title: "Heart Of America Corr — Pierce, ND"
+title: "Heart Of America Corr — Rugby, ND"
 type: igsa
 county: "Pierce"
 state: "ND"

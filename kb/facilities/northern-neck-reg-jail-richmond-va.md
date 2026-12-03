@@ -1,6 +1,6 @@
 ---
 id: northern-neck-reg-jail-richmond-va
-title: "Northern Neck Reg. Jail — Richmond, VA"
+title: "Northern Neck Reg. Jail — Warsaw, VA"
 type: igsa
 county: "Richmond"
 state: "VA"

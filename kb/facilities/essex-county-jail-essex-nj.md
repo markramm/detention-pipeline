@@ -1,6 +1,6 @@
 ---
 id: essex-county-jail-essex-nj
-title: "Essex County Jail — Essex, NJ"
+title: "Essex County Jail — Newark, NJ"
 type: igsa
 county: "Essex"
 state: "NJ"

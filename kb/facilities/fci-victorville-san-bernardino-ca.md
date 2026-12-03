@@ -1,6 +1,6 @@
 ---
 id: fci-victorville-san-bernardino-ca
-title: "FCI Victorville — San Bernardino, CA"
+title: "FCI Victorville — Victorville, CA"
 type: igsa
 county: "San Bernardino"
 state: "CA"

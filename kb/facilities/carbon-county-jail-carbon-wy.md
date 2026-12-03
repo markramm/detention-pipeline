@@ -1,6 +1,6 @@
 ---
 id: carbon-county-jail-carbon-wy
-title: "Carbon County Jail — Carbon, WY"
+title: "Carbon County Jail — Rawlins, WY"
 type: igsa
 county: "Carbon"
 state: "WY"

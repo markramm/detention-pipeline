@@ -1,6 +1,6 @@
 ---
 id: santa-clara-co-main-jail-santa-clara-ca
-title: "Santa Clara Co Main Jail — Santa Clara, CA"
+title: "Santa Clara Co Main Jail — San Jose, CA"
 type: igsa
 county: "Santa Clara"
 state: "CA"

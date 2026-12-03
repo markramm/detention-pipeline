@@ -1,6 +1,6 @@
 ---
 id: trusted-adult-south-tex-dilley-fsc-frio-tx
-title: "Trusted Adult South Tex Dilley FSC — Frio, TX"
+title: "Trusted Adult South Tex Dilley FSC — Dilley, TX"
 type: igsa
 county: "Frio"
 state: "TX"

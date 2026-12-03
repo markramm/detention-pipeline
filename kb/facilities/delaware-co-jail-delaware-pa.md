@@ -1,6 +1,6 @@
 ---
 id: delaware-co-jail-delaware-pa
-title: "Delaware Co Jail — Delaware, PA"
+title: "Delaware Co Jail — Thornton, PA"
 type: igsa
 county: "Delaware"
 state: "PA"

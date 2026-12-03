@@ -1,6 +1,6 @@
 ---
 id: yavapai-county-jail-yavapai-az
-title: "Yavapai County Jail — Yavapai, AZ"
+title: "Yavapai County Jail — Prescott, AZ"
 type: igsa
 county: "Yavapai"
 state: "AZ"

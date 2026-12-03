@@ -1,6 +1,6 @@
 ---
 id: mira-loma-detcenter-los-angeles-ca
-title: "Mira Loma Det.Center — Los Angeles, CA"
+title: "Mira Loma Det.Center — Lancaster, CA"
 type: igsa
 county: "Los Angeles"
 state: "CA"

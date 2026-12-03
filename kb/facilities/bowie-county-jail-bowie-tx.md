@@ -1,6 +1,6 @@
 ---
 id: bowie-county-jail-bowie-tx
-title: "Bowie County Jail — Bowie, TX"
+title: "Bowie County Jail — Texarkana, TX"
 type: igsa
 county: "Bowie"
 state: "TX"

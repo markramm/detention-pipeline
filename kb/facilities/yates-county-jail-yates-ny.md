@@ -1,6 +1,6 @@
 ---
 id: yates-county-jail-yates-ny
-title: "Yates County Jail — Yates, NY"
+title: "Yates County Jail — Penn Yan, NY"
 type: igsa
 county: "Yates"
 state: "NY"

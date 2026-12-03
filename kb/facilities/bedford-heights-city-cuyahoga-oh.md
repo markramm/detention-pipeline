@@ -1,6 +1,6 @@
 ---
 id: bedford-heights-city-cuyahoga-oh
-title: "Bedford Heights City — Cuyahoga, OH"
+title: "Bedford Heights City — Bedford Heights, OH"
 type: igsa
 county: "Cuyahoga"
 state: "OH"

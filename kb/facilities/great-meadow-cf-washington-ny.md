@@ -1,6 +1,6 @@
 ---
 id: great-meadow-cf-washington-ny
-title: "Great Meadow C.F. — Washington, NY"
+title: "Great Meadow C.F. — Comstock, NY"
 type: igsa
 county: "Washington"
 state: "NY"

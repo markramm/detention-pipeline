@@ -1,6 +1,6 @@
 ---
 id: neighbor-family-miami-gardens-broward-fl
-title: "Neighbor-Family Miami Gardens — Broward, FL"
+title: "Neighbor-Family Miami Gardens — Miramar, FL"
 type: igsa
 county: "Broward"
 state: "FL"

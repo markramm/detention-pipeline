@@ -1,6 +1,6 @@
 ---
 id: hancock-co-pub-sfty-cplx-hancock-ms
-title: "Hancock Co Pub Sfty Cplx — Hancock, MS"
+title: "Hancock Co Pub Sfty Cplx — Bay St. Louis, MS"
 type: igsa
 county: "Hancock"
 state: "MS"

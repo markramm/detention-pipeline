@@ -1,6 +1,6 @@
 ---
 id: duluth-hold-room-st-louis-mn
-title: "Duluth Hold Room — St. Louis, MN"
+title: "Duluth Hold Room — Duluth, MN"
 type: igsa
 county: "St. Louis"
 state: "MN"

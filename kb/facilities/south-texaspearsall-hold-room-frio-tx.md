@@ -1,6 +1,6 @@
 ---
 id: south-texaspearsall-hold-room-frio-tx
-title: "South Texas/Pearsall Hold Room — Frio, TX"
+title: "South Texas/Pearsall Hold Room — Pearsall, TX"
 type: igsa
 county: "Frio"
 state: "TX"

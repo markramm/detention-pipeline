@@ -1,6 +1,6 @@
 ---
 id: mcrae-correctional-facility-cca-telfair-ga
-title: "McRae Correctional Facility, CCA — Telfair, GA"
+title: "McRae Correctional Facility, CCA — Mcrae, GA"
 type: igsa
 county: "Telfair"
 state: "GA"

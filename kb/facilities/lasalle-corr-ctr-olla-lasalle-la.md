@@ -1,6 +1,6 @@
 ---
 id: lasalle-corr-ctr-olla-lasalle-la
-title: "Lasalle Corr Ctr Olla — Lasalle, LA"
+title: "Lasalle Corr Ctr Olla — Olla, LA"
 type: igsa
 county: "Lasalle"
 state: "LA"

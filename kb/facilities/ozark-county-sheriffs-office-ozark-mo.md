@@ -1,6 +1,6 @@
 ---
 id: ozark-county-sheriffs-office-ozark-mo
-title: "Ozark County Sheriff'S Office — Ozark, MO"
+title: "Ozark County Sheriff'S Office — Gainesville, MO"
 type: igsa
 county: "Ozark"
 state: "MO"

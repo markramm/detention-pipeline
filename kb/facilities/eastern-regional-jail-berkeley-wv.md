@@ -1,6 +1,6 @@
 ---
 id: eastern-regional-jail-berkeley-wv
-title: "Eastern Regional Jail — Berkeley, WV"
+title: "Eastern Regional Jail — Martinsburg, WV"
 type: igsa
 county: "Berkeley"
 state: "WV"

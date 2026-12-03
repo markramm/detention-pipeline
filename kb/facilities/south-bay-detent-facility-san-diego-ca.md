@@ -1,6 +1,6 @@
 ---
 id: south-bay-detent-facility-san-diego-ca
-title: "South Bay Detent Facility — San Diego, CA"
+title: "South Bay Detent Facility — Chula Vista, CA"
 type: igsa
 county: "San Diego"
 state: "CA"

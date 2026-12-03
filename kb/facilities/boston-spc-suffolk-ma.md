@@ -1,6 +1,6 @@
 ---
 id: boston-spc-suffolk-ma
-title: "Boston SPC — Suffolk, MA"
+title: "Boston SPC — Boston, MA"
 type: igsa
 county: "Suffolk"
 state: "MA"

@@ -1,6 +1,6 @@
 ---
 id: multnomah-county-jail-multnomah-or
-title: "Multnomah County Jail — Multnomah, OR"
+title: "Multnomah County Jail — Portland, OR"
 type: igsa
 county: "Multnomah"
 state: "OR"

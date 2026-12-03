@@ -1,6 +1,6 @@
 ---
 id: adams-county-adams-wa
-title: "Adams County — Adams, WA"
+title: "Adams County — Ritzville, WA"
 type: igsa
 county: "Adams"
 state: "WA"

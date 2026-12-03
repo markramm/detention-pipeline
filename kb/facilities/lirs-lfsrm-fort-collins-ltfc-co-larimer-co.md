@@ -1,6 +1,6 @@
 ---
 id: lirs-lfsrm-fort-collins-ltfc-co-larimer-co
-title: "LIRS - LFSRM Fort Collins LTFC CO — Larimer, CO"
+title: "LIRS - LFSRM Fort Collins LTFC CO — Fort Collins, CO"
 type: igsa
 county: "Larimer"
 state: "CO"

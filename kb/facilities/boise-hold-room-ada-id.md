@@ -1,6 +1,6 @@
 ---
 id: boise-hold-room-ada-id
-title: "Boise Hold Room — Ada, ID"
+title: "Boise Hold Room — Boise, ID"
 type: igsa
 county: "Ada"
 state: "ID"

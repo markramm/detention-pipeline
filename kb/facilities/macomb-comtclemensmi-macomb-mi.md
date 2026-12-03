@@ -1,6 +1,6 @@
 ---
 id: macomb-comtclemensmi-macomb-mi
-title: "Macomb Co.Mt.Clemens,MI. — Macomb, MI"
+title: "Macomb Co.Mt.Clemens,MI. — Mount Clemens, MI"
 type: igsa
 county: "Macomb"
 state: "MI"

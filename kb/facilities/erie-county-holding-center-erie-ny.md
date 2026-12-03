@@ -1,6 +1,6 @@
 ---
 id: erie-county-holding-center-erie-ny
-title: "Erie County Holding Center — Erie, NY"
+title: "Erie County Holding Center — Buffalo, NY"
 type: igsa
 county: "Erie"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: batavia-command-center-holdroom-genesee-ny
-title: "Batavia Command Center Holdroom — Genesee, NY"
+title: "Batavia Command Center Holdroom — Batavia, NY"
 type: igsa
 county: "Genesee"
 state: "NY"

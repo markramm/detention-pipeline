@@ -1,6 +1,6 @@
 ---
 id: pasadena-city-jail-los-angeles-ca
-title: "Pasadena City Jail — Los Angeles, CA"
+title: "Pasadena City Jail — Pasadena, CA"
 type: igsa
 county: "Los Angeles"
 state: "CA"

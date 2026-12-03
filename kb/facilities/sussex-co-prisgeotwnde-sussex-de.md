@@ -1,6 +1,6 @@
 ---
 id: sussex-co-prisgeotwnde-sussex-de
-title: "Sussex Co Pris,Geotwn,DE — Sussex, DE"
+title: "Sussex Co Pris,Geotwn,DE — Georgetown, DE"
 type: igsa
 county: "Sussex"
 state: "DE"

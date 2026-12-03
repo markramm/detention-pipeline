@@ -1,6 +1,6 @@
 ---
 id: salem-county-correctional-facility-salem-nj
-title: "Salem County Correctional Facility — Salem, NJ"
+title: "Salem County Correctional Facility — Woodstown, NJ"
 type: igsa
 county: "Salem"
 state: "NJ"

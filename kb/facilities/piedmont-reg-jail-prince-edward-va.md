@@ -1,6 +1,6 @@
 ---
 id: piedmont-reg-jail-prince-edward-va
-title: "Piedmont Reg Jail — Prince Edward, VA"
+title: "Piedmont Reg Jail — Farmville, VA"
 type: igsa
 county: "Prince Edward"
 state: "VA"

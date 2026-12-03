@@ -1,6 +1,6 @@
 ---
 id: abilene-hold-room-jones-tx
-title: "Abilene Hold Room — Jones, TX"
+title: "Abilene Hold Room — Abilene, TX"
 type: igsa
 county: "Jones"
 state: "TX"

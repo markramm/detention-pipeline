@@ -1,6 +1,6 @@
 ---
 id: atlanta-us-pen-dekalb-ga
-title: "Atlanta U.S. Pen. — Dekalb, GA"
+title: "Atlanta U.S. Pen. — Atlanta, GA"
 type: igsa
 county: "Dekalb"
 state: "GA"

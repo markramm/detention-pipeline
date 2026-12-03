@@ -1,6 +1,6 @@
 ---
 id: onondaga-county-jail-onondaga-ny
-title: "Onondaga County Jail — Onondaga, NY"
+title: "Onondaga County Jail — Syracuse, NY"
 type: igsa
 county: "Onondaga"
 state: "NY"

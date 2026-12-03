@@ -1,6 +1,6 @@
 ---
 id: freeborn-county-jail-mn-freeborn-mn
-title: "Freeborn County Jail, MN — Freeborn, MN"
+title: "Freeborn County Jail, MN — Albert Lea, MN"
 type: igsa
 county: "Freeborn"
 state: "MN"

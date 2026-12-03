@@ -1,6 +1,6 @@
 ---
 id: shreveport-hold-room-caddo-parish-la
-title: "Shreveport Hold Room — Caddo Parish, LA"
+title: "Shreveport Hold Room — Shreveport, LA"
 type: igsa
 county: "Caddo Parish"
 state: "LA"

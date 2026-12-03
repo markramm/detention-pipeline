@@ -1,6 +1,6 @@
 ---
 id: scott-county-detfacility-scott-ia
-title: "Scott County Det.Facility — Scott, IA"
+title: "Scott County Det.Facility — Davenport, IA"
 type: igsa
 county: "Scott"
 state: "IA"

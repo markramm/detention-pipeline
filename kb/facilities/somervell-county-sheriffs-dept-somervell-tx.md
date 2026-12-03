@@ -1,6 +1,6 @@
 ---
 id: somervell-county-sheriffs-dept-somervell-tx
-title: "Somervell County Sheriff's Dept. — Somervell, TX"
+title: "Somervell County Sheriff's Dept. — Glen Rose, TX"
 type: igsa
 county: "Somervell"
 state: "TX"

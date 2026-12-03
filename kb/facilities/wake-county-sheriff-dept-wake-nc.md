@@ -1,6 +1,6 @@
 ---
 id: wake-county-sheriff-dept-wake-nc
-title: "Wake County Sheriff Dept. — Wake, NC"
+title: "Wake County Sheriff Dept. — Raleigh, NC"
 type: igsa
 county: "Wake"
 state: "NC"

@@ -1,6 +1,6 @@
 ---
 id: north-las-vegas-clark-nv
-title: "North Las Vegas — Clark, NV"
+title: "North Las Vegas — North Las Vegas, NV"
 type: igsa
 county: "Clark"
 state: "NV"

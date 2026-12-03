@@ -1,6 +1,6 @@
 ---
 id: dodge-corr-institute-wau-dodge-wi
-title: "Dodge Corr Institute, Wau — Dodge, WI"
+title: "Dodge Corr Institute, Wau — Waupun, WI"
 type: igsa
 county: "Dodge"
 state: "WI"

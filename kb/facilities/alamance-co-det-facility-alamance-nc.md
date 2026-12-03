@@ -1,6 +1,6 @@
 ---
 id: alamance-co-det-facility-alamance-nc
-title: "Alamance Co. Det. Facility — Alamance, NC"
+title: "Alamance Co. Det. Facility — Graham, NC"
 type: igsa
 county: "Alamance"
 state: "NC"

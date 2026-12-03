@@ -1,6 +1,6 @@
 ---
 id: jack-harwell-detention-center-mclennan-tx
-title: "Jack Harwell Detention Center — Mclennan, TX"
+title: "Jack Harwell Detention Center — Waco, TX"
 type: igsa
 county: "Mclennan"
 state: "TX"

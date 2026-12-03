@@ -1,6 +1,6 @@
 ---
 id: northwest-reg-adult-det-winchester-city-va
-title: "Northwest Reg. Adult Det. — Winchester City, VA"
+title: "Northwest Reg. Adult Det. — Winchester, VA"
 type: igsa
 county: "Winchester City"
 state: "VA"

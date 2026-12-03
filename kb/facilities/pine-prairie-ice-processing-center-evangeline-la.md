@@ -1,6 +1,6 @@
 ---
 id: pine-prairie-ice-processing-center-evangeline-la
-title: "Pine Prairie ICE Processing Center — Evangeline, LA"
+title: "Pine Prairie ICE Processing Center — Pine Prairie, LA"
 type: igsa
 county: "Evangeline"
 state: "LA"

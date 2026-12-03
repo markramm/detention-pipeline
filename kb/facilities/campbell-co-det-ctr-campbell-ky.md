@@ -1,6 +1,6 @@
 ---
 id: campbell-co-det-ctr-campbell-ky
-title: "Campbell Co Det Ctr — Campbell, KY"
+title: "Campbell Co Det Ctr — Newport, KY"
 type: igsa
 county: "Campbell"
 state: "KY"

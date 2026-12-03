@@ -1,6 +1,6 @@
 ---
 id: salt-lake-county-jail-salt-lake-ut
-title: "Salt Lake County Jail — Salt Lake, UT"
+title: "Salt Lake County Jail — Salt Lake City, UT"
 type: igsa
 county: "Salt Lake"
 state: "UT"

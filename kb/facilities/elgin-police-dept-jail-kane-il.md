@@ -1,6 +1,6 @@
 ---
 id: elgin-police-dept-jail-kane-il
-title: "Elgin Police Dept. Jail — Kane, IL"
+title: "Elgin Police Dept. Jail — Elgin, IL"
 type: igsa
 county: "Kane"
 state: "IL"

@@ -1,6 +1,6 @@
 ---
 id: lewis-county-jail-lewis-ny
-title: "Lewis County Jail — Lewis, NY"
+title: "Lewis County Jail — Lowville, NY"
 type: igsa
 county: "Lewis"
 state: "NY"

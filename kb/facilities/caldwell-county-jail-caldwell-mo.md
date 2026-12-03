@@ -1,6 +1,6 @@
 ---
 id: caldwell-county-jail-caldwell-mo
-title: "Caldwell County Jail — Caldwell, MO"
+title: "Caldwell County Jail — Kingston, MO"
 type: igsa
 county: "Caldwell"
 state: "MO"

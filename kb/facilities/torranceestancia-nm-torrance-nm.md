@@ -1,6 +1,6 @@
 ---
 id: torranceestancia-nm-torrance-nm
-title: "Torrance/Estancia, NM — Torrance, NM"
+title: "Torrance/Estancia, NM — Estancia, NM"
 type: igsa
 county: "Torrance"
 state: "NM"

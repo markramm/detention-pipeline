@@ -1,6 +1,6 @@
 ---
 id: orange-count-intake-release-fac-orange-ca
-title: "Orange Count Intake Release Fac. — Orange, CA"
+title: "Orange Count Intake Release Fac. — Santa Ana, CA"
 type: igsa
 county: "Orange"
 state: "CA"

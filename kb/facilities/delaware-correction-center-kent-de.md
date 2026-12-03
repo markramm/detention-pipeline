@@ -1,6 +1,6 @@
 ---
 id: delaware-correction-center-kent-de
-title: "Delaware Correction Center — Kent, DE"
+title: "Delaware Correction Center — Smyrna, DE"
 type: igsa
 county: "Kent"
 state: "DE"

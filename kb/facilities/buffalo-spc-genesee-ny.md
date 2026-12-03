@@ -1,6 +1,6 @@
 ---
 id: buffalo-spc-genesee-ny
-title: "Buffalo SPC — Genesee, NY"
+title: "Buffalo SPC — Batavia, NY"
 type: igsa
 county: "Genesee"
 state: "NY"

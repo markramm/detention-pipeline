@@ -1,6 +1,6 @@
 ---
 id: west-baton-rouge-det-ctr-west-baton-rouge-la
-title: "West Baton Rouge Det Ctr — West Baton Rouge, LA"
+title: "West Baton Rouge Det Ctr — Port Allen, LA"
 type: igsa
 county: "West Baton Rouge"
 state: "LA"

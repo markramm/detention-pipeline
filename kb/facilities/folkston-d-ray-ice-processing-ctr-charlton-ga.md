@@ -1,6 +1,6 @@
 ---
 id: folkston-d-ray-ice-processing-ctr-charlton-ga
-title: "Folkston D Ray ICE Processing Ctr — Charlton, GA"
+title: "Folkston D Ray ICE Processing Ctr — Folkston, GA"
 type: igsa
 county: "Charlton"
 state: "GA"

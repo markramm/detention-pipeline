@@ -1,6 +1,6 @@
 ---
 id: east-hidalgo-detention-center-hidalgo-tx
-title: "East Hidalgo Detention Center — Hidalgo, TX"
+title: "East Hidalgo Detention Center — La Villa, TX"
 type: igsa
 county: "Hidalgo"
 state: "TX"

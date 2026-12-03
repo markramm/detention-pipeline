@@ -1,6 +1,6 @@
 ---
 id: jackson-parish-correctional-center-jackson-la
-title: "Jackson Parish Correctional Center — Jackson, LA"
+title: "Jackson Parish Correctional Center — Jonesboro, LA"
 type: igsa
 county: "Jackson"
 state: "LA"

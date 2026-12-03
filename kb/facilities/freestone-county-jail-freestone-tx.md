@@ -1,6 +1,6 @@
 ---
 id: freestone-county-jail-freestone-tx
-title: "Freestone County Jail — Freestone, TX"
+title: "Freestone County Jail — Fairfield, TX"
 type: igsa
 county: "Freestone"
 state: "TX"

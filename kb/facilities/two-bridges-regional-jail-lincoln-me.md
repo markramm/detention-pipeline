@@ -1,6 +1,6 @@
 ---
 id: two-bridges-regional-jail-lincoln-me
-title: "Two Bridges Regional Jail — Lincoln, ME"
+title: "Two Bridges Regional Jail — Wiscasset, ME"
 type: igsa
 county: "Lincoln"
 state: "ME"

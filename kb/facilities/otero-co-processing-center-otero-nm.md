@@ -1,6 +1,6 @@
 ---
 id: otero-co-processing-center-otero-nm
-title: "Otero Co Processing Center — Otero, NM"
+title: "Otero Co Processing Center — Chaparral, NM"
 type: igsa
 county: "Otero"
 state: "NM"

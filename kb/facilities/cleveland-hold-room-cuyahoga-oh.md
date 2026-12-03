@@ -1,6 +1,6 @@
 ---
 id: cleveland-hold-room-cuyahoga-oh
-title: "Cleveland Hold Room — Cuyahoga, OH"
+title: "Cleveland Hold Room — Cleveland, OH"
 type: igsa
 county: "Cuyahoga"
 state: "OH"

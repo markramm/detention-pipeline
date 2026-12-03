@@ -1,6 +1,6 @@
 ---
 id: norflk-cnty-dedham-norfolk-ma
-title: "Norflk Cnty Dedham — Norfolk, MA"
+title: "Norflk Cnty Dedham — Dedham, MA"
 type: igsa
 county: "Norfolk"
 state: "MA"

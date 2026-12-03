@@ -1,6 +1,6 @@
 ---
 id: byrds-foster-group-home-inc-harris-tx
-title: "Byrd's Foster Group Home, Inc — Harris, TX"
+title: "Byrd's Foster Group Home, Inc — Houston, TX"
 type: igsa
 county: "Harris"
 state: "TX"

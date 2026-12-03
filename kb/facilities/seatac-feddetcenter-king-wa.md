@@ -1,6 +1,6 @@
 ---
 id: seatac-feddetcenter-king-wa
-title: "Seatac Fed.Det.Center — King, WA"
+title: "Seatac Fed.Det.Center — Seatac, WA"
 type: igsa
 county: "King"
 state: "WA"

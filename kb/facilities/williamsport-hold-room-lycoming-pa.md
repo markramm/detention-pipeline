@@ -1,6 +1,6 @@
 ---
 id: williamsport-hold-room-lycoming-pa
-title: "Williamsport Hold Room — Lycoming, PA"
+title: "Williamsport Hold Room — Williamsport, PA"
 type: igsa
 county: "Lycoming"
 state: "PA"

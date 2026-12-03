@@ -1,6 +1,6 @@
 ---
 id: texarkana-holdroom-miller-ar
-title: "Texarkana Holdroom — Miller, AR"
+title: "Texarkana Holdroom — Texarkana, AR"
 type: igsa
 county: "Miller"
 state: "AR"

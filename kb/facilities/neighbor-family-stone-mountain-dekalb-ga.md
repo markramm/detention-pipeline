@@ -1,6 +1,6 @@
 ---
 id: neighbor-family-stone-mountain-dekalb-ga
-title: "Neighbor-Family, Stone Mountain — Dekalb, GA"
+title: "Neighbor-Family, Stone Mountain — Stone Mountain, GA"
 type: igsa
 county: "Dekalb"
 state: "GA"

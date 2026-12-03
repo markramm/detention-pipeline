@@ -1,6 +1,6 @@
 ---
 id: del-rio-dro-hold-room-val-verde-tx
-title: "Del Rio DRO Hold Room — Val Verde, TX"
+title: "Del Rio DRO Hold Room — Del Rio, TX"
 type: igsa
 county: "Val Verde"
 state: "TX"

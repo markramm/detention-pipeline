@@ -1,6 +1,6 @@
 ---
 id: suffolk-cocorrec-fac-suffolk-ny
-title: "Suffolk Co.Correc Fac — Suffolk, NY"
+title: "Suffolk Co.Correc Fac — Riverhead, NY"
 type: igsa
 county: "Suffolk"
 state: "NY"

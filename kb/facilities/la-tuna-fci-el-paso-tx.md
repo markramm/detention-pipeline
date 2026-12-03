@@ -1,6 +1,6 @@
 ---
 id: la-tuna-fci-el-paso-tx
-title: "La Tuna FCI — El Paso, TX"
+title: "La Tuna FCI — Anthony, TX"
 type: igsa
 county: "El Paso"
 state: "TX"

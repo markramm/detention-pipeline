@@ -1,6 +1,6 @@
 ---
 id: uinta-county-jail-uinta-wy
-title: "Uinta County Jail — Uinta, WY"
+title: "Uinta County Jail — Evanston, WY"
 type: igsa
 county: "Uinta"
 state: "WY"

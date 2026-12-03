@@ -1,6 +1,6 @@
 ---
 id: aci-cranston-ri-providence-ri
-title: "ACI, Cranston RI — Providence, RI"
+title: "ACI, Cranston RI — Cranston, RI"
 type: igsa
 county: "Providence"
 state: "RI"

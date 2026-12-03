@@ -1,6 +1,6 @@
 ---
 id: la-palma-correctional-center-pinal-az
-title: "La Palma Correctional Center — Pinal, AZ"
+title: "La Palma Correctional Center — Eloy, AZ"
 type: igsa
 county: "Pinal"
 state: "AZ"

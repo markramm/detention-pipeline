@@ -1,6 +1,6 @@
 ---
 id: karnes-cty-corr-ctr-karnes-tx
-title: "Karnes Cty Corr Ctr — Karnes, TX"
+title: "Karnes Cty Corr Ctr — Karnes City, TX"
 type: igsa
 county: "Karnes"
 state: "TX"

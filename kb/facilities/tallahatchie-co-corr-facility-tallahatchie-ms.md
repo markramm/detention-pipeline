@@ -1,6 +1,6 @@
 ---
 id: tallahatchie-co-corr-facility-tallahatchie-ms
-title: "Tallahatchie Co Corr Facility — Tallahatchie, MS"
+title: "Tallahatchie Co Corr Facility — Tutwiler, MS"
 type: igsa
 county: "Tallahatchie"
 state: "MS"

@@ -1,6 +1,6 @@
 ---
 id: gwinnett-county-jail-gwinnett-ga
-title: "Gwinnett County Jail — Gwinnett, GA"
+title: "Gwinnett County Jail — Lawrenceville, GA"
 type: igsa
 county: "Gwinnett"
 state: "GA"

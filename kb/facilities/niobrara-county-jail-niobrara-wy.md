@@ -1,6 +1,6 @@
 ---
 id: niobrara-county-jail-niobrara-wy
-title: "Niobrara County Jail — Niobrara, WY"
+title: "Niobrara County Jail — Lusk, WY"
 type: igsa
 county: "Niobrara"
 state: "WY"

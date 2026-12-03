@@ -1,6 +1,6 @@
 ---
 id: bradenton-detention-center-manatee-fl
-title: "Bradenton Detention Center — Manatee, FL"
+title: "Bradenton Detention Center — Bradenton, FL"
 type: igsa
 county: "Manatee"
 state: "FL"

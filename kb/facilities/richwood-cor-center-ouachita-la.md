@@ -1,6 +1,6 @@
 ---
 id: richwood-cor-center-ouachita-la
-title: "Richwood Cor Center — Ouachita, LA"
+title: "Richwood Cor Center — Monroe, LA"
 type: igsa
 county: "Ouachita"
 state: "LA"

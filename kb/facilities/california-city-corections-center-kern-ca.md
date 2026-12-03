@@ -1,6 +1,6 @@
 ---
 id: california-city-corections-center-kern-ca
-title: "California City Corections Center — Kern, CA"
+title: "California City Corections Center — California City, CA"
 type: igsa
 county: "Kern"
 state: "CA"

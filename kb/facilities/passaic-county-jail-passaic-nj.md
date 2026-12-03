@@ -1,6 +1,6 @@
 ---
 id: passaic-county-jail-passaic-nj
-title: "Passaic County Jail — Passaic, NJ"
+title: "Passaic County Jail — Paterson, NJ"
 type: igsa
 county: "Passaic"
 state: "NJ"

@@ -1,6 +1,6 @@
 ---
 id: nix-home-care-bexar-tx
-title: "Nix Home Care — Bexar, TX"
+title: "Nix Home Care — San Antonio, TX"
 type: igsa
 county: "Bexar"
 state: "TX"

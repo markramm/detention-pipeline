@@ -1,6 +1,6 @@
 ---
 id: sioux-falls-hold-room-minnehaha-sd
-title: "Sioux Falls Hold Room — Minnehaha, SD"
+title: "Sioux Falls Hold Room — Sioux Falls, SD"
 type: igsa
 county: "Minnehaha"
 state: "SD"

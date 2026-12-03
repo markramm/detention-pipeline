@@ -1,6 +1,6 @@
 ---
 id: midstate-correctional-oneida-ny
-title: "Midstate Correctional — Oneida, NY"
+title: "Midstate Correctional — Marcy, NY"
 type: igsa
 county: "Oneida"
 state: "NY"

@@ -1,6 +1,6 @@
 ---
 id: columbus-holdroom-franklin-oh
-title: "Columbus Holdroom — Franklin, OH"
+title: "Columbus Holdroom — Columbus, OH"
 type: igsa
 county: "Franklin"
 state: "OH"

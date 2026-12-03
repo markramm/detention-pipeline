@@ -1,6 +1,6 @@
 ---
 id: sheridan-county-jail-sheridan-mt
-title: "Sheridan County Jail — Sheridan, MT"
+title: "Sheridan County Jail — Plentywood, MT"
 type: igsa
 county: "Sheridan"
 state: "MT"

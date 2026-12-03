@@ -1,6 +1,6 @@
 ---
 id: maricopa-county-jail-maricopa-az
-title: "Maricopa County Jail — Maricopa, AZ"
+title: "Maricopa County Jail — Phoenix, AZ"
 type: igsa
 county: "Maricopa"
 state: "AZ"

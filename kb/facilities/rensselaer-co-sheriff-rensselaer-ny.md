@@ -1,6 +1,6 @@
 ---
 id: rensselaer-co-sheriff-rensselaer-ny
-title: "Rensselaer Co Sheriff — Rensselaer, NY"
+title: "Rensselaer Co Sheriff — Troy, NY"
 type: igsa
 county: "Rensselaer"
 state: "NY"

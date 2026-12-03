@@ -1,6 +1,6 @@
 ---
 id: worcester-co-jail-worcester-md
-title: "Worcester Co. Jail — Worcester, MD"
+title: "Worcester Co. Jail — Snow Hill, MD"
 type: igsa
 county: "Worcester"
 state: "MD"

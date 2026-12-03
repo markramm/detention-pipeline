@@ -1,6 +1,6 @@
 ---
 id: polk-county-jail-polk-ia
-title: "Polk County Jail — Polk, IA"
+title: "Polk County Jail — Des Moines, IA"
 type: igsa
 county: "Polk"
 state: "IA"

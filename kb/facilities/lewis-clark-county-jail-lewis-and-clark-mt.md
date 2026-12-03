@@ -1,6 +1,6 @@
 ---
 id: lewis-clark-county-jail-lewis-and-clark-mt
-title: "Lewis & Clark County Jail — Lewis And Clark, MT"
+title: "Lewis & Clark County Jail — Helena, MT"
 type: igsa
 county: "Lewis And Clark"
 state: "MT"

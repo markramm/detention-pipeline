@@ -1,6 +1,6 @@
 ---
 id: orleans-correctional-orleans-ny
-title: "Orleans Correctional — Orleans, NY"
+title: "Orleans Correctional — Albion, NY"
 type: igsa
 county: "Orleans"
 state: "NY"

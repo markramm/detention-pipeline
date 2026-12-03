@@ -1,6 +1,6 @@
 ---
 id: us-marshals-sdist-ms-hinds-ms
-title: "US Marshals, S.Dist, MS — Hinds, MS"
+title: "US Marshals, S.Dist, MS — Jackson, MS"
 type: igsa
 county: "Hinds"
 state: "MS"

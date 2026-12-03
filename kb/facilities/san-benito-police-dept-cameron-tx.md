@@ -1,6 +1,6 @@
 ---
 id: san-benito-police-dept-cameron-tx
-title: "San Benito Police Dept. — Cameron, TX"
+title: "San Benito Police Dept. — San Benito, TX"
 type: igsa
 county: "Cameron"
 state: "TX"

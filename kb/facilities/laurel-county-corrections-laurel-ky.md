@@ -1,6 +1,6 @@
 ---
 id: laurel-county-corrections-laurel-ky
-title: "Laurel County Corrections — Laurel, KY"
+title: "Laurel County Corrections — London, KY"
 type: igsa
 county: "Laurel"
 state: "KY"

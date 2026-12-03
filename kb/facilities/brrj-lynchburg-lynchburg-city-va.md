@@ -1,6 +1,6 @@
 ---
 id: brrj-lynchburg-lynchburg-city-va
-title: "B.R.R.J. Lynchburg — Lynchburg City, VA"
+title: "B.R.R.J. Lynchburg — Lynchburg, VA"
 type: igsa
 county: "Lynchburg City"
 state: "VA"

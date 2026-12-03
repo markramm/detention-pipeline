@@ -1,6 +1,6 @@
 ---
 id: dade-correctional-inst-miami-dade-fl
-title: "Dade Correctional Inst — Miami-Dade, FL"
+title: "Dade Correctional Inst — Florida City, FL"
 type: igsa
 county: "Miami-Dade"
 state: "FL"

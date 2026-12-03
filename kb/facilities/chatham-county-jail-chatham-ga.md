@@ -1,6 +1,6 @@
 ---
 id: chatham-county-jail-chatham-ga
-title: "Chatham County Jail — Chatham, GA"
+title: "Chatham County Jail — Savannah, GA"
 type: igsa
 county: "Chatham"
 state: "GA"

@@ -1,6 +1,6 @@
 ---
 id: hockley-county-jail-hockley-tx
-title: "Hockley County Jail — Hockley, TX"
+title: "Hockley County Jail — Levelland, TX"
 type: igsa
 county: "Hockley"
 state: "TX"

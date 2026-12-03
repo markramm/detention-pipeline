@@ -1,6 +1,6 @@
 ---
 id: richmond-city-jail-richmond-city-va
-title: "Richmond City Jail — Richmond City, VA"
+title: "Richmond City Jail — Richmond, VA"
 type: igsa
 county: "Richmond City"
 state: "VA"

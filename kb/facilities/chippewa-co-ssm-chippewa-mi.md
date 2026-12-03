@@ -1,6 +1,6 @@
 ---
 id: chippewa-co-ssm-chippewa-mi
-title: "Chippewa Co., SSM — Chippewa, MI"
+title: "Chippewa Co., SSM — Sault Ste. Marie, MI"
 type: igsa
 county: "Chippewa"
 state: "MI"

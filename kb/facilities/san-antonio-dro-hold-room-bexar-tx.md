@@ -1,6 +1,6 @@
 ---
 id: san-antonio-dro-hold-room-bexar-tx
-title: "San Antonio Dro Hold Room — Bexar, TX"
+title: "San Antonio Dro Hold Room — San Antonio, TX"
 type: igsa
 county: "Bexar"
 state: "TX"

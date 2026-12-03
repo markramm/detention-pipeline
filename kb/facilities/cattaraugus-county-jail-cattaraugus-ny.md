@@ -1,6 +1,6 @@
 ---
 id: cattaraugus-county-jail-cattaraugus-ny
-title: "Cattaraugus County Jail — Cattaraugus, NY"
+title: "Cattaraugus County Jail — Little Valley, NY"
 type: igsa
 county: "Cattaraugus"
 state: "NY"

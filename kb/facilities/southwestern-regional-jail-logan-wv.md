@@ -1,6 +1,6 @@
 ---
 id: southwestern-regional-jail-logan-wv
-title: "Southwestern Regional Jail — Logan, WV"
+title: "Southwestern Regional Jail — Holden, WV"
 type: igsa
 county: "Logan"
 state: "WV"

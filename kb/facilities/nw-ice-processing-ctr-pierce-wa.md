@@ -1,6 +1,6 @@
 ---
 id: nw-ice-processing-ctr-pierce-wa
-title: "NW ICE Processing Ctr — Pierce, WA"
+title: "NW ICE Processing Ctr — Tacoma, WA"
 type: igsa
 county: "Pierce"
 state: "WA"

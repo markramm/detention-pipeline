@@ -1,6 +1,6 @@
 ---
 id: hamilton-co-jail-tenn-hamilton-tn
-title: "Hamilton Co. Jail (Tenn) — Hamilton, TN"
+title: "Hamilton Co. Jail (Tenn) — Chattanooga, TN"
 type: igsa
 county: "Hamilton"
 state: "TN"

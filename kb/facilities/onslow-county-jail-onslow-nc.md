@@ -1,6 +1,6 @@
 ---
 id: onslow-county-jail-onslow-nc
-title: "Onslow County Jail — Onslow, NC"
+title: "Onslow County Jail — Jacksonville, NC"
 type: igsa
 county: "Onslow"
 state: "NC"

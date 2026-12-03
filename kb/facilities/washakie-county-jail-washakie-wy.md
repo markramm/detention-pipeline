@@ -1,6 +1,6 @@
 ---
 id: washakie-county-jail-washakie-wy
-title: "Washakie County Jail — Washakie, WY"
+title: "Washakie County Jail — Worland, WY"
 type: igsa
 county: "Washakie"
 state: "WY"
