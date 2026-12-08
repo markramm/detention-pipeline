@@ -29,5 +29,5 @@ Amount: $5,049.00
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: COPIER LEASE AND MAINTENANCE
-Period: 2021-06-25 to 2026-10-19
+Period: 2021-06-25 to 2026-09-30
 Location: None, IL

@@ -1,12 +1,12 @@
 ---
 id: corecivic-inc-70cdcr26fr0000118
-title: 'CORECIVIC, INC. — 70CDCR26FR0000118 (CA) $12,284,933'
+title: 'CORECIVIC, INC. — 70CDCR26FR0000118 (CA) $39,812,137'
 type: ice-contract
 state: 'CA'
 contractor: 'CORECIVIC, INC.'
 contractor_type: 'private-prison'
 contract_class: 'detention-related'
-contract_value: '$12,284,933.33'
+contract_value: '$39,812,137.31'
 contract_type: 'federal-contract'
 award_date: '2026-09-01'
 usaspending_id: '70CDCR26FR0000118'
@@ -25,7 +25,7 @@ ICE contract award.
 
 Recipient: CORECIVIC, INC.
 Award ID: 70CDCR26FR0000118
-Amount: $12,284,933.33
+Amount: $39,812,137.31
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: THE PURPOSE OF THIS TASK ORDER IS FOR COMPREHENSIVE DETENTION AND TRANSPORTATION SERVICES FOR HOUSING CRIMINAL ALIENS AT CALIFORNIA CITY DETENTION CENTER IN CALIFORNIA CITY, CA.
