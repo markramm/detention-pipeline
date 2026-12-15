@@ -73,6 +73,10 @@ Palm Beach operates as a "spoke" in ICE's hub-and-spoke model: local jails make 
 
 PBSO has **declined to provide comprehensive data** on immigration enforcement and claims no internal statistics are maintained. The redaction of DIO names and refusal to provide enforcement statistics are red flags.
 
+## Update (December 2026): the state highway patrol is the arrest engine
+
+A WLRN and ProPublica investigation (Dec 14, 2026) found the Florida Highway Patrol made more immigration arrests handed to ICE than any other state or local agency in the country in the first 16 months of Trump's second term, and that about 1 in 5 of its roughly 10,000 immigration arrests were in Palm Beach County. Local officials told the reporters of stalled investigations and lost trust; the school superintendent attributed a loss of thousands of foreign-born students, $100 million in lost funding and nearly 1,200 job cuts primarily to enforcement. FHP's director defended the arrests as following state law. This is the feeder side of the pipeline: arrests in Palm Beach flow to Krome, Baker and Glades.
+
 ## Sources
 
 - [WLRN: Palm Beach "belly of the beast" (Jan 30, 2026)](https://www.wlrn.org/immigration/2026-01-30/palm-beach-county-ice-immigration-arrests)
@@ -81,3 +85,4 @@ PBSO has **declined to provide comprehensive data** on immigration enforcement a
 - [WLRN: ICE kidnapped a community member — Lake Worth protests (Dec 11, 2025)](https://www.wlrn.org/immigration/2025-12-11/ice-immigration-deportation-arrests-lake-worth-florida)
 - [WPTV: Community advocates challenge PBSO claims](https://www.wptv.com/news/region-c-palm-beach-county/west-palm-beach/community-advocates-challenge-pbsos-immigration-claims-at-west-palm-beach-protest)
 - [CBS12: 309 arrested in 5-day Palm Beach County immigration enforcement operation (July 22, 2026)](https://cbs12.com/news/local/309-arrested-florida-immigration-enforcement-operation-ice-immigration-arrests-illegal-immigration-287g-program-florida-state-board-of-immigration-enforcement-palm-beach-county-sheriffs-office-homeland-security-investigations-florida-news)
+- [WLRN/ProPublica: Florida Highway Patrol prioritized immigration enforcement. Authorities say it harmed Palm Beach County (Dec 14, 2026)](https://www.wlrn.org/wlrn-investigations/2026-12-14/florida-highway-patrol-immigration-palm-beach-ice-deportations)

@@ -9,7 +9,7 @@ facility: "Everglades Detention Facility ('Alligator Alcatraz'), Dade-Collier Tr
 status: closed
 outcome: "UPDATE Oct 2026: facility CLOSED (announced June 25, 2026; zero detainees; demobilization complete per state declaration as of July 18; site returned to Miami-Dade Aug 2026; legal-access class suit dismissed as moot Aug 2026). Earlier (June 2) status: Facility is CLOSING. The wind-down became a confirmed shutdown the week of May 26, 2026: companies operating the site were formally notified (Tuesday May 26) that it is being shut down, with the last detainee to leave in June 2026 and a 2-3 week 'demobilization' (removing fencing, trailers, structures) to follow, after which the site reverts to a small pilot-training airport. Population: ICE data showed ~1,500 in April; Rep. Frost's May 26 oversight visit and a May 29 WFLX report cite 655 currently held, while closure-notification reporting (NYT/CBS/NBC, citing vendors) references the 'remaining ~1,400' to be removed in coming weeks. Detainees are transferred (not released) both in-state (Baker 'Deportation Depot,' Krome, BTC, Glades) and out-of-state — ACLU attorney Amy Godshall (May 29) says people are being sent to California City, CA and Fort Bliss, TX. Total operating cost now estimated near $1 billion. DeSantis maintains it was 'always temporary.' The proposed 'Panhandle Pokey' third facility (Panama City) was abandoned — DHS told the Tampa Bay Times May 22, 2026 it is 'no longer being proposed.' Legally: 11th Circuit ruled April 21, 2026 that NEPA does not apply because Florida (not the federal government) controls the facility, invalidating the preliminary injunction that had halted operations. Environmental/tribal NEPA litigation continues before Judge Kathleen Williams; ACLU class action (H.C.R. v. Noem) won a March 27, 2026 legal-access order."
 importance: 10
-last_news_check: "2026-10-14"
+last_news_check: "2026-12-15"
 tags:
   - alligator-alcatraz
   - everglades
@@ -112,6 +112,15 @@ A state declaration reported by Aviation Pros (Jul 28) states that "as of July 1
 
 **Pipeline significance.** The state-run soft-sided model in the Everglades ended after about a year; its population was redistributed to existing federal and contract sites (Krome and out-of-state facilities), not released. Miami-Dade now decides the future of the site.
 
+
+## Update (December 2026)
+
+**Ossoff report (Dec 15, 2026).** Sen. Jon Ossoff's office released a 60-plus page report from a 10-month investigation, "Maggots, Beatings and 'The Box,'" saying it found credible reports of a coffin-sized outdoor cage, beatings, medical neglect, maggot-infested food and coercion toward "self-deportation," and that some conduct "may warrant criminal investigation" (WRDW). The report puts the facility's average population at nearly 1,400 men and about 21,000 deportations through it between July 2025 and June 2026. The allegations are from former detainees; DHS OIG's September report separately found the cage did not meet humane-treatment standards.
+
+**Unpaid vendors.** USA TODAY (via Immigration Analytics, Dec 4) reports a Florida state report listing 592 pending invoices totaling $602 million, and that GardaWorld billed above a state-authorized $249 per detainee per day rate in September 2025. GardaWorld denies a role in the conditions OIG described. Amounts not verified against the state report.
+
+**Environmental case.** Friends of the Everglades and the Center for Biological Diversity filed an amended complaint on Aug 12, 2026 (per Lawfold, a secondary summary; docket not checked).
+
 ## Sources
 
 - [Center for Biological Diversity: Fight Continues Despite Legal Setback (Apr 21, 2026)](https://biologicaldiversity.org/w/news/press-releases/fight-continues-against-everglades-immigration-facility-despite-temporary-legal-setback-2026-04-21/)
@@ -141,3 +150,5 @@ A state declaration reported by Aviation Pros (Jul 28) states that "as of July 1
 - [FOX 13: Alligator Alcatraz site given back to Miami-Dade County (Aug 13, 2026)](https://www.fox13news.com/news/alligator-alcatraz-site-given-back-miami-dade-county)
 - [Mealey's: Federal judge deems class suit over Alligator Alcatraz moot due to closure (Aug 28, 2026)](https://www.mealeys.com/mealeys/articles/2518966)
 - [WUSF: Lawmakers react to report on substandard conditions at Alligator Alcatraz (Sep 15, 2026)](https://www.wusf.org/politics-issues/2026-09-15/lawmakers-react-to-new-report-outlining-substandard-conditions-for-detainees-alligator-alcatraz)
+- [WRDW: Ossoff report alleges torture, maggots and coffin-sized confinement at Alligator Alcatraz (Dec 15, 2026)](https://www.wrdw.com/2026/12/15/ossoff-report-alleges-torture-maggots-coffin-sized-confinement-alligator-alcatraz/)
+- [Immigration Analytics: GardaWorld ICE contracts (Dec 4, 2026), summarizing USA TODAY](https://immigration-analytics.com/2026/12/04/gardaworld-ice-contracts/)

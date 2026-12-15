@@ -14,7 +14,7 @@ status: operational
 importance: 8
 tags: [montgomery-county, conroe, geo-group, joe-corley, montgomery-processing-center, igsa, detention-reengineering-initiative, detainee-death, turnkey-acquisition]
 research_status: working
-last_researched: "2026-07-03"
+last_researched: "2026-12-15"
 ---
 
 # Montgomery Processing Center & Joe Corley Processing Center — GEO's Conroe, TX Detention Complex
@@ -45,6 +45,10 @@ Both facilities are distinct from the county-operated **Montgomery County Jail**
 
 This is the single highest-signal county on the national heatmap (score 81) precisely because it combines every structural risk factor the pipeline tracks in one place: two large private-operator facilities (one IGSA-originated, one company-built) run by the same contractor, a sheriff already integrated into 287(g) JEM enforcement, and — newly confirmed here — explicit inclusion in GEO/ICE's national Detention Reengineering Initiative to convert leased/contracted capacity into ICE-owned turnkey facilities, which would insulate Montgomery's beds from state-level oversight and litigation exposure. Two in-custody deaths within a month at the same two facilities, one involving a detainee shuttled between both sites in his first week of custody, is a direct data point on medical-care conditions at exactly the facilities positioned for expanded, oversight-shielded federal ownership.
 
+## Update (December 2026)
+
+Per Immigrant Youth Texas, quoted in the Texas Tribune (Dec 15), more than 100 women at the Conroe center began a hunger strike on Dec 3, 2026. The Tribune could not independently confirm numbers; ICE denies any hunger strikes at the Texas facilities; GEO Group referred questions to ICE.
+
 ## Sources
 
 - [Montgomery Processing Center — ICE facility page](https://www.ice.gov/detain/detention-facilities/montgomery-processing-center)
@@ -57,3 +61,4 @@ This is the single highest-signal county on the national heatmap (score 81) prec
 - [The ICE Death You Won't Hear About Today — Andrew Free / Detention Kills (Jan 2026)](https://detentionkills.substack.com/p/the-ice-death-you-wont-hear-about)
 - [Illegal alien in ICE custody passes away at Houston-area hospital — ICE press release](https://www.ice.gov/news/releases/illegal-alien-ice-custody-passes-away-houston-area-hospital-after-being-admitted)
 - [2026 Montgomery ICE Processing Center, Conroe, TX — ODO inspection notice, Apr. 28-30, 2026 (ICE)](https://www.ice.gov/node/69907)
+- [Texas Tribune via KSAT: Detainees report hunger strikes at four Texas ICE facilities (Dec 15, 2026)](https://www.ksat.com/news/texas/2026/12/15/detainees-report-hunger-strikes-at-four-texas-ice-facilities-over-living-conditions/)

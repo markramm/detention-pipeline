@@ -21,7 +21,7 @@ tags:
 - state-capacity-reengineering
 research_status: working
 fips: '04021'
-last_researched: "2026-10-14"
+last_researched: "2026-12-15"
 ---
 
 # Florence Service Processing Center — Pinal County, Arizona
@@ -43,6 +43,12 @@ Florence is in Pinal County, home of the [[eloy-detention-center-pinal-az]] clus
 - The USAspending record says "Florence, AZ" but does not name the Florence Service Processing Center; the 400-bed scope comes from the solicitation quoted by Copper Courier.
 - KJZZ's headline refers to "federal land"; the fetched page text did not say what land the Florence work occupies.
 
+## Update (December 2026)
+
+- **ODO inspection (Sept 15-17, 2026):** ICE's Office of Detention Oversight found **19 deficiencies across seven of 29 standards**, up from three in Feb 2025, and wrote the compliance trend "trended downward" and the earlier corrective plan "may not have been effective." Examples: 10 of 25 new arrivals got intake health screenings 48 to 120 hours after arrival instead of within 12; none of 25 files had a signed Form I-203 order. ICE's statement to ABC15: "Acceptable/Adequate," a passing rating, with a corrective action plan. Read in the report itself (hosted by Project Salt Box) and ABC15.
+- **Capacity (ICE's answers to vendors):** 712 beds (320 staging, 392 detention) against a Jan-Oct 2026 average population of 772.
+- **Contracts:** Akima Global Services LLC operates under 70CDCR20D00000004 (USAspending). ICE's Nov 2026 RFI puts Florence in a bundled re-bid with Port Isabel and El Paso ([[ice-spc-comprehensive-detention-services-rfi-2026]]). ICE signed a $1.2 billion-ceiling construction IDIQ for Florence with GardaWorld Federal Services on Sept 20, 2026 (70CMSW26D00000014, $0 obligated), and in June hired First American Title, no competition, to handle land purchases at Florence, Batavia and Krome (Project Salt Box).
+
 ## Sources
 
 - [USAspending: IDIQ 70CMSW26D00000014, GardaWorld Federal Services, Florence AZ ($1.2B ceiling)](https://www.usaspending.gov/award/CONT_IDV_70CMSW26D00000014_7012)
@@ -52,3 +58,7 @@ Florence is in Pinal County, home of the [[eloy-detention-center-pinal-az]] clus
 - [KJZZ: ICE has a billion-dollar plan to expand detention in Arizona on federal land (Sep 24, 2026)](https://www.kjzz.org/the-show/2026-09-24/ice-has-a-billion-dollar-plan-to-expand-detention-in-arizona-on-federal-land)
 - [KTAR: AZ Dems question $1.2B contract to expand Florence immigration detention facilities (Oct 13, 2026)](https://ktar.com/immigration/az-democrats-answers-florence-immigration-detention-facilities-expansion-contract)
 - [Arizona Daily Star: Measles outbreak confirmed at Arizona immigration detention center (Jul 8, 2026)](https://tucson.com/news/local/border/article_da781d44-2860-431e-98ec-d245778d931e.html)
+- [ABC15: Records: Florence ICE detention facility compliance 'trended downward' (Dec 2026)](https://www.abc15.com/news/local-news/investigations/records-florence-ice-detention-facility-compliance-trended-downward)
+- [ICE ODO inspection, Florence SPC, Sept 15-17, 2026 (hosted by Project Salt Box)](https://www.projectsaltbox.com/api/v1/file/a1dbc019-2b5b-4947-9fa1-46797a21138d.pdf)
+- [Project Salt Box: ICE answers vendor questions on three detention contracts (Dec 15, 2026)](https://www.projectsaltbox.com/p/update-ice-answers-vendor-questions)
+- [USAspending: GardaWorld SACC IDV 70CMSW26D00000014, Florence (signed Sept 20, 2026)](https://www.usaspending.gov/award/CONT_IDV_70CMSW26D00000014_7012)

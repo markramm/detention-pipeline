@@ -98,6 +98,13 @@ While the press release for *Arizona v. Mullin* did not explicitly cite the Hurs
 - **Stop-work order was lifted.** Project Saltbox (May 21, 2026) reports that after ICE issued the stop-work order "A day before the state announced its lawsuit," "Two weeks later, the agency lifted that order," and GardaWorld job postings followed ("we are currently building a pipeline for this role, with an expected start date of later this year").
 - **GardaWorld gets a second Arizona contract.** On Sep 20, 2026 ICE signed a construction IDIQ with GardaWorld Federal Services for Florence (Pinal County), with a $1.2 billion ceiling and $10,000 obligated so far ([USAspending](https://www.usaspending.gov/award/CONT_IDV_70CMSW26D00000014_7012)); reporting from Sep 22-25 sourced it to Project Salt Box, and KJZZ notes it is "the same company that was to retrofit the Surprise warehouse." See [[florence-service-processing-center-pinal-az]]. On Oct 6, 2026 Reps. Stanton, Ansari and Grijalva wrote to GardaWorld's president asking about its qualifications "to manage both projects," its role in the Surprise environmental review, and the structural and code assessments for the Surprise warehouse (KTAR, Oct 13, 2026).
 
+## Update (December 2026): draft environmental assessment and comments
+
+- **Draft EA (published Nov 9, 2026):** DHS released a draft environmental assessment with a draft mitigated finding of no significant impact and opened a 30-day comment period that closed Dec 9 (AZPM, KJZZ). It describes up to 1,500 detainees and more than 670 ICE officers and contractors and says water demand would "substantially increase." AZPM reports it does not explicitly mention the nearby chemical storage facility, and that **GardaWorld, the contractor that would run the site, participated in preparing the assessment**. Per KJZZ, DHS could pay Surprise over $8 million for water infrastructure (draft report).
+- **Mayes comments (Dec 2026):** Attorney General Kris Mayes told DHS the drafts are "grossly deficient" and asked it to abandon the plan; she says the lawsuit remains in effect (KJZZ, Dec 10).
+- **City comments:** Surprise told DHS it "is not in a position to absorb the substantial costs and staffing demands" and DHS should not assume city resources (KJZZ).
+- **Next:** DHS says it will issue a final EA after the comment period. Separately, USA TODAY (Dec 4, via Immigration Analytics) reports the $313M GardaWorld retrofit-and-operate award was signed March 6, 2026 and the project remains paused.
+
 ## Sources
 
 - [AZ AG Press Release: Mayes Sues to Block Proposed ICE Detention Facility in Surprise (April 24, 2026)](https://www.azag.gov/press-release/attorney-general-mayes-sues-block-proposed-ice-detention-facility-surprise)
@@ -121,3 +128,6 @@ While the press release for *Arizona v. Mullin* did not explicitly cite the Hurs
 - [Project Saltbox: GardaWorld Accelerates Hiring at Surprise Warehouse Despite Pending State Lawsuit (May 21, 2026)](https://www.projectsaltbox.com/p/gardaworld-accelerates-hiring-at)
 - [KJZZ: ICE has a billion-dollar plan to expand detention in Arizona on federal land (Sep 24, 2026)](https://www.kjzz.org/the-show/2026-09-24/ice-has-a-billion-dollar-plan-to-expand-detention-in-arizona-on-federal-land)
 - [KTAR: AZ Dems question $1.2B contract to expand Florence immigration detention facilities (Oct 13, 2026)](https://ktar.com/immigration/az-democrats-answers-florence-immigration-detention-facilities-expansion-contract)
+- [KJZZ: Mayes says ICE's draft assessment for Surprise detention facility is 'grossly deficient' (Dec 10, 2026)](https://www.kjzz.org/fronteras-desk/2026-12-10/mayes-says-ices-draft-assessment-of-impacts-for-surprise-detention-facility-is-grossly-deficient)
+- [AZPM: Feds release draft assessment on Surprise detention center, public has until Dec. 9 to weigh in (Nov 16, 2026)](https://www.azpm.org/border/2026-11-16/feds-release-draft-assessment-on-surprise-detention-center-public-has-until-dec-9-to-weigh-in)
+- [Immigration Analytics: GardaWorld ICE contracts (Dec 4, 2026), summarizing USA TODAY](https://immigration-analytics.com/2026/12/04/gardaworld-ice-contracts/)

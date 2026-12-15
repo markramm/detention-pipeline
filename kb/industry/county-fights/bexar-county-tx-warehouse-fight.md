@@ -11,7 +11,7 @@ outcome: "UPDATE (Nov 12, 2026): City of San Antonio sued DHS/ICE under NEPA and
 importance: 8
 tags: [warehouse-conversion, commissioners-court, community-opposition, legal-challenge, environmental-law, nepa, moratorium, student-protest, texas, san-antonio, east-side, hurson-precedent, trump-v-casa, jurisdictional-limits, moving-forward]
 research_status: working
-last_researched: "2026-11-12"
+last_researched: "2026-12-15"
 last_news_check: "2026-11-12"
 ---
 
@@ -99,6 +99,10 @@ Oct 2, 2026: Mayor Gina Ortiz Jones backed legal action to halt renovation of th
 - **Oct 22, 2026 (filed, ordered):** The city filed an unopposed motion to vacate that order, stating the parties were "negotiating a stipulation that would obviate the need for immediate emergency relief." Judge Pulliam granted it by text order the same day, holding the request for injunctive relief in abeyance and ordering a status update by **noon on Nov 30, 2026**. Defendants' counsel appeared Oct 21 (ECF 13); the summons was returned executed Oct 27 (ECF 15). No other substantive filing appears on the docket as of Nov 9, 2026.
 - **Nov 9, 2026 (reported):** On Texas Public Radio's The Source, Mayor Jones said "DHS has said that they will comply and do an environmental review, and so that was the whole crux of the case." The San Antonio Report noted that court filings do not give the terms of any agreement and that it is unclear whether federal officials agreed to suspend renovations while the review is done. DHS did not respond to the paper's requests for comment. Jones said the city could take more legal action if DHS does not follow through. No stipulation or order had been filed on the docket as of Nov 12, 2026.
 
+## Update (December 2026): case stayed for the environmental assessment
+
+GSM News (Dec 1; secondary, citing the court) reports Magistrate Judge Henry Bemporad stayed *City of San Antonio v. Mullin*, No. 5:26-cv-06542, on Nov 30 so DHS can complete an environmental assessment, with a second joint status report due Jan 15, 2027. I could not open the CourtListener docket to confirm the order text.
+
 ## Sources
 
 - [ICE protesters pack Bexar County Commissioners Court — TPR (Mar 10, 2026)](https://www.tpr.org/news/2026-03-10/ice-protesters-pack-bexar-county-commissioners-court)
@@ -125,3 +129,4 @@ Oct 2, 2026: Mayor Gina Ortiz Jones backed legal action to halt renovation of th
 - [CourtListener docket: City of San Antonio v. Mullin, 5:26-cv-06542 (W.D. Tex.)](https://www.courtlistener.com/docket/74952112/city-of-san-antonio-v-mullin/)
 - [Complaint, ECF 1, City of San Antonio v. Mullin (filed Oct 13, 2026)](https://storage.courtlistener.com/recap/gov.uscourts.txwd.1172938659/gov.uscourts.txwd.1172938659.1.0.pdf)
 - [San Antonio Report: Mayor says feds agree to environmental review of planned ICE detention facility (Nov 9, 2026)](https://sanantonioreport.org/mayor-jones-dhs-environmental-review-ice-detention-lawsuit-san-antonio/)
+- [GSM News: Federal judge pauses San Antonio lawsuit over planned ICE detention facility for environmental review (Dec 1, 2026)](https://gsmglobalnews.com/article/d20261201-gapcity-saice1.html)

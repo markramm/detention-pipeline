@@ -26,7 +26,7 @@ tags:
 - community-opposition
 - congressional-opposition
 research_status: working
-last_researched: 2026-11-12
+last_researched: "2026-12-15"
 ---
 
 # Marana ICE Detention Center — MTC's Former State Prison Conversion
@@ -98,6 +98,12 @@ Immigration attorney Daniela Ugaz of Pima Resists I.C.E. stated: "There is no wa
 - **Town business license (Oct 28, 2026, letter; reported Nov 10):** MTC applied on Oct 1, 2026 for a Marana business license to "Operate Marana Detention Facility." In an Oct 28 letter, Marana's license inspector asked MTC for a written explanation of an "apparent inconsistency" between state records, which reference three allegations of sexual misconduct at the prison in 2022 and 2023, and the facility's PREA audit certified in December 2023, which recorded none. The letter says the town is looking into whether MTC "made a material false statement," which the town code lists as a ground for denial. The assistant town manager told LOOKOUT and The Intercept the application "remains under review, and no final determination has been made." MTC did not respond to the outlets' requests. A license is one of the few local levers (LOOKOUT/The Intercept, Nov 10, 2026).
 - **Opened?** No report of a first detainee arrival or an opening date was found as of Nov 12, 2026. The 60-day window from Sept 29 ends about Nov 28.
 
+## Update (December 2026): NEPA suit filed; no opening date
+
+- **Business license:** per AZ Luminaria, Marana approved MTC's business license in November 2026, "clearing the last bureaucratic hurdle"; the complaint says MTC had projected a Dec. 1 opening.
+- **PRICE lawsuit (filed Wed. Dec 2, 2026, federal court):** Pima Resists ICE, represented by attorney Perrin W. de Jong, asks a judge to block the facility from operating until ICE completes review under the National Environmental Policy Act. It alleges no one studied disease spread (TB, measles, COVID), air pollution from traffic and diesel generators, groundwater sourcing or endangered species. The complaint was filed soon after a federal judge in Colorado halted a state prison's conversion for lack of environmental review (per AZ Luminaria; not independently checked). ICE's spokesperson did not address the environmental claims and said ICE has a contract with MTC.
+- **Opening:** KVOA reported Dec 1-2 that MTC says no official opening date has been set. Capacity remains 775 beds per MTC, against 513 as a state prison.
+
 ## Sources
 
 - [AZ Mirror: ICE plans to reopen Marana private prison as 513-bed immigration detention center (Feb 27, 2026)](https://azmirror.com/2026/02/27/ice-plans-to-reopen-marana-private-prison-as-513-bed-immigration-detention-center/)
@@ -115,3 +121,5 @@ Immigration attorney Daniela Ugaz of Pima Resists I.C.E. stated: "There is no wa
 - [AZ Luminaria: MTC says it will open ICE detention center in Marana within 60 days (Sept 30, 2026)](https://azluminaria.org/2026/09/30/mtc-says-it-will-open-ice-detention-center-in-marana-within-60-days/)
 - [AZPM: Prison firm signs contract with ICE for Marana detention facility (Sept 30, 2026; updated Oct 8)](https://news.azpm.org/p/news-articles/2026/9/30/231392-prison-firm-signs-contract-with-ice-for-marana-facility/)
 - [The Intercept / LOOKOUT: Arizona town's probe on sex abuse claims could block prison firm building new ICE camp (Nov 10, 2026)](https://theintercept.com/2026/11/10/arizona-ice-camp-mtc-sexual-abuse/)
+- [AZ Luminaria: Lawsuit says ICE skipped environmental review of Marana detention site (Dec 3, 2026)](https://azluminaria.org/2026/12/03/lawsuit-says-ice-skipped-environmental-review-of-marana-detention-site/)
+- [KVOA: Marana Detention Facility opening date remains up in the air (Dec 1-2, 2026)](https://www.kvoa.com/news/local/marana-detention-facility-opening-date-remains-up-in-the-air/article_202a96a3-da68-42a5-a2d0-caf2f3d0258d.html)

@@ -24,7 +24,7 @@ tags:
   - ahtna
   - texas
 research_status: working
-last_researched: "2026-05-27"
+last_researched: "2026-12-15"
 last_news_check: "2026-05-27"
 ---
 
@@ -60,6 +60,12 @@ Port Isabel is one of the oldest and largest ICE-owned detention facilities in T
 
 Cameron County (pop. >100k) is subject to **Texas SB 8**, requiring counties over 100,000 to enter 287(g) agreements by **Dec 1, 2026** under threat of suit by the state attorney general. Port Isabel anchors federal detention in the county independent of that local-cooperation mandate.
 
+## Update (December 2026)
+
+**Operator correction.** USAspending shows the current guard, food and local-transportation contract (70CDCR22D00000002, period ending Nov 30, 2027, ceiling about $250.1M) is held by **Akima Infrastructure Protection LLC**, not Ahtna as listed above.
+
+**Re-bid and expansion.** ICE's own answers to vendors say Port Isabel is rated for 1,175 and "daily average at capacity." It is in the Nov 2026 RFI that bundles Port Isabel, El Paso and Florence ([[ice-spc-comprehensive-detention-services-rfi-2026]]). On Sept 21, 2026 ICE issued Burrow Global JV LLC a task order of **$21,425,669.50** to design and build a Secure Housing Unit here (70CMSW26FR0000082); Project Salt Box reports the plans show a 26-cell building and that Port Isabel was the only unit ICE called funded. Credit: Project Salt Box.
+
 ## Sources
 
 - [ICE: Port Isabel Service Processing Center facility page](https://www.ice.gov/detain/detention-facilities/port-isabel-service-processing-center)
@@ -69,3 +75,6 @@ Cameron County (pop. >100k) is subject to **Texas SB 8**, requiring counties ove
 - [WOLA: U.S.-Mexico Border Update — detention deaths, December data (Jan 2026)](https://www.wola.org/2026/01/u-s-mexico-border-update-detention-deaths-dhs-appropriations-ice-warrants-december-data/)
 - [HSToday: OIG inspection finds violations of detention standards at Port Isabel SPC](https://www.hstoday.us/subject-matter-areas/customs-immigration/oig-inspection-finds-violations-of-detention-standards-at-ices-port-isabel-service-processing-center/)
 - [Global Detention Project: Port Isabel Service Processing Center](https://www.globaldetentionproject.org/countries/americas/united-states/detention-centres/648/port-isabel-service-processing-center-port-isabel-detention-center)
+- [Project Salt Box: ICE answers vendor questions on three detention contracts (Dec 15, 2026)](https://www.projectsaltbox.com/p/update-ice-answers-vendor-questions)
+- [USAspending: Port Isabel IDV 70CDCR22D00000002 (Akima Infrastructure Protection)](https://www.usaspending.gov/award/CONT_IDV_70CDCR22D00000002_7012)
+- [USAspending: Burrow Global JV task order 70CMSW26FR0000082](https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000082_7012_70CMSW26D00000009_7012)

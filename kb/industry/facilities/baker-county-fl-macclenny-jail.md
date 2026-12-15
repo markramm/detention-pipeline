@@ -14,7 +14,7 @@ importance: 8
 tags: [county-jail, igsa, florida, aclu-litigation, conditions-abuse, solitary-confinement, sheriff-led, deportation-depot-adjacent]
 research_status: working
 fips: '12003'
-last_researched: "2026-07-03"
+last_researched: "2026-12-15"
 ---
 
 # Baker County Detention Center (Macclenny) — Long-Running ICE IGSA County Jail
@@ -40,6 +40,10 @@ The Baker County Detention Center in Macclenny, Florida is a **separate facility
 
 This is the clearest documented case in the Baker County signal set of the conditions-abuse pattern that recurs across IGSA county-jail ICE contracts nationally: a small rural sheriff's office holds a decades-old federal detention contract with minimal public oversight, an under-resourced/subcontracted medical apparatus (Armor), and a complaint volume wildly disproportionate to the facility's size, while remaining structurally difficult to dislodge because the county has years of contractual and budgetary dependency on the federal per-diem revenue. It also demonstrates that a county's detention pipeline exposure is not fully captured by looking only at the newest, most publicized facility (Deportation Depot) — the older, quieter IGSA contract can carry equal or greater documented harm.
 
+## Update (December 2026)
+
+The Florida Trib (Dec 3, 2026; also run by WLRN) interviewed seven women who described their time at the Macclenny jail, including a month in solitary and an alleged beating by guards that an incident report attributes to the detainee becoming violent. The piece reports county budget documents showing ICE provided roughly **$7.2 million of the Baker County Corrections Management Corporation's budgeted $16.8 million in revenue** (August 2025), and quotes ACLU of Florida's 2025 federal suit against Sheriff Rhoden tallying 55 complaints of punitive solitary, 25 of excessive force and 129 of denied medical care. It also reports DHS's civil-rights office fell from about 147 employees to fewer than 40 per court records. The Trib's DHS OIG citation (a 2021 visit finding "serious problems" with force, segregation and language access) is a prior inspection, not a new one. State Board of Immigration Enforcement agenda (WCJB, Dec 15): about $92,000 recommended for the Baker County Sheriff's Office.
+
 ## Sources
 
 - [CRCL Complaint - Baker County Detention Center — ACLU of Florida](https://www.aclufl.org/en/crcl-complaint-baker-county-detention-center)
@@ -52,3 +56,5 @@ This is the clearest documented case in the Baker County signal set of the condi
 - [DROIGSA-09-0038: Baker County Sheriff's Department IGSA – Macclenny, FL — ICE.gov contract documents](https://www.ice.gov/node/62279)
 - [Baker County Sheriff's Office under state investigation; 8th District State Attorney recuses himself — First Coast News](https://www.firstcoastnews.com/article/news/local/baker-county-sheriffs-office-florida-under-state-investigation-8th-district-state-attorney-recuses-himself/77-8e781456-e8de-4800-a382-0a179b8cba88)
 - [Baker County sheriff responds to FDLE investigation into sheriff's office — First Coast News](https://www.firstcoastnews.com/article/news/local/baker-county-sheriff-responds-fdle-investigation-sheriffs-office/77-8dfa0c98-d73a-4e71-8945-47513fb197a5)
+- [Florida Trib: For years, allegations of abuse have swirled around a rural Florida ICE detention center (Dec 3, 2026)](https://floridatrib.org/2026/12/03/for-years-allegations-of-abuse-have-swirled-around-a-rural-florida-ice-detention-center/)
+- [WCJB: State Board of Immigration Enforcement to review funding requests by NCFL agencies (Dec 15, 2026)](https://www.wcjb.com/2026/12/15/state-board-immigration-enforcement-review-funding-requests-made-by-ncfl-law-enforcement-agencies/)
