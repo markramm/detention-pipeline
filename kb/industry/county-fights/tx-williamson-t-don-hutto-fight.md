@@ -21,7 +21,7 @@ tags:
   - texas
   - mega-detention
 research_status: working
-last_researched: "2026-11-13"
+last_researched: "2026-12-15"
 last_news_check: "2026-11-13"
 ---
 
@@ -65,6 +65,10 @@ Williamson County (pop. >100k) is subject to **Texas SB 8**, which requires coun
 - **Texas Observer "three new 10-year contracts":** The Observer piece describing ICE pursuing three new 10-year private Texas contracts that could include Hutto (South Texas Detention Complex, Hutto, Houston Processing Center) could not be opened (site blocked automated access). Detention Watch Network's Aug 10, 2020 release, which was opened, reports the Hutto and South Texas awards in August 2020, so that solicitation appears to date from 2020, not 2026. It is not evidence of a new 2026 Hutto contract and has not been added as one.
 - **Guardian investigation (Oct 31, 2026):** A Davis Vanguard report, found in search results, attributes to the Guardian an Oct 31, 2026 investigation based on handwritten testimony from men held at Hutto. Neither the Guardian article nor the Davis Vanguard page could be opened (403 and security check), so no allegation or figure from it is stated here. Pending: open the Guardian article.
 
+## Update (December 15, 2026): hunger strike reported
+
+The Texas Tribune (Dec 15) lists the T. Don Hutto Detention Center in Taylor among four Texas facilities where advocates say detainees have participated in hunger strikes (with Pearsall, El Paso and Conroe). The Tribune gave no Hutto-specific count and could not confirm numbers; ICE denies any hunger strikes.
+
 ## Sources
 
 - [Detention Watch Network: Two notorious Texas detention centers receive new 10-year ICE contracts (Aug 10, 2020)](https://www.detentionwatchnetwork.org/pressroom/releases/2020/two-notorious-texas-detention-centers-receive-new-10-year-ice-contracts)
@@ -75,3 +79,4 @@ Williamson County (pop. >100k) is subject to **Texas SB 8**, which requires coun
 - [CoreCivic: T. Don Hutto Detention Center](https://www.corecivic.com/facilities/t-don-hutto-detention-center)
 - [Texas Observer: Williamson County votes to end contract with detention facility holding separated mothers](https://www.texasobserver.org/williamson-county-votes-to-end-contract-with-detention-facility-holding-separated-mothers/)
 - [CBS Austin: Texas counties face deadline to join ICE partnership under SB 8 (2026)](https://cbsaustin.com/news/local/texas-counties-face-deadline-to-join-ice-partnership-under-new-state-law)
+- [Texas Tribune via KSAT: Detainees report hunger strikes at four Texas ICE facilities (Dec 15, 2026)](https://www.ksat.com/news/texas/2026/12/15/detainees-report-hunger-strikes-at-four-texas-ice-facilities-over-living-conditions/)

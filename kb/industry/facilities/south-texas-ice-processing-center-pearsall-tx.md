@@ -22,7 +22,7 @@ tags:
   - i-35-corridor
   - mega-detention
 research_status: working
-last_researched: "2026-05-27"
+last_researched: "2026-12-15"
 last_news_check: "2026-05-27"
 ---
 
@@ -58,6 +58,10 @@ STIPC is a high-volume removal-pipeline facility that has drawn a "growing choru
 - Pearsall appears on internal ICE planning documents listing camps and processing sites across Texas (El Paso, Port Isabel, Pearland, Dilley, Hutto), part of the agency's 2025-2026 push to roughly double national bed capacity.
 - Frio County, with population under 100,000, is below the **SB 8** mandatory-287(g) threshold (counties >100k must enter 287(g) agreements by Dec 1, 2026), but it hosts one of the state's largest dedicated detention footprints regardless.
 
+## Update (December 2026): hunger strike alleged, ICE denies
+
+Texas Public Radio reported Dec 9-10, 2026 that detainees said by phone they began refusing meals on Dec 8-9, with one estimating up to 600 people across six dormitories; TPR could not verify numbers. Detainees described worms in food, discolored water, and months to years of detention; nearly 100 men in one dorm signed a letter to Sen.-elect James Talarico and Gov.-elect Gina Hinojosa. ICE said "There are no hunger strikes at these facilities" and called the conditions allegations false; GEO Group, the operator, "strongly refutes" them and referred questions to ICE. Detention Watch Network estimates 1,000 people nationally took part in hunger strikes since late November. Counts are detainee-reported.
+
 ## Sources
 
 - [ICE: South Texas ICE Processing Center facility page](https://www.ice.gov/detain/detention-facilities/south-texas-ice-processing-center)
@@ -67,3 +71,5 @@ STIPC is a high-volume removal-pipeline facility that has drawn a "growing choru
 - [ICE: 2026 STIPC inspection (Feb 10-12, 2026)](https://www.ice.gov/node/69684)
 - [Texas Tribune: What you need to know about Texas ICE detention deaths (Feb 19, 2026)](https://www.texastribune.org/2026/02/19/ice-detention-deaths-texas-east-montana-dilley-campos/)
 - [DHS OIG: Violations of Detention Standards at STIPC (2022 baseline)](https://www.oig.dhs.gov/sites/default/files/assets/2022-04/OIG-22-40-Apr22.pdf)
+- [Texas Tribune via KSAT: Detainees report hunger strikes at four Texas ICE facilities (Dec 15, 2026)](https://www.ksat.com/news/texas/2026/12/15/detainees-report-hunger-strikes-at-four-texas-ice-facilities-over-living-conditions/)
+- [Texas Public Radio: Detainees at Pearsall immigration detention center say they are on hunger strike. ICE denies protest (Dec 9, 2026)](https://www.tpr.org/border-immigration/2026-12-09/detainees-at-pearsall-immigration-detention-center-say-they-are-on-hunger-strike-ice-denies-protest)

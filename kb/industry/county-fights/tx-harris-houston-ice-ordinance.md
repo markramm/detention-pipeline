@@ -22,7 +22,7 @@ tags:
   - 287g
   - texas
 research_status: working
-last_researched: "2026-10-14"
+last_researched: "2026-12-15"
 last_news_check: "2026-10-14"
 ---
 
@@ -67,6 +67,10 @@ Harris County — the county government, distinct from the City of Houston — f
 
 No Harris County 287(g) agreement was confirmed in sources fetched. A February 2026 law-firm post states "Harris County does not currently have a 287(g) agreement." The Texas Tribune (May 13, 2026) reported "sheriffs in El Paso, Bexar and Harris counties have started negotiating or finalized an agreement with ICE" but "Information for El Paso and Harris counties was not yet available." Dec 1, 2026 SB8 deadline remains; in the Dallas dispute Paxton opened an investigation in May and Dallas Sheriff Brown replied the law gives her until Dec. 1.
 
+## Update (December 2026): Harris signs the minimum 287(g) model
+
+Houston Public Media reported Dec 4, 2026 that Harris County executed a 287(g) agreement before SB 8's Dec 1 deadline, choosing the lowest-compliance Warrant Service Officer model (deputies trained to serve ICE administrative warrants on jail inmates). It takes effect in July 2027. The same report says 1,034 people in the jail were held on ICE detainers on the Friday it ran, the county spent $4.1 million in October to house about 1,600 people on detainers (per a state report), and the jail already outsources more than 900 inmates to private facilities. Galveston County alone among nearby counties chose the broad Task Force Model. This closes the "Harris unconfirmed" item in the October update.
+
 ## Sources
 
 - [Houston Public Media: Council revises HPD-ICE policy after governor threat (Apr 22, 2026)](https://www.houstonpublicmedia.org/articles/news/city-of-houston/2026/04/22/549776/ice-houston-police-policy-revised-city-council-whitmire-abbott/)
@@ -79,3 +83,4 @@ No Harris County 287(g) agreement was confirmed in sources fetched. A February 2
 - [Houston Public Media: Harris County commissioner directs county attorney to develop ICE coordination guidelines (Apr 17, 2026)](https://www.houstonpublicmedia.org/articles/news/harris-county/2026/04/17/549357/harris-county-commissioner-directs-county-attorney-to-develop-ice-coordination-guidelines/)
 - [Texas Tribune: Paxton demands Dallas County sheriff enter ICE agreement (May 13, 2026)](https://www.texastribune.org/2026/05/13/texas-ice-agreement-paxton-dallas-county-sheriff-investigation/)
 - [Chris Hammond Law: Which Houston-area counties have signed agreements (Feb 19, 2026)](https://chrishammondlaw.com/blog/which-houston-area-counties-have-signed-agreements-to-cooperate-with-ice/)
+- [Houston Public Media: Harris County enters agreement with ICE to serve administrative immigration warrants on jail inmates (Dec 4, 2026)](https://www.houstonpublicmedia.org/articles/news/harris-county/2026/12/04/568275/harris-county-pens-agreement-with-ice-to-serve-administrative-immigration-warrants-on-jail-inmates/)

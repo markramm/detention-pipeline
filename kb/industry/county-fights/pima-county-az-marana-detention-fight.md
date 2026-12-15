@@ -30,7 +30,7 @@ tags:
 - mtc
 - ice-facility
 research_status: working
-last_researched: 2026-11-12
+last_researched: "2026-12-15"
 ---
 
 # Pima County: The Fight Against the Marana ICE Detention Center
@@ -114,6 +114,12 @@ Marana is a test of whether coordinated local opposition — from county supervi
 - **Town license review (Oct. 28 letter, reported Nov. 10, 2026):** Marana's license inspector asked MTC to explain a gap between state records of three sexual-misconduct allegations at the prison in 2022-2023 and its 2023 PREA audit, which recorded none, as part of review of MTC's Oct. 1 business license application; the assistant town manager said no final determination had been made (The Intercept/LOOKOUT, Nov. 10, 2026). See [[marana-ice-detention-center-az]].
 - **Status as of Nov. 12, 2026:** no report of a first detainee arrival or opening date was found.
 
+## Update (December 2026): the fight moves to federal court
+
+- **Business license:** per AZ Luminaria, Marana approved MTC's business license in November 2026, "clearing the last bureaucratic hurdle"; the complaint says MTC had projected a Dec. 1 opening.
+- **PRICE lawsuit (filed Wed. Dec 2, 2026, federal court):** Pima Resists ICE, represented by attorney Perrin W. de Jong, asks a judge to block the facility from operating until ICE completes review under the National Environmental Policy Act. It alleges no one studied disease spread (TB, measles, COVID), air pollution from traffic and diesel generators, groundwater sourcing or endangered species. The complaint was filed soon after a federal judge in Colorado halted a state prison's conversion for lack of environmental review (per AZ Luminaria; not independently checked). ICE's spokesperson did not address the environmental claims and said ICE has a contract with MTC.
+- **Opening:** KVOA reported Dec 1-2 that MTC says no official opening date has been set. Capacity remains 775 beds per MTC, against 513 as a state prison.
+
 ## Sources
 
 - [AZ Luminaria: Supervisors move to block ICE use of county property, ban federal agents wearing masks (Feb 3, 2026)](https://azluminaria.org/2026/02/03/supervisors-move-to-block-ice-use-of-county-property-ban-federal-agents-wearing-masks/)
@@ -131,3 +137,5 @@ Marana is a test of whether coordinated local opposition — from county supervi
 - [KJZZ: Pima County can restrict ICE activity on its property, Arizona AG says (May 6, 2026)](https://www.kjzz.org/politics/2026-05-06/pima-county-can-restrict-ice-activity-on-its-property-arizona-ag-says)
 - [The Intercept / LOOKOUT: Arizona town's probe on sex abuse claims could block prison firm building new ICE camp (Nov 10, 2026)](https://theintercept.com/2026/11/10/arizona-ice-camp-mtc-sexual-abuse/)
 - [AZFamily: Contract signed to open new Marana ICE facility (Sept. 30, 2026)](https://azfamily.com/2026/10/01/contract-signed-open-new-marana-ice-facility)
+- [AZ Luminaria: Lawsuit says ICE skipped environmental review of Marana detention site (Dec 3, 2026)](https://azluminaria.org/2026/12/03/lawsuit-says-ice-skipped-environmental-review-of-marana-detention-site/)
+- [KVOA: Marana Detention Facility opening date remains up in the air (Dec 1-2, 2026)](https://www.kvoa.com/news/local/marana-detention-facility-opening-date-remains-up-in-the-air/article_202a96a3-da68-42a5-a2d0-caf2f3d0258d.html)

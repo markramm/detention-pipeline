@@ -14,7 +14,7 @@ tags:
 - florida
 - martin-county
 research_status: working
-last_researched: "2026-04-13"
+last_researched: "2026-12-15"
 ---
 
 # Martin County FL: ICE Enforcement Hub (2025-2026)
@@ -56,8 +56,14 @@ Indiantown, an unincorporated agricultural community in western Martin County wi
 - Historical avg daily ICE pop: 5 (Vera data, pre-surge)
 - Current population likely significantly higher given 400+ arrests
 
+## Update (December 2026): Martin County Jail holds children
+
+The Marshall Project reported Dec 5, 2026 (as summarized by IBTimes UK; the original was behind a bot check) that ICE has sent teenagers as young as 14 to the **Martin County Jail** in Stuart since June 2026. Lawyers know of at least 10, held up to five months, most arrested outside Florida (Texas, Illinois, Oklahoma, Nebraska). Court filings describe 23 hours a day in a pod, a few hours of worksheets a week and teens paying commissary prices for underwear. Plaintiffs' counsel in the Flores case (now Flores v. Blanche, C.D. Cal.) moved to bar the placements, calling it the first use of an adult jail for minors since the 1997 settlement they know of; a DOJ lawyer wrote the jail "is suitable"; the Sheriff's Office cites state law and its IGSA. The motion is set for **Jan 8, 2027**. The allegations are untested in court.
+
 ## Sources
 
 - CBS12: Martin County Sheriff receives $738K grant for enforcement equipment (2025/12/17)
 - WPTV: ICE operations on the Treasure Coast
 - CBS12: ICE raids in Martin County
+- [The Marshall Project: In Florida, ICE Is Detaining Children in an Adult Jail (Dec 5, 2026)](https://www.themarshallproject.org/2026/12/05/florida-ice-child-jail-court)
+- [IBTimes UK: ICE Sends Children as Young as 14 to an Adult Jail (Dec 2026)](https://www.ibtimes.co.uk/teenagers-ice-detention-florida-adult-jail-1837430)

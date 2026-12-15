@@ -85,6 +85,10 @@ The Douglas Building site has VOC-contaminated groundwater monitored by FDEP for
 - Sheriff claiming outsiders ("from other areas around us") don't represent the county
 - Opponents using FOIA/public records, environmental data, protest, and national media attention
 
+## Update (December 2026)
+
+No new vote or lease on the Douglas Building turned up in December searches. What did surface: the State Board of Immigration Enforcement's Tuesday (Dec 15) agenda recommends approving **over $675,000 for the Bradford County Sheriff's Office** (WCJB, Dec 15), with Suwannee County slated for about $238,000 covering "equipment, ICE detention beds, and employee bonuses." The WCJB item does not say what the Bradford money is for, so it is not evidence about the Douglas proposal.
+
 ## Sources
 
 - [The RAMM: The Blueprint for America's Detention Camps (Apr 6, 2026)](https://theramm.substack.com)
@@ -106,3 +110,4 @@ The Douglas Building site has VOC-contaminated groundwater monitored by FDEP for
 - [WUSF: Florida's 'Alligator Alcatraz' immigration detention center has closed, governor says (June 25, 2026)](https://www.wusf.org/politics-issues/2026-06-25/florida-alligator-alcatraz-immigration-detention-center-has-closed-governor-says)
 - [NPR: All detainees from immigration facility 'Alligator Alcatraz' have been transferred (June 18, 2026)](https://www.npr.org/2026/06/18/nx-s1-5862592/detainees-alligator-alcatraz-transferred)
 - See [FL statewide ICE 287(g) non-disclosure directive entry (May 2026)](/entry/fl-statewide-ice-287g-non-disclosure-directive-april-may-2026/)
+- [WCJB: State Board of Immigration Enforcement to review funding requests made by NCFL law enforcement agencies (Dec 15, 2026)](https://www.wcjb.com/2026/12/15/state-board-immigration-enforcement-review-funding-requests-made-by-ncfl-law-enforcement-agencies/)

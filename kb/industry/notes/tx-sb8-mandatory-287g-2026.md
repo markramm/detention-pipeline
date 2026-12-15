@@ -12,7 +12,7 @@ tags:
   - jail-enforcement-model
   - legislative
 research_status: working
-last_researched: "2026-07-03"
+last_researched: "2026-12-15"
 ---
 
 # Texas SB8: Statewide Mandatory 287(g)
@@ -35,6 +35,10 @@ Texas Senate Bill 8 (89th Legislature, companion HB 5580), passed in 2025, requi
 
 SB8 changes the analytic frame for every Texas county in the heatmap: after Dec 1, 2026, "does this county have 287(g)" stops being a meaningful differentiator between counties (nearly all will, by law) and the live questions become which *model* each sheriff chose (JEM/WSO/Task Force carry very different community-enforcement exposure) and whether a given sheriff sought the maximal Task Force model versus the minimal WSO model. Counties that already had voluntary agreements pre-SB8 (like Lubbock) demonstrate sustained institutional appetite for cooperation rather than mere legal compliance — a distinction worth flagging when scoring county risk going forward.
 
+## Update (December 2026): the Dec 1 deadline passes
+
+The Texas Tribune (Dec 1) reports SB 8's deadline for sheriffs of counties that run a jail, with a grant program and attorney general enforcement. The Texas Immigration Council's managing attorney said most Texas counties have signed at least one of the three models (Jail Enforcement, Task Force, Warrant Service Officer) and some might miss the deadline. Bexar's sheriff signed the Warrant Service model in October 2025; Harris signed the same model before the deadline ([[tx-harris-houston-ice-ordinance]]); Galveston chose the Task Force Model. Two San Antonio Democrats filed repeal bills (SB 99, HB 123) for the January session; Democrats will control the Texas House, Republicans the Senate (Tribune). KERA's update says Dallas County's sheriff signed Nov 20 (page blocked on fetch; taken from the search snippet).
+
 ## Sources
 
 - [SB8 Bill Summary — Texas Immigration Law Council (PDF)](https://txilc.org/wp-content/uploads/2025/04/SB8-89-1.pdf)
@@ -42,3 +46,5 @@ SB8 changes the analytic frame for every Texas county in the heatmap: after Dec 
 - [Sheriffs would be required to cooperate with immigration agents under bill approved by Senate — Texas Tribune (2025-04-01)](https://www.texastribune.org/2025/04/01/texas-senate-bill-8-vote-287g-agreements-sheriffs-ice/)
 - [Senate Bill 8 and 287(g) Agreements: Where Texas Stands Today — Texas Policy Research](https://www.texaspolicyresearch.com/senate-bill-8-and-287g-agreements-where-texas-stands-today/)
 - [Texas Commission on Jail Standards legislative memo (PDF)](https://www.tcjs.state.tx.us/wp-content/uploads/2025/08/TA_Memo-25-02_89R_Legislative_Session.pdf)
+- [Texas Tribune: Texas sheriffs hit deadline to partner with ICE under state law (Dec 1, 2026)](https://www.texastribune.org/2026/12/01/ice-texas-sheriffs-287g-immigration-enforcement/)
+- [Houston Public Media: Harris County 287(g) agreement (Dec 4, 2026)](https://www.houstonpublicmedia.org/articles/news/harris-county/2026/12/04/568275/harris-county-pens-agreement-with-ice-to-serve-administrative-immigration-warrants-on-jail-inmates/)
