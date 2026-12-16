@@ -1,14 +1,24 @@
 ---
 id: magnet-forensics-llc-70cmsd25p00000130
-title: MAGNET FORENSICS, LLC — 70CMSD25P00000130 (GA) $89,985
+title: 'MAGNET FORENSICS, LLC — 70CMSD25P00000130 (GA) $89,985'
 type: ice-contract
+state: 'GA'
+contractor: 'MAGNET FORENSICS, LLC'
+contractor_type: 'other'
+contract_class: 'other-ice'
+contract_value: '$89,985.00'
+contract_type: 'federal-contract'
+award_date: '2025-09-30'
+usaspending_id: '70CMSD25P00000130'
+source: 'USAspending.gov (award 70CMSD25P00000130)'
+signal_strength: 'weak'
+notes: 'THIS AWARD PROVIDES A GRAYKEY PREMIER SOFTWARE RENEWAL LICENSES FOR IOS AND ANDROID EXTRACTIONS OF ELECTRONIC DEVICES FOR LAW ENFORCEMENT INVESTIGATIONS, FOR ICE HOMELAND SECURITY INVESTIGATIONS DETROIT.'
 tags:
 - ice-contract
 - other
 - other-ice
 - ga
 importance: 5
-state: 'GA'
 ---
 
 ICE contract award.
