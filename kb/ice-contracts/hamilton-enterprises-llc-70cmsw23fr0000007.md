@@ -1,12 +1,12 @@
 ---
 id: hamilton-enterprises-llc-70cmsw23fr0000007
-title: 'HAMILTON ENTERPRISES, LLC — 70CMSW23FR0000007 (DC) $20,205,286'
+title: 'HAMILTON ENTERPRISES, LLC — 70CMSW23FR0000007 (DC) $20,645,608'
 type: ice-contract
 state: 'DC'
 contractor: 'HAMILTON ENTERPRISES, LLC'
 contractor_type: 'other'
 contract_class: 'other-ice'
-contract_value: '$20,205,286.01'
+contract_value: '$20,645,607.72'
 contract_type: 'federal-contract'
 award_date: '2023-01-01'
 usaspending_id: '70CMSW23FR0000007'
@@ -25,9 +25,9 @@ ICE contract award.
 
 Recipient: HAMILTON ENTERPRISES, LLC
 Award ID: 70CMSW23FR0000007
-Amount: $20,205,286.01
+Amount: $20,645,607.72
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: TASK ORDER FOR OCFO'S FINANCIAL STATEMENT REPORTING AND ANALYSIS SUPPORT SERVICES.
-Period: 2023-01-01 to 2026-12-31
+Period: 2023-01-01 to 2027-01-31
 Location: None, DC

@@ -7,9 +7,9 @@ agency: 'CNMI Department of Corrections'
 agency_type: 'State Agency'
 model: 'JEM'
 signed_date: 'January 26, 2026'
-source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-12-01'
+source: 'ICE 287(g) participating agencies roster (ice.gov/identify-and-arrest/287g), as of 2026-12-22'
 source_kind: 'ice-live'
-source_as_of: '2026-12-01'
+source_as_of: '2026-12-22'
 source_url: 'https://www.ice.gov/identify-and-arrest/287g'
 signal_strength: 'strong'
 notes: 'JEM model agreement signed January 26, 2026'
@@ -28,4 +28,4 @@ County:
 State: MP
 FIPS: unresolved
 
-Source: ICE 287(g) participating agencies roster, as of December 1, 2026 10:48 pm.
+Source: ICE 287(g) participating agencies roster, as of December 22, 2026 2:04 pm.

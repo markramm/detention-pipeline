@@ -29,5 +29,5 @@ Amount: $3,318,497.06
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: THE PURPOSE OF THIS AWARD IS TO PROCURE A COMPARTMENTED AREA BUILDOUT FOR THE EL PASO SERVICE PROCESSING CENTER, OFFICE OF ASSET AND FACILITIES MANAGEMENT
-Period: 2025-09-19 to 2026-12-02
+Period: 2025-09-19 to 2027-04-30
 Location: None, TX
