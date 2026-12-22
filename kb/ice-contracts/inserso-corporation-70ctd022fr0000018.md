@@ -1,12 +1,12 @@
 ---
 id: inserso-corporation-70ctd022fr0000018
-title: 'INSERSO CORPORATION — 70CTD022FR0000018 (VA) $195,348,939'
+title: 'INSERSO CORPORATION — 70CTD022FR0000018 (VA) $195,795,421'
 type: ice-contract
 state: 'VA'
 contractor: 'INSERSO CORPORATION'
 contractor_type: 'other'
 contract_class: 'other-ice'
-contract_value: '$195,348,938.81'
+contract_value: '$195,795,420.95'
 contract_type: 'federal-contract'
 award_date: '2022-02-03'
 usaspending_id: '70CTD022FR0000018'
@@ -25,7 +25,7 @@ ICE contract award.
 
 Recipient: INSERSO CORPORATION
 Award ID: 70CTD022FR0000018
-Amount: $195,348,938.81
+Amount: $195,795,420.95
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: INFORMATION TECHNOLOGY SUPPORT SERVICES (ITSS)
