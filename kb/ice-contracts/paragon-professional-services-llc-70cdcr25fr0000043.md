@@ -1,12 +1,12 @@
 ---
 id: paragon-professional-services-llc-70cdcr25fr0000043
-title: 'PARAGON PROFESSIONAL SERVICES LLC — 70CDCR25FR0000043 (NJ) $5,354,346'
+title: 'PARAGON PROFESSIONAL SERVICES LLC — 70CDCR25FR0000043 (NJ) $5,385,547'
 type: ice-contract
 state: 'NJ'
 contractor: 'PARAGON PROFESSIONAL SERVICES LLC'
 contractor_type: 'guard-services'
 contract_class: 'detention-related'
-contract_value: '$5,354,346.00'
+contract_value: '$5,385,547.00'
 contract_type: 'federal-contract'
 award_date: '2025-06-01'
 usaspending_id: '70CDCR25FR0000043'
@@ -25,7 +25,7 @@ ICE contract award.
 
 Recipient: PARAGON PROFESSIONAL SERVICES LLC
 Award ID: 70CDCR25FR0000043
-Amount: $5,354,346.00
+Amount: $5,385,547.00
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: THIS AWARD PROVIDES TRANSPORTATION AND GUARD SERVICES FOR THE ENFORCEMENT AND REMOVAL OPERATIONS, NEWARK AREA OF RESPONSIBILITY TO ACHIEVE THE ICE MISSION TO SAFELY TRANSPORT DETAINED ALIENS. THIS ACTION OBLIGATES FUNDING.

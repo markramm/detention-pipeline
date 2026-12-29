@@ -1,14 +1,24 @@
 ---
 id: target-down-group-inc-70cmsd25p00000122
-title: TARGET DOWN GROUP INC — 70CMSD25P00000122 (AZ) $30,000
+title: 'TARGET DOWN GROUP INC — 70CMSD25P00000122 (AZ) $30,000'
 type: ice-contract
+state: 'AZ'
+contractor: 'TARGET DOWN GROUP INC'
+contractor_type: 'other'
+contract_class: 'other-ice'
+contract_value: '$30,000.00'
+contract_type: 'federal-contract'
+award_date: '2025-09-29'
+usaspending_id: '70CMSD25P00000122'
+source: 'USAspending.gov (award 70CMSD25P00000122)'
+signal_strength: 'weak'
+notes: 'THIS ORDER PROVIDES TRAINING TO EQUIP HOMELAND SECURITY INVESTIGATIONS AGENTS WITH THE SKILLS AND KNOWLEDGE TO EFFECTIVELY OPERATE IN HIGH-STAKES ENVIRONMENTS.'
 tags:
 - ice-contract
 - other
 - other-ice
 - az
 importance: 5
-state: 'AZ'
 ---
 
 ICE contract award.

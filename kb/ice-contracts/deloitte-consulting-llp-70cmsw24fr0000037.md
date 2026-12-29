@@ -29,5 +29,5 @@ Amount: $17,774,082.30
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: BRIDGE TASK ORDER FOR FACILITIES MANAGEMENT AND ADMINISTRATIVE SUPPORT
-Period: 2024-03-30 to 2026-12-06
+Period: 2024-03-30 to 2026-12-09
 Location: None, DC

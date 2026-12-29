@@ -1,12 +1,12 @@
 ---
 id: hhi-services-inc-70cmsw23c00000002
-title: 'HHI SERVICES, INC. — 70CMSW23C00000002 (LA) $298,941'
+title: 'HHI SERVICES, INC. — 70CMSW23C00000002 (LA) $378,020'
 type: ice-contract
 state: 'LA'
 contractor: 'HHI SERVICES, INC.'
 contractor_type: 'other'
 contract_class: 'other-ice'
-contract_value: '$298,941.30'
+contract_value: '$378,020.22'
 contract_type: 'federal-contract'
 award_date: '2022-12-21'
 usaspending_id: '70CMSW23C00000002'
@@ -25,9 +25,9 @@ ICE contract award.
 
 Recipient: HHI SERVICES, INC.
 Award ID: 70CMSW23C00000002
-Amount: $298,941.30
+Amount: $378,020.22
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: JANITORIAL/CUSTODIAL SERVICES AT THE OAKDALE INSTITIONAL REMOVAL PROGRAM (IRP) IN OAKDALE, LA
-Period: 2022-12-21 to 2026-12-20
+Period: 2022-12-21 to 2027-12-20
 Location: None, LA
