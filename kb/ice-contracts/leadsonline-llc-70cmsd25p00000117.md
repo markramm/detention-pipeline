@@ -1,14 +1,24 @@
 ---
 id: leadsonline-llc-70cmsd25p00000117
-title: LEADSONLINE, LLC — 70CMSD25P00000117 (VA) $393,616
+title: 'LEADSONLINE, LLC — 70CMSD25P00000117 (VA) $393,616'
 type: ice-contract
+state: 'VA'
+contractor: 'LEADSONLINE, LLC'
+contractor_type: 'other'
+contract_class: 'other-ice'
+contract_value: '$393,616.00'
+contract_type: 'federal-contract'
+award_date: '2025-09-15'
+usaspending_id: '70CMSD25P00000117'
+source: 'USAspending.gov (award 70CMSD25P00000117)'
+signal_strength: 'weak'
+notes: 'THIS AWARD PROVIDES ICE FORENSIC LABORATORY THE INTEGRATED BALLISTIC IDENTIFICATION SYSTEM USED TO LINK SHOOTING INCIDENTS FROM SEIZED FIREARMS & CASINGS SENT TO THE NATIONAL INTEGRATED BALLISTIC INFORMATION NETWORK FOR INVESTIGATIVE LEADS.'
 tags:
 - ice-contract
 - other
 - other-ice
 - va
 importance: 5
-state: 'VA'
 ---
 
 ICE contract award.

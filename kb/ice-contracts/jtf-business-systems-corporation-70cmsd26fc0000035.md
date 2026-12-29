@@ -29,5 +29,5 @@ Amount: $5,334.00
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: THIS BPA CALL IS FOR THE LEASE AND MAINTENANCE OF FOUR NEW MULTIFUNCTIONAL DEVICES FOR SPECIAL AGENT IN CHARGE ATLANTA AND ORLANDO.
-Period: 2026-09-01 to 2027-08-31
+Period: 2026-09-01 to 2027-10-13
 Location: None, FL

@@ -1,14 +1,24 @@
 ---
 id: blue-tech-inc-70cmsd25p00000104
-title: BLUE TECH INC. — 70CMSD25P00000104 (CA) $16,665
+title: 'BLUE TECH INC. — 70CMSD25P00000104 (CA) $16,665'
 type: ice-contract
+state: 'CA'
+contractor: 'BLUE TECH INC.'
+contractor_type: 'other'
+contract_class: 'other-ice'
+contract_value: '$16,665.00'
+contract_type: 'federal-contract'
+award_date: '2025-08-25'
+usaspending_id: '70CMSD25P00000104'
+source: 'USAspending.gov (award 70CMSD25P00000104)'
+signal_strength: 'weak'
+notes: 'THIS AWARD PROVIDES ICE OFFICE OF PROFESSIONAL RESPONSIBILITY WITH TOAD FOR ORACLE SOFTWARE LICENSES FOR USE IN SUPPORT OF ONGOING LAW ENFORCEMENT INVESTIGATIONS.'
 tags:
 - ice-contract
 - other
 - other-ice
 - ca
 importance: 5
-state: 'CA'
 ---
 
 ICE contract award.

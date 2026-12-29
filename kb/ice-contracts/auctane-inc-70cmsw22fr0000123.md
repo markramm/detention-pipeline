@@ -1,12 +1,12 @@
 ---
 id: auctane-inc-70cmsw22fr0000123
-title: 'AUCTANE, INC. — 70CMSW22FR0000123 (CA) $496,400'
+title: 'AUCTANE, INC. — 70CMSW22FR0000123 (CA) $491,573'
 type: ice-contract
 state: 'CA'
 contractor: 'AUCTANE, INC.'
 contractor_type: 'other'
 contract_class: 'other-ice'
-contract_value: '$496,400.00'
+contract_value: '$491,572.97'
 contract_type: 'federal-contract'
 award_date: '2022-09-15'
 usaspending_id: '70CMSW22FR0000123'
@@ -25,7 +25,7 @@ ICE contract award.
 
 Recipient: AUCTANE, INC.
 Award ID: 70CMSW22FR0000123
-Amount: $496,400.00
+Amount: $491,572.97
 Agency: Department of Homeland Security
 Sub-Agency: U.S. Immigration and Customs Enforcement
 Description: VIRTUAL-ONLINE POSTAGE SOLUTION
